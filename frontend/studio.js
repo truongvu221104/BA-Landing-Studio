@@ -175,7 +175,7 @@ async function act(code){
  case 'keep':{
  const templates=JSON.parse(localStorage.screenLibrary||'[]')
  templates.push({...fresh(x.name),kind:x.kind,rows:x.rows.map(y=>({...row(),cells:y.cells,source:'Mẫu · '+x.name,pending:true}))})
- localStorage.screenLibrary=JSON.stringify(templates);alert('Đã lưu cấu trúc và mô tả, không lưu ảnh.');break}
+ localStorage.screenLibrary=JSON.stringify(templates);globalThis.Shared?.schedule();alert('Đã lưu cấu trúc và mô tả, không lưu ảnh.');break}
  case 'import':{
  const templates=JSON.parse(localStorage.screenLibrary||'[]')
  if(!templates.length)return alert('Chọn Lưu mẫu tại một giao diện trước.')

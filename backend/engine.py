@@ -147,18 +147,32 @@ def analyze(data,file):
   f['orderExcerpt']=f['config']
   d['features'].append(f)
   if k in [8,10,13,25]:ask({8:'Điểm danh trên game hay Landing? Có reset chuỗi?',10:'Cộng lượt khi bấm hay sau khi chia sẻ thành công?',13:'Xét từng giao dịch hay cộng dồn? Tự cộng hay bấm nhận?',25:'Mở nhiều lượt khi thiếu lượt hoặc hết quà xử lý thế nào?'}[k],f['source'])
- return prepare(d)
+ from backend.knowledge import attach
+ return attach(prepare(d))
 def ai(d):
  key=os.environ.get('OPENAI_API_KEY')
  if not key:raise ValueError('Chưa cấu hình OPENAI_API_KEY')
  rows={f"S{i}!{n}":' | '.join(x['value'] for x in row) for i,s in enumerate(d['sheets'],1) for n,row in s['rows'].items()}
+ from backend.reference import match_screens
+ source_rows=set(rows)
+ screens=[row for f in d['features'] for row in match_screens(d,f)]
+ if screens:rows['screens']=screens[:15]
+ references=[q['detail'][:400] for f in d['features'] for q in f.get('fields',[]) if q['id'].startswith('shared_') and q.get('detail')]
+ if references:rows['references']=references[:10]
+ decisions=[(f.get('rules','')+' '+f.get('generated',{}).get('rules','')+' '+f.get('vh',''))[:1000] for f in d['features'] if f.get('status')=='CONFIRMED']
+ if decisions:rows['confirmed']=decisions[:15]
+ if len(json.dumps(rows,ensure_ascii=False))>180000:raise ValueError('Order vượt giới hạn ngữ cảnh AI. Tách sheet liên quan để phân tích.')
  body=dict(model=os.getenv('BA_MODEL','gpt-4.1-mini'),response_format={'type':'json_object'},messages=[dict(role='system',content=prompt(names)),dict(role='user',content=json.dumps(rows,ensure_ascii=False))])
  req=urllib.request.Request('https://api.openai.com/v1/chat/completions',json.dumps(body).encode(),{'Authorization':'Bearer '+key,'Content-Type':'application/json'})
  obj,usage=ai_service.analysis(req)
  if not isinstance(obj,dict) or not isinstance(obj.get('features'),list):raise ValueError('AI trả sai cấu trúc')
- prepare(d)
+ # Only prepare new or unconfirmed features. Old approved records can predate formVersion 2.
+ def prepare_pending():
+  pending=[f for f in d['features'] if f.get('status') not in ('CONFIRMED','NOT_APPLICABLE')]
+  prepare(dict(d,features=pending))
+ prepare_pending()
  for x in obj['features']:
-  if not isinstance(x,dict) or not all(isinstance(x.get(k),str) for k in ['source','name','rules','ac']) or not x['name'].strip() or x['source'] not in rows:continue
+  if not isinstance(x,dict) or not all(isinstance(x.get(k),str) for k in ['source','name','rules','ac']) or not x['name'].strip() or x['source'] not in source_rows:continue
   key=x.get('key',0)
   if type(key)!=int or not 0<=key<=len(names):continue
   f=next((v for v in d['features'] if (key and v['key']==key) or v['name'].casefold()==x['name'].casefold()),None)
@@ -166,7 +180,7 @@ def ai(d):
    f=feature(key,x['name'],x['source'],x['name']+' '+x['rules'],'New')
    f.update(status='SUGGESTED',rules=x['rules'],ac=x['ac'])
    d['features'].append(f)
-   prepare(d)
+   prepare_pending()
   if f['status'] in ('CONFIRMED','NOT_APPLICABLE'):continue
   for q in suggestions(x):
    if not any(v['label']==q['label'] or v['id']==q['id'] for v in f['fields']):f['fields'].append(q)

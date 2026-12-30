@@ -67,3 +67,17 @@ token.json
 # Runtime
 logs/
 *.log
+.studio/
+.backup/
+backups/
+library-cache/
+pending-contributions/
+workspace/
+BA-Shared-Library/
+releases/
+test-data/
+*.docx
+*.docm
+*.xlsx
+config/*
+!config/config.example

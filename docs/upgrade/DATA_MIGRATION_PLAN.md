@@ -1,0 +1,2 @@
+# Chuyển dữ liệu
+Giữ cổng và hồ sơ cũ. Xuất ZIP từng dự án trước khi đổi máy. Dữ liệu 1.0 tiếp tục đọc tại chỗ. Sao lưu các khóa trình duyệt theo hash trước prepare, không xóa bản gốc. Nếu đổi BA_HOME, sao chép ảnh từ .studio sau khi kiểm tra bản sao. Không đồng bộ mẫu cá nhân. Kiểm tra ảnh, số chức năng, quyết định và Word sau mở ZIP. Quay lại bằng cổng cũ, bỏ BA_HOME và mở ZIP đã lưu.

@@ -1,4 +1,15 @@
-# BA Landing Studio 0.4.0-rc1
+# BA Landing Studio 0.4.0 – Shared Knowledge Edition
+
+Bản nội bộ chờ kiểm chứng trên hạ tầng công ty. Chạy local bằng start.bat. Python 3.12, không yêu cầu máy chủ dữ liệu.
+
+1. [Cài đặt](docs/guides/INSTALLATION_GUIDE.md) và [chuyển dữ liệu](docs/upgrade/DATA_MIGRATION_PLAN.md). Nên đặt BA_HOME bên ngoài mã nguồn, tách riêng từng người.
+2. [Cấu hình dùng chung cho 4 BA](docs/guides/SHARED_LIBRARY_SETUP.md). Chỉ định một máy phát hành, kiểm tra ACL trước khi dùng tài liệu thật.
+3. [Xử lý Order và xuất Word](docs/guides/BA_USER_GUIDE.md) → review trên Lark → [nhập và đóng góp](docs/guides/KNOWLEDGE_CONTRIBUTION_GUIDE.md).
+4. [Sao lưu và phục hồi](docs/guides/BACKUP_RESTORE_GUIDE.md) · [Khắc phục lỗi](docs/guides/TROUBLESHOOTING.md) · [Báo cáo triển khai](docs/upgrade/IMPLEMENTATION_REPORT.md) · [Kiểm thử](docs/testing/TEST_REPORT.md).
+
+Chỉ dùng run_qa.py để kiểm thử trong bản sao tạm. Các lệnh legacy dưới đây là tài liệu lịch sử, có thể ghi lại mẫu nếu chạy trực tiếp.
+
+## Hướng dẫn giao diện từ bản RC
 
 Bản thử nghiệm Order & UI/UX Redesign trên Windows. Giải nén vào thư mục mới, chạy `start.bat` với Python 3.12. Khi cài lần đầu cần pip và Internet. Không cần khóa AI cho quy trình thông thường.
 

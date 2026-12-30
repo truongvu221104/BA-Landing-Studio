@@ -1,0 +1,7 @@
+# Kiểm kê trước nâng cấp
+Checkout ghi 0.4.0-rc1 ở frontend/index.html. app.py gọi backend/app.py, ThreadingHTTPServer loopback kiểm Origin POST. Frontend JS thuần, font cục bộ. Không có DB. Tại lần kiểm tra không có .studio ở gốc. Có .backup, releases, artifacts, test-data và data/samples (cả DOCM). Không xuất bản các tệp này.
+- engine.parse/analyze đọc XLSX bằng openpyxl, ảnh nhúng qua studio, TF-IDF trên data/logic.json và đối chiếu JSON mẫu. data/schema.json mô tả dự án. /logic, /sample, /server-sample chỉ đọc.
+- app.js lưu order, previous và custom theo origin. studio.js lưu screenLibrary. Đổi cổng có thể thấy trống, xóa hồ sơ trình duyệt có thể mất dự án. Bản xem trước chưa duyệt và lựa chọn tab ở RAM. /pack và /unpack mang JSON và ảnh bằng ZIP. JSON đơn thiếu ảnh .studio.
+- configuration.prepare tạo fields, dynamic-form.js xử lý when, validation kiểm tra snapshot. /generate dùng document_generator, /review dùng quality, /draft và /final dựng Word python-docx. /photo, /sign, /stamps liên kết ảnh với cấu hình.
+- /ai dùng ai/prompts và ai_service (cache RAM 8, retry HTTP), /estimate và /vision dùng ai/vision. Khóa môi trường. Chưa có registry tài liệu cuối, kiểm soát phát hành hay cache dùng chung. .gitignore thiếu .studio. Cần giữ tương thích formVersion 2 và chữ ký màn hình.
+- Kiểm kê tĩnh các luồng chính, phạm vi kiểm thử xem testing. Không đọc được LocalStorage của mọi hồ sơ BA từ source.

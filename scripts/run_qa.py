@@ -6,7 +6,7 @@ art=Path(os.getenv('BA_QA_OUTPUT',base/'artifacts'/'v0.4.0')).resolve()
 for folder in ['logs','screenshots','traces','documents','test-results']:
  (art/folder).mkdir(parents=True,exist_ok=True)
 env=dict(os.environ,PYTHONUTF8='1',QA_ART=str(art),PYTHONPATH='.')
-for k in ('OPENAI_API_KEY','BA_BROWSER'):env.pop(k,None)
+for k in ('OPENAI_API_KEY','BA_BROWSER','BA_HOME'):env.pop(k,None)
 edge=Path(r'C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe')
 if edge.exists():env.setdefault('BA_CHROME',str(edge))
 data=Path(os.getenv('BA_DATA',base/'test-data')).resolve()

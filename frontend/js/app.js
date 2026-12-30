@@ -24,6 +24,7 @@ function save() {
     const raw = JSON.stringify(d)
     localStorage.order = raw
     savedOrder = raw
+    globalThis.Shared?.schedule()
     saveState = 'Đã lưu'
     document
       .querySelectorAll?.('[data-save]')
@@ -376,6 +377,7 @@ function publish(i) {
   custom.push(x)
   lib.push(x)
   localStorage.custom = JSON.stringify(custom)
+  globalThis.Shared?.schedule()
   alert('Đã lưu mẫu trong trình duyệt')
 }
 async function add() {
@@ -439,6 +441,7 @@ function library(q = '') {
 }
 function render() {
   items = []
+  if (tab===7) return Shared.render()
   if (tab !== 1) proposal = null
   msg.textContent = ''
   let tabs = [
@@ -516,7 +519,7 @@ function render() {
   if (tab === 2) {
     if (d) page.innerHTML += comparison()
     page.innerHTML +=
-      '<h2>Thư viện nghiệp vụ</h2><input placeholder="Tìm theo tên hoặc mã US" oninput="library(this.value)"><div id=list></div>'
+       '<button onclick="Shared.open()">Thư viện dùng chung</button><h2>Thư viện nghiệp vụ</h2><input placeholder="Tìm theo tên hoặc mã US" oninput="library(this.value)"><div id=list></div>'
     library()
   }
   if (tab === 3)
@@ -625,7 +628,7 @@ async function ai() {
   if (analyzing) return
   if (
     confirm(
-      'Gửi văn bản các ô Excel đến OpenAI để bổ sung đề xuất? Có thể tính phí API.',
+      'Gửi văn bản Excel, quyết định, giao diện đã xác nhận và trích đoạn thư viện liên quan đến OpenAI để bổ sung đề xuất? Có thể tính phí API.',
     )
   ) {
     analyzing = true
@@ -683,6 +686,7 @@ async function download(k) {
 fetch('/logic')
   .then((r) => r.json())
   .then(async (x) => {
+    if (globalThis.Shared) await Shared.start()
     if (d) d = await migrate(d)
     lib = x.concat(JSON.parse(localStorage.custom || '[]'))
     render()

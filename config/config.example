@@ -1,4 +1,6 @@
 # Tệp tham khảo. Ứng dụng đọc biến môi trường của tiến trình.
+# BA_HOME là đường dẫn tuyệt đối riêng từng BA. Bỏ trống để dùng .studio.
+BA_HOME=
 BA_PORT=8765
 BA_MODEL=gpt-4.1-mini
 BA_VISION_MODEL=gpt-4.1-mini

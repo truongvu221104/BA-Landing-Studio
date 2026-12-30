@@ -13,10 +13,18 @@ def singleflight(key):
     with _locks[hash(str(key))%len(_locks)]:
         yield
 
+_usage={'calls':0,'tokens':0}
+def usage():
+    with _guard:return _usage.copy()
+
 def fetch(req,timeout):
     for attempt in range(2):
         try:
-            return json.load(urllib.request.urlopen(req,timeout=timeout))
+            with _guard:_usage['calls']+=1
+            response=json.load(urllib.request.urlopen(req,timeout=timeout))
+            if isinstance(response,dict) and isinstance(response.get('usage'),dict):
+                with _guard:_usage['tokens']+=response['usage'].get('total_tokens') or 0
+            return response
         except urllib.error.HTTPError as error:
             if attempt or error.code not in (429,500,502,503,504):raise
             time.sleep(.35)

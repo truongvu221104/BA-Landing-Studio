@@ -1,0 +1,6 @@
+# Thiết lập cho 4 BA
+1. Cấp cho mỗi người một BA_HOME riêng. Chuẩn bị thư mục trống ngoài source và mọi workspace, dùng ổ nội bộ, UNC SMB hoặc Cloud được phép và đã tải tệp về máy. Không chọn junction, symlink hay placeholder.
+2. Chỉ định BA1 dùng một máy phát hành. Trong Thư viện → Cấu hình, điền đường dẫn tuyệt đối, tên và đồng bộ khi mở. Kiểm tra quyền, khởi tạo thư mục trống. Kiểm tra v1.
+3. Quản trị lưu trữ cấp BA2–4 quyền đọc thư mục phát hành và tạo tệp trong contributions. Hạn chế sửa, xóa tệp của người khác. Giữ quyền thay manifest, reviews, objects và versions cho BA1. Không dùng Cloud thiếu khả năng phân quyền với dữ liệu thật.
+4. BA2–4 nhập đường dẫn của cùng thư mục, kiểm tra quyền rồi chọn Kết nối và lưu. Đối chiếu ID trong Lịch sử, phiên bản và số mục. Không khởi tạo bốn thư viện.
+5. Thử bằng tài liệu giả. BA2 gửi, BA1 duyệt rồi phát hành. BA3–4 đồng bộ, xác minh nguồn. Trước sử dụng thật hãy thử mất mạng, ghi đồng thời, khóa và phục hồi trên hạ tầng thực. Không chạy hai publisher Cloud.

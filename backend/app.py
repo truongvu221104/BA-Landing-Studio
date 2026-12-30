@@ -1,4 +1,4 @@
-from backend import studio, quality
+from backend import studio, quality, shared, storage
 from ai import vision
 from jsonschema import Draft202012Validator
 from backend.validation import project_errors
@@ -171,6 +171,9 @@ class Handler(BaseHTTPRequestHandler):
  def send(self,v,m='application/json',status=200):
   if not isinstance(v,bytes):v=json.dumps(v,ensure_ascii=False).encode()
   self.send_response(status);self.send_header('Content-Type',m);self.send_header('Content-Length',str(len(v)));self.end_headers();self.wfile.write(v)
+ def handle(self):
+  try:super().handle()
+  except (ConnectionAbortedError,ConnectionResetError,BrokenPipeError):pass
  def do_GET(self):
   import re
   match=re.fullmatch(r'/(?:css|modules|js|assets/fonts)/[a-zA-Z0-9_-]+\.(css|js|woff2|woff)',self.path)
@@ -196,12 +199,33 @@ class Handler(BaseHTTPRequestHandler):
   try:
    if self.headers.get('Origin')!=f'http://127.0.0.1:{self.server.server_port}':raise ValueError('Origin')
    n=int(self.headers['Content-Length'])
-   if n>100000000:raise ValueError('Tối đa 100 MB')
+   if n<0 or n>100000000:raise ValueError('Tối đa 100 MB')
    b=self.rfile.read(n)
-   if self.path=='/parse':return self.send(analyze(b,unquote(self.headers['File'])))
+   if self.path=='/parse':
+    x=analyze(b,unquote(self.headers['File']))
+    storage.atomic(storage.HOME/'orders'/(x['projectId']+'.xlsx'),b)
+    return self.send(x)
    if self.path=='/photo':return self.send(studio.upload(b))
    if self.path=='/unpack':return self.send(checked_import(studio.unpack(b)))
    d=json.loads(b)
+   if self.path=='/references':
+    from backend.reference import checklist,match_screens,conflicts
+    f=d['features'][int(self.headers['Feature'])]
+    rows=match_screens(d,f)
+    return self.send(dict(fields=checklist(f['key']),screens=rows,warnings=conflicts(f,rows)))
+   if self.path=='/shared':
+    try:return self.send(shared.service.request(d))
+    except ValueError as err:return self.send(str(err) if type(err)==ValueError else 'Sai định dạng dữ liệu',status=400)
+    except Exception:return self.send('Không đọc được dữ liệu. Kiểm tra cấu trúc tệp và quyền truy cập.',status=400)
+   if self.path=='/local':
+    allowed={'order','previous','custom','screenLibrary'}
+    if not isinstance(d,dict) or not d.keys()<=allowed or not all(isinstance(v,str) for v in d.values()):raise ValueError('Sai bản sao')
+    folder=storage.HOME/'backups'/'browser'
+    target=folder/(storage.digest(b)+'.json')
+    storage.atomic(target,b,True)
+    if storage.read(target)!=b:raise ValueError('Không xác minh được bản sao')
+    storage.atomic(storage.HOME/'workspace'/'browser.json',b)
+    return self.send(True)
    if self.path=='/pack':return self.send(studio.pack(d),'application/zip')
    if self.path=='/estimate':return self.send(vision.estimate(d))
    if self.path=='/vision':return self.send(vision.analyze(d))
@@ -218,9 +242,13 @@ class Handler(BaseHTTPRequestHandler):
    if self.path=='/review':return self.send(dict(blockers=gaps(prepare(d)),warnings=quality.review(d)))
    if self.path=='/check':return self.send(gaps(prepare(d)))
    if self.path not in ('/draft','/final'):raise ValueError('Sai đường dẫn')
-   self.send(word(prepare(d),self.path=='/final'),'application/octet-stream')
+   output=word(prepare(d),self.path=='/final')
+   storage.atomic(storage.HOME/('exports' if self.path=='/final' else 'drafts')/(storage.digest(output)+'.docx'),output)
+   self.send(output,'application/octet-stream')
+  except (ConnectionAbortedError,ConnectionResetError,BrokenPipeError):return
   except Exception as ex:self.send(ai_service.message(ex) if self.path in ('/vision','/ai','/estimate') else str(ex),status=400)
 def main():
+ storage.migrate_assets()
  port=int(os.getenv('BA_PORT','8765'))
  for candidate in [port,*range(port+1,min(port+11,65536)),0]:
   try:

@@ -1,4 +1,5 @@
 from copy import deepcopy
+from datetime import date,time
 from backend.configuration import active,answer
 
 def problems(f):
@@ -12,6 +13,14 @@ def problems(f):
             errors.append('Chưa chốt • '+q['label'])
         elif q['state']=='na':
             continue
+        elif q['type'] in ('date','time','dateRange','timeRange'):
+            try:
+                parse=date.fromisoformat if q['type'].startswith('date') else time.fromisoformat
+                parts=[parse(s) for s in v.split(' / ')]
+                if len(parts)!=(2 if q['type'].endswith('Range') else 1) or parts[0]>parts[-1]:raise ValueError()
+            except (TypeError,ValueError):errors.append('Sai ngày giờ • '+q['label'])
+        elif q['type'] in ('repeat','table') and any(not c.strip() for row in v.splitlines() for c in row.split('|')):
+            errors.append('Thiếu nội dung dòng • '+q['label'])
         elif (q['type']=='number' or 'package' in q) and (not v.isdecimal() or len(v)>4300 or not int(v)):
             errors.append('Cần số nguyên dương • '+q['label'])
         else:

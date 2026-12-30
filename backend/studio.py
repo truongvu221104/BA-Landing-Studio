@@ -6,11 +6,11 @@ from docx.shared import Inches,Pt
 from docx.oxml import OxmlElement
 from docx.enum.section import WD_ORIENT
 from backend.paths import PROJECT_ROOT
-ROOT=PROJECT_ROOT / '.studio'
+from backend.storage import HOME as ROOT, safe, atomic
 def digest(b):return hashlib.sha256(b).hexdigest()
 def path(h):
     if not re.fullmatch('[a-f0-9]{64}',h):raise ValueError('Mã ảnh không hợp lệ')
-    return ROOT/(h+'.png')
+    return safe(ROOT/(h+'.png'))
 def upload(b):
     if len(b)>16000000:raise ValueError('Ảnh tối đa 16 MB')
     im=Image.open(io.BytesIO(b),formats=['JPEG','PNG','WEBP'])
@@ -21,8 +21,8 @@ def upload(b):
     im.save(out,'PNG')
     b=out.getvalue()
     h=digest(b)
-    ROOT.mkdir(exist_ok=True)
-    path(h).write_bytes(b)
+    ROOT.mkdir(exist_ok=True,parents=True)
+    atomic(path(h),b)
     return h
 def embedded_path(h):
     return path(h).with_suffix('.image')
@@ -35,9 +35,9 @@ def store_embedded(raw):
         if im.width*im.height>24000000:raise ValueError('Ảnh vượt 24 triệu pixel')
         im.verify()
     h=digest(raw)
-    ROOT.mkdir(exist_ok=True)
+    ROOT.mkdir(exist_ok=True,parents=True)
     target=embedded_path(h)
-    if not target.exists():target.write_bytes(raw)
+    if not target.exists():atomic(safe(target),raw)
     return h
 
 def embedded_asset(h,small):
@@ -85,8 +85,8 @@ def unpack(b):
             im=Image.open(io.BytesIO(raw),formats=['PNG'])
             if im.width*im.height>24000000:raise ValueError('Ảnh quá lớn')
             im.verify()
-            ROOT.mkdir(exist_ok=True)
-            p.write_bytes(raw)
+            ROOT.mkdir(exist_ok=True,parents=True)
+            atomic(p,raw)
         return d
 def problems(d):
     errors=[]

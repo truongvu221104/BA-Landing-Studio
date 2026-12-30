@@ -1,3 +1,4 @@
+let questionFilter='all'
 let selected=0, proposal=null
 const groups=['Chức năng','Điều kiện','Phần thưởng','Ngoại lệ','Thông tin chưa rõ']
 const titles={template:'Gợi ý từ mẫu',order:'Từ Order',conflict:'Mâu thuẫn',waiting:'Chờ VH',ba:'BA đã chọn',vh:'VH đã chốt',na:'Không áp dụng'}
@@ -14,7 +15,7 @@ function value(q){
  if(vals.includes('Khác')&&!q.other.trim())return ''
  return vals.map(v=>v==='Khác'?q.other:v).join(', ').trim()
 }
-function pending(q){return !value(q)||['waiting','conflict'].includes(q.state)}
+function pending(q){return (q.state!=='na'&&q.type.endsWith('Range')&&(!q.value.includes(' / ')||q.value.split(' / ').some(x=>!x)))||!value(q)||['waiting','conflict'].includes(q.state)}
 function focusFeature(i){selected=i;tab=1;proposal=null;render();document.getElementById('formTop')?.scrollIntoView({block:'start'})}
 function invalidate(f){
  f.status='SUGGESTED';proposal=null
@@ -52,16 +53,27 @@ function confirmedByVH(j){
  q.state='vh';invalidate(f);render()
 }
 function progress(f){
- const qs=visible(f)
- return qs.filter(q=>!pending(q)).length+' / '+qs.length+' đã điền'
+ const qs=visible(f).filter(q=>q.state!=='na')
+ const done=qs.filter(q=>!pending(q)).length
+ return done+' / '+qs.length+' đã điền · '+(qs.length?Math.round(100*done/qs.length)+'%':'—')+' · Chưa rõ '+(qs.length-done)+' · Mâu thuẫn '+qs.filter(q=>q.state==='conflict').length+' · Đã chốt '+qs.filter(q=>['vh','ba'].includes(q.state)).length
 }
 function question(f,q){
  const j=f.fields.indexOf(q)
- const inputs=['number','text'].includes(q.type)
+ const inputs=['number','text','time','date'].includes(q.type)
  const checked=arr(q.value)
  let html=inputs?'<input type="'+q.type+'" '+(q.type==='number'?'min="1" step="1"':'')+' aria-label="'+esc(q.label)+'" value="'+esc(q.state==='na'?'':q.value)+'" oninput="choose('+j+',this.value,\'input\')">':
  '<div class="pills">'+[...new Set([...q.options,'Khác'])].map(v=>'<label><input type="'+(q.type==='multi'?'checkbox':'radio')+'" name="q'+j+'" value="'+esc(v)+'" '+(checked.includes(v)?'checked':'')+' onchange="choose('+j+',this.value)">'+esc(v)+'</label>').join('')+'</div>'
- if(q.type==='text')html='<textarea oninput="choose('+j+',this.value,\'input\')">'+esc(q.state==='na'?'':q.value)+'</textarea>'
+ if(['text','textarea'].includes(q.type))html='<textarea oninput="choose('+j+',this.value,\'input\')">'+esc(q.state==='na'?'':q.value)+'</textarea>'
+ if(['dateRange','timeRange'].includes(q.type)){
+  const vals=(q.state==='na'?'':q.value).split(' / ')
+  html=[0,1].map(i=>'<input type="'+(q.type==='dateRange'?'date':'time')+'" value="'+esc(vals[i])+'" onchange="choose('+j+',Array.from(this.parentNode.querySelectorAll(&quot;input&quot;)).map(e=>e.value).join(&quot; / &quot;))">').join('')
+  html='<div class=grid>'+html+'</div>'
+ }
+ if(['repeat','table'].includes(q.type)){
+  const cols=q.type==='table'?Math.max(2,q.options.length):1
+  const rows=(q.state==='na'?'':q.value).split('\n')
+  html='<div class=series>'+rows.map((row,i)=>'<div class=grid>'+Array.from({length:cols},(_,c)=>'<input placeholder="'+esc(q.options[c]||'Nội dung')+'" value="'+esc(row.split('|')[c])+'" oninput="seriesEdit('+j+',this)">').join('')+'<button onclick="seriesEdit('+j+',this,true)">Xóa dòng</button></div>').join('')+'<button onclick="choose('+j+',d.features[selected].fields['+j+'].value+String.fromCharCode(10))">Thêm dòng</button></div>'
+ }
  if(q.type==='radio'&&q.options.length>=3)html+='<label>Chọn nhanh<select onchange="choose('+j+',this.value)"><option disabled '+(!q.value||q.state==='na'?'selected':'')+'>Chưa chọn</option>'+[...new Set([...q.options,'Khác'])].map(o=>'<option '+(q.value===o?'selected':'')+'>'+esc(o)+'</option>').join('')+'</select></label>'
  if(checked.includes('Khác'))html+='<textarea required placeholder="Nhập quy định riêng đã thống nhất với VH" oninput="choose('+j+',this.value,\'other\')">'+esc(q.other)+'</textarea>'
  return '<section class="question"><div class=row><b>'+esc(q.label)+'</b><span id=state'+j+' class="tag '+(pending(q)?'warn':'')+'">'+esc(titles[q.state]||q.source)+'</span></div>'+
@@ -71,6 +83,24 @@ function question(f,q){
  '<button onclick="confirmedByVH('+j+')">VH đã chốt</button><button onclick="choose('+j+',\'\',\'state\')">Đặt lại</button></div>'+
  '<input class=note placeholder="Nguồn xác nhận hoặc ghi chú VH" value="'+esc(q.note)+'" oninput="choose('+j+',this.value,\'note\')"></section>'
 }
+function seriesEdit(j,node,remove=false){
+ const box=node.closest('.series')
+ if(remove)node.parentNode.remove()
+ choose(j,Array.from(box.querySelectorAll('.grid'),r=>Array.from(r.querySelectorAll('input'),e=>e.value.replaceAll('|','/')).join('|')).join('\n'),remove?'pick':'input')
+}
+async function referenceCheck(){
+ const f=d.features[selected],before=JSON.stringify(f)
+ try{
+  const data=await(await post('references',JSON.stringify(d),{Feature:String(selected)})).json()
+  if(tab!==1||f!==d.features[selected]||before!==JSON.stringify(f))return
+  const additions=data.fields.filter(x=>!f.fields.some(q=>q.id===x.id))
+  const report=[...data.warnings,...data.screens.map(row=>'Giao diện · '+row)].join('\n')
+  if(!additions.length)return alert(report||'Không phát hiện vấn đề theo bộ kiểm tra hiện tại.')
+  if(confirm(report+'\nBổ sung các câu hỏi dưới đây? Cần duyệt lại nếu thay đổi.\n'+additions.map(q=>q.label).join('\n'))){
+   f.fields.push(...additions);invalidate(f);questionFilter=0;render()
+  }
+ }catch(e){msg.textContent=e.message}
+}
 function form(){
  const f=d.features[selected]||d.features[selected=0]
  if(!f)return '<button onclick="add()">Thêm nghiệp vụ</button>'
@@ -79,10 +109,11 @@ function form(){
  d.features.map((v,i)=>'<button class="'+(i===selected?'on':'')+'" onclick="focusFeature('+i+')">'+esc(v.name)+'<small>'+({CONFIRMED:'Đã duyệt',NOT_APPLICABLE:'Ngoài phạm vi'}[v.status]||progress(v))+'</small></button>').join('')+'</aside><div class=panel>'+
  (f.generated&&f.status!=='CONFIRMED'?'<p class=conflict>Cấu hình đã thay đổi. Hãy tạo lại và duyệt trước khi xuất.</p>':'')+'<article><div class=row><h3>'+esc(f.name)+'</h3><span class=tag id=progress>'+progress(f)+'</span></div><small>'+esc(f.source)+'</small><p>'+esc(f.config)+'</p>'+
  '<button onclick="toggleScope()">'+(f.status==='NOT_APPLICABLE'?'Đưa vào phạm vi':'Loại khỏi phạm vi')+'</button></article>'+
- (f.status==='NOT_APPLICABLE'?'':groups.map((g,i)=>{
- let list=qs.filter(q=>q.group===g)
+ (f.status==='NOT_APPLICABLE'?'':'<div class=tools><button onclick="referenceCheck()">Soi chiếu và bổ sung checklist</button><button onclick="questionFilter=0;render()">Tất cả</button><button onclick="questionFilter=1;render()">Chưa xác nhận</button><button onclick="questionFilter=2;render()">Mâu thuẫn</button><small>Thư viện '+esc(d.libraryVersion||'cơ sở')+'</small></div>'+groups.map((g,i)=>{
+ let list=qs.filter(q=>q.group===g && (questionFilter===1?!['vh','ba','na'].includes(q.state):questionFilter===2?q.state==='conflict':true))
+ if(!list.length&&questionFilter>0)return ''
  if(!list.length&&i!==4)return '<article><h3>'+g+'</h3><small>Chưa có trường áp dụng</small><button onclick="extra('+i+')">＋ Thêm câu hỏi</button></article>'
- return '<article><h3>'+g+'</h3>'+list.map(q=>question(f,q)).join('')+(i===4?'<label>Quy định riêng từ Vận hành<textarea oninput="d.features[selected].vh=this.value;invalidate(d.features[selected]);document.getElementById(\'preview\').innerHTML=\'\'">'+esc(f.vh)+'</textarea></label><button onclick="extra()">＋ Thêm câu hỏi</button>':'')+'</article>'
+ return '<article><details open><summary>'+g+'</summary>'+list.map(q=>question(f,q)).join('')+'</details>'+(i===4?'<label>Quy định riêng từ Vận hành<textarea oninput="d.features[selected].vh=this.value;invalidate(d.features[selected]);document.getElementById(\'preview\').innerHTML=\'\'">'+esc(f.vh)+'</textarea></label><button onclick="extra()">＋ Thêm câu hỏi</button>':'')+'</article>'
  }).join('')+'<div id=preview>'+preview()+'</div><div class=actions><button class=on onclick="propose()">Xem thay đổi và duyệt</button><button onclick="tab=5;render()">Soạn tài liệu</button></div>')+'</div></div>'
 }
 function toggleScope(){

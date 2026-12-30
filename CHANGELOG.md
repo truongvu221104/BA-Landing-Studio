@@ -1,3 +1,11 @@
+# 0.4.0 – Shared Knowledge Edition
+
+- Thêm BA_HOME, sao lưu dữ liệu trình duyệt và phục hồi workspace vào thư mục mới.
+- Thêm cache ngoại tuyến, manifest SHA-256, phiên bản, ZIP, khóa phát hành và rollback.
+- Thêm nhập DOCX, đối chiếu bản cuối, trích xuất có dẫn nguồn, duyệt và hàng đợi riêng.
+- Bổ sung tiêu chí dùng chung vào Order mới, checklist tùy chọn và kiểm tra giao diện đã chốt.
+- Giữ dự án 1.0, formVersion 2 và các luồng mẫu cũ. Chưa nghiệm thu trên hạ tầng thật.
+
 # 0.4.0-rc1 • Order & UI/UX Redesign
 
 - Đổi bố cục Order, tách thông tin thiếu, chờ VH, cấu hình và mâu thuẫn.
