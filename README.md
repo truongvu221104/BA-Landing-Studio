@@ -1,4 +1,13 @@
-# BA Landing Studio 0.3.2-rc1
+# BA Landing Studio 0.4.0-rc1
+
+Bản thử nghiệm Order & UI/UX Redesign trên Windows. Giải nén vào thư mục mới, chạy `start.bat` với Python 3.12. Khi cài lần đầu cần pip và Internet. Không cần khóa AI cho quy trình thông thường.
+
+1. Chọn Mở Excel, JSON, ZIP. Gói demo có `data/samples/Demo.xlsx`.
+2. Chọn thẻ thống kê, xem nguồn hoặc sửa từng trường. Lưu trong hộp thoại để áp dụng. Chọn Nguồn Excel để xem dữ liệu theo nghiệp vụ hoặc lưới gốc.
+3. Rà phạm vi trong Chức năng. Sang Đối chiếu để liên kết hoặc chọn phần cần sao chép. Tự kiểm tra tên, ngày, quà và URL từ mẫu khác.
+4. Hoàn thành Cấu hình, Xác nhận VH, Giao diện, Rà soát User Story. Kiểm tra trước khi xuất Word. Dùng ZIP khi chuyển máy để giữ ảnh.
+5. Chạy `run_qa.bat` trên source nội bộ. Chạy `.venv\Scripts\python.exe run_qa.py workspace` để kiểm riêng màn hình mới. Kết quả ở `artifacts/v0.4.0/`. Các bài cần Order thật sẽ bị chặn trên bản demo.
+
 
 Bản kiểm thử nội bộ chưa nghiệm thu. Không coi quyết định QA giả lập là căn cứ cho dự án thật.
 
@@ -34,7 +43,7 @@ Mặc định chạy cục bộ. Chỉ cấp biến môi trường OPENAI_API_KE
 
 Cài Node 18+ và Edge. Chạy run_qa.bat. Để thử riêng bản demo, chạy run_qa.bat startup business decisions stability images integrity recovery zoom. Bộ đầy đủ cần BA_DATA trỏ tới thư mục Order/DOCM và BA_REFERENCE trỏ tới thư mục nguồn nội bộ chứa data/logic.json và samples. Nếu thiếu dữ liệu, nhóm phụ thuộc được đánh dấu BLOCKED. Bản nội bộ chạy tại workspace đã có sẵn hai nguồn này.
 
-Chạy run_qa.bat soak riêng để thử 60 phút. Lệnh run_qa.bat clipboard thay nội dung clipboard bằng văn bản QA. Chạy tests/render.ps1 bằng PowerShell có Microsoft Word rồi dùng Python chạy tests/check_documents.py. Kết quả cục bộ ở artifacts/v0.3.2. Không chia sẻ bằng chứng chứa dữ liệu dự án.
+Chạy run_qa.bat soak riêng để thử 60 phút. Lệnh run_qa.bat clipboard thay nội dung clipboard bằng văn bản QA. Chạy tests/render.ps1 bằng PowerShell có Microsoft Word rồi dùng Python chạy tests/check_documents.py. Kết quả cục bộ ở artifacts/v0.4.0. Không chia sẻ bằng chứng chứa dữ liệu dự án.
 
 ## Tài liệu tham khảo các bản trước
 

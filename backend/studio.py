@@ -24,6 +24,31 @@ def upload(b):
     ROOT.mkdir(exist_ok=True)
     path(h).write_bytes(b)
     return h
+def embedded_path(h):
+    return path(h).with_suffix('.image')
+
+def embedded_hashes(d):
+    return {x['hash'] for sheet in d.get('sheets',[]) for x in sheet.get('embedded',[]) if 'hash' in x}
+
+def store_embedded(raw):
+    with Image.open(io.BytesIO(raw),formats=['JPEG','PNG','WEBP']) as im:
+        if im.width*im.height>24000000:raise ValueError('Ảnh vượt 24 triệu pixel')
+        im.verify()
+    h=digest(raw)
+    ROOT.mkdir(exist_ok=True)
+    target=embedded_path(h)
+    if not target.exists():target.write_bytes(raw)
+    return h
+
+def embedded_asset(h,small):
+    file=embedded_path(h)
+    with Image.open(file,formats=['JPEG','PNG','WEBP']) as im:
+        if not small:return file.read_bytes(),Image.MIME[im.format]
+        im.thumbnail((160,100))
+        buf=io.BytesIO()
+        im.save(buf,'PNG')
+        return buf.getvalue(),'image/png'
+
 def images(d):
     for s in d.get('screens',[]):
         for a in s['pics']:
@@ -33,14 +58,26 @@ def pack(d):
     out=io.BytesIO()
     with zipfile.ZipFile(out,'w',zipfile.ZIP_DEFLATED) as z:
         z.writestr('project.json',json.dumps(d,ensure_ascii=False))
+        total=0
+        for h in embedded_hashes(d):
+            file=embedded_path(h)
+            if not file.is_file():raise ValueError('Thiếu ảnh nhúng Excel. Hãy mở ZIP gốc.')
+            total+=file.stat().st_size
+            if total>99000000:raise ValueError('Ảnh Excel vượt giới hạn gói ZIP')
+            z.write(file,'excel/'+h,compress_type=zipfile.ZIP_STORED)
         for h in set(images(d)):z.write(path(h),'images/'+h+'.png')
-    if sum(path(h).stat().st_size for h in set(images(d)))+len(json.dumps(d).encode())>240000000:raise ValueError('Dữ liệu giải nén vượt 240 MB')
+    if total+sum(path(h).stat().st_size for h in set(images(d)))+len(json.dumps(d).encode())>240000000:raise ValueError('Dữ liệu giải nén vượt 240 MB')
     if out.tell()>99000000:raise ValueError('Gói vượt 99 MB, giảm số ảnh hoặc phiên bản.')
     return out.getvalue()
 def unpack(b):
     with zipfile.ZipFile(io.BytesIO(b)) as z:
         if sum(i.file_size for i in z.infolist())>240000000:raise ValueError('Dữ liệu giải nén quá lớn')
         d=json.loads(z.read('project.json'))
+        for h in embedded_hashes(d):
+            embedded_path(h)
+            raw=z.read('excel/'+h)
+            if digest(raw)!=h:raise ValueError('Ảnh Excel đã thay đổi')
+            store_embedded(raw)
         for h in set(images(d)):
             p=path(h)
             raw=z.read('images/'+h+'.png')

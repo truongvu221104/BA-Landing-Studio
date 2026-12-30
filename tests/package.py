@@ -5,13 +5,13 @@ import os,sys,re,subprocess,json,tempfile
 root=Path(__file__).resolve().parents[1]
 os.chdir(root)
 sys.path.insert(0,str(root))
-out=root/'releases'/'BA-Landing-Studio-v0.3.2-rc1-structured.zip'
+out=root/'releases'/'BA-Landing-Studio-v0.4.0-rc1.zip'
 out.parent.mkdir(exist_ok=True)
 files='app.py run_qa.py config/config.example data/schema.json requirements.txt requirements-qa.txt start.bat run_qa.bat README.md CHANGELOG.md'.split()
 with ZipFile(out,'w',ZIP_DEFLATED) as z:
  for file in [*map(Path,files),*(p for folder in ['backend','ai','frontend','scripts','tests'] for p in Path(folder).rglob('*'))]:
   if file.name in ('qa_tables.py','report_032.py','tables.mjs'):continue
-  if not file.is_file() or file.suffix not in ('.example','.mjs','.py','.js','.ps1','.xlsx','.md','.txt','.html','.bat','.json'):continue
+  if not file.is_file() or file.name!='LICENSE' and file.suffix not in ('.css','.woff2','.svg','.example','.mjs','.py','.js','.ps1','.xlsx','.md','.txt','.html','.bat','.json'):continue
   raw=file.read_bytes()
   assert not re.search(rb'sk-[A-Za-z0-9_-]{20,}',raw)
   z.writestr(file.as_posix(),raw)
@@ -49,8 +49,8 @@ with ZipFile(out) as z:
    run(python,'-I','-m','pip','install','--disable-pip-version-check','-q','-r','requirements-qa.txt')
    run(python,'-I','-m','pip','check')
    result=subprocess.run([python,'run_qa.py','startup','business','decisions','stability','images','integrity','recovery','zoom'],cwd=tmp,env=env)
-   src=Path(tmp,'artifacts/v0.3.2')
-   dest=root/'artifacts/v0.3.2'
+   src=Path(tmp,'artifacts/v0.4.0')
+   dest=root/'artifacts/v0.4.0'
    (dest/'test-results/clean.json').write_bytes((src/'test-results/startup-targeted.json').read_bytes())
    for f in (src/'logs').glob('*.log'):(dest/'logs'/('clean-'+f.name)).write_bytes(f.read_bytes())
 

@@ -2,7 +2,7 @@
 import os,sys,shutil,tempfile,subprocess,socket,json,time
 from pathlib import Path
 base=Path(__file__).resolve().parents[1]
-art=Path(os.getenv('BA_QA_OUTPUT',base/'artifacts'/'v0.3.2')).resolve()
+art=Path(os.getenv('BA_QA_OUTPUT',base/'artifacts'/'v0.4.0')).resolve()
 for folder in ['logs','screenshots','traces','documents','test-results']:
  (art/folder).mkdir(parents=True,exist_ok=True)
 env=dict(os.environ,PYTHONUTF8='1',QA_ART=str(art),PYTHONPATH='.')

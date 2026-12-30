@@ -6,7 +6,7 @@ const run=code=>vm.runInContext(code,context)
 ;(async()=>{
  const html=await(await context.fetch('/')).text()
  run(await(await context.fetch('/dynamic-form.js')).text())
- run(html.split('<script>')[1].split('</script>')[0].split("fetch('/logic')")[0])
+ for(const file of ['modules/excel-viewer.js', 'modules/order.js', 'modules/comparison.js', 'js/app.js'])run(fs.readFileSync('frontend/'+file,'utf8').split("fetch('/logic')")[0])
  await run("sampleOrder('/server-sample')")
  assert.equal(run('d.features.length'),7)
  assert(context.page.innerHTML.includes('Thời hạn tham gia (ngày)'))

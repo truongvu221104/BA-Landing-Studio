@@ -7,7 +7,7 @@ const run=code=>vm.runInContext(code,c)
 ;(async()=>{
  const html=fs.readFileSync('frontend/index.html','utf8')
  for(const f of ['dynamic-form.js','studio.js'])run(fs.readFileSync('frontend/'+f,'utf8'))
- run(html.split('<script>')[1].split('</script>')[0].split("fetch('/logic')")[0])
+ for(const file of ['modules/excel-viewer.js', 'modules/order.js', 'modules/comparison.js', 'js/app.js'])run(fs.readFileSync('frontend/'+file,'utf8').split("fetch('/logic')")[0])
  const root=process.argv[2]+'/'
  c.fixture=JSON.parse(fs.readFileSync(root+'ok.json'))
  run('d=fixture;tab=6;render()')

@@ -4,7 +4,7 @@ const c={structuredClone,alert(){},confirm:()=>true,localStorage:{},page:{},msg:
 vm.createContext(c)
 const run=s=>vm.runInContext(s,c)
 run(read('frontend/dynamic-form.js'))
-run(read('frontend/index.html').split('<script>')[1].split('</script>')[0].split("fetch('/logic')")[0])
+for(const file of ['modules/excel-viewer.js', 'modules/order.js', 'modules/comparison.js', 'js/app.js'])run(fs.readFileSync('frontend/'+file,'utf8').split("fetch('/logic')")[0])
 let failed=0
 for(const [a,b,source,target] of JSON.parse(read('pairs.json'))){
  try{

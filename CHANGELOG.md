@@ -1,3 +1,11 @@
+# 0.4.0-rc1 • Order & UI/UX Redesign
+
+- Đổi bố cục Order, tách thông tin thiếu, chờ VH, cấu hình và mâu thuẫn.
+- Thêm lưới Excel chỉ đọc, ảnh nhúng, tìm kiếm tiếng Việt và truy vết ô.
+- Thêm quản lý phạm vi, danh sách và chi tiết Đối chiếu.
+- Phục vụ Be Vietnam Pro tại máy. Tách CSS, JS và thêm bài kiểm tra Edge.
+- Giữ schema 1.0. Ảnh nhúng của dự án nhập mới được lưu kèm ZIP.
+
 # Sắp xếp cấu trúc source (không đổi logic nghiệp vụ)
 
 - Nhóm code theo backend, ai, frontend, data, scripts, tests và config.

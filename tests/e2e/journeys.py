@@ -91,9 +91,13 @@ with sync_playwright() as pw:
     nav(0)
     if no==3:
      for label,date in [('Bắt đầu','01/12/2026'),('Kết thúc','14/12/2026')]:
-      p.locator('.grid label').filter(has_text=label).locator('input').fill(date)
+      p.locator('[data-key="'+label+'"]').click()
+      p.locator('dialog input[name=v]').fill(date)
+      p.locator('dialog button.on').click()
     if no==4:
-     p.locator('.grid label').filter(has_text='Kết thúc').locator('input').fill('30/01/2027')
+     p.locator('[data-key="Kết thúc"]').click()
+     p.locator('dialog input[name=v]').fill('30/01/2027')
+     p.locator('dialog button.on').click()
     t=time.perf_counter();nav(1);print('METRIC',code,'tab',time.perf_counter()-t)
     nav(3)
     for el in p.locator('article input:not([type])').all():

@@ -1,5 +1,7 @@
 from ai import ai_service
 from backend.configuration import prepare
+from backend import studio
+from uuid import uuid4
 from ai.prompts import prompt,suggestions
 import datetime
 import json,re,io,os,urllib.request,zipfile
@@ -40,7 +42,16 @@ def parse(data):
     if c.hyperlink:a['link']=c.hyperlink.target
     if c.font.color:a['color']=str(c.font.color.value)
     rows.setdefault(str(c.row),[]).append(a)
-  sheets.append(dict(name=s.title,rows=rows,merged=list(map(str,s.merged_cells.ranges)),images=[get_column_letter(i.anchor._from.col+1)+str(i.anchor._from.row+1) for i in s._images if hasattr(i.anchor,'_from')]))
+  embedded=[]
+  for img in s._images:
+   anchor=getattr(img.anchor,'_from',None)
+   cell=get_column_letter(anchor.col+1)+str(anchor.row+1) if anchor else '?'
+   try:
+    raw=img._data()
+    embedded.append(dict(cell=cell,hash=studio.store_embedded(raw)))
+   except (ValueError,OSError,studio.Image.DecompressionBombError) as exc:
+    embedded.append(dict(cell=cell,error=str(exc)))
+  sheets.append(dict(embedded=embedded,name=s.title,rows=rows,merged=list(map(str,s.merged_cells.ranges)),images=[get_column_letter(i.anchor._from.col+1)+str(i.anchor._from.row+1) for i in s._images if hasattr(i.anchor,'_from')]))
  return sheets
 def feature(k,label,src,query,mode):
  matches=rank(query)
@@ -65,10 +76,12 @@ def references(title,kind):
 
 def analyze(data,file):
  sheets=parse(data)
- d=dict(schema='1.0',file=file,sheets=sheets,features=[],issues=[],tables=[],meta={},decisions=[],ai='TF-IDF')
+ d=dict(projectId=uuid4().hex,schema='1.0',file=file,sheets=sheets,features=[],issues=[],tables=[],meta={},decisions=[],ai='TF-IDF')
  fields=d['meta']
  def ask(q,src):d['issues'].append(dict(question=q,source=src,answer=''))
- def meta(k,v,s):fields[k]=dict(value=v,source=s)
+ def meta(k,v,s):
+  fields[k]=dict(value=v,source=s)
+  if s.startswith('S') and '!' in s:fields[k]['original']=v
  found={};alltext=[];refs=[]
  for i,s in enumerate(sheets,1):
   rates=[];packages=[];vip=[];prob=False

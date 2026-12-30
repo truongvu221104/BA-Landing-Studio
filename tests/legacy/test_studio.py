@@ -8,7 +8,12 @@ from PIL import Image
 url='http://127.0.0.1:8765'
 with tempfile.TemporaryDirectory() as tmp,ThreadingHTTPServer(('127.0.0.1',8765),Handler) as server:
     root=Path(tmp)
+    # The isolated runner regenerates sample JSON and its embedded Excel images together.
+    sample_assets=studio.ROOT
     studio.ROOT=vision.ROOT=root/'cache'
+    studio.ROOT.mkdir()
+    for asset in sample_assets.glob('*.image'):
+        shutil.copy2(asset,studio.ROOT/asset.name)
     threading.Thread(target=server.serve_forever,daemon=True).start()
     subprocess.run(['node','tests/legacy/workflow.js'],env=dict(os.environ,BA_TEST_OUT=str(root/'ok.json')),check=True)
     if len(sys.argv)>1:

@@ -1,5 +1,9 @@
 """Run in isolation from run_qa.py. Pass --soak to continue browsing for one hour."""
 from app import *
+def meta_edit(p,text):
+ p.locator('[data-key="Tên"]').click()
+ p.locator('dialog input[name=v]').fill(text)
+ p.locator('dialog button.on').click()
 import psutil,time,statistics,sys,zipfile
 from PIL import Image
 from playwright.sync_api import sync_playwright
@@ -61,7 +65,7 @@ with ThreadingHTTPServer(('127.0.0.1',int(os.environ['QA_PORT'])),Handler) as se
    while time.perf_counter()-t0<duration:
     measure('tab',lambda:nav(n%7))
     if n%7==0:
-     p.locator('.grid input').first.fill('Thử độ bền '+str(n))
+     meta_edit(p,'Thử độ bền '+str(n))
      assert p.evaluate("JSON.parse(localStorage.order).meta['Tên'].value")=='Thử độ bền '+str(n)
     if n%7==6:
      save('Lưu ZIP kèm ảnh','soak.zip')
@@ -78,7 +82,7 @@ with ThreadingHTTPServer(('127.0.0.1',int(os.environ['QA_PORT'])),Handler) as se
     if i%20==0:sample()
    for i in range(30):
     nav(0)
-    measure('input',lambda:p.locator('.grid input').first.fill('Độ bền '+str(i)))
+    measure('input',lambda:meta_edit(p,'Độ bền '+str(i)))
     measure('form',lambda:nav(2))
    for i in range(200):
     measure('edit',lambda:p.locator('.question .pills input').first.click())

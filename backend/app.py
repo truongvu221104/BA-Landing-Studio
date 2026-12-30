@@ -172,7 +172,16 @@ class Handler(BaseHTTPRequestHandler):
   if not isinstance(v,bytes):v=json.dumps(v,ensure_ascii=False).encode()
   self.send_response(status);self.send_header('Content-Type',m);self.send_header('Content-Length',str(len(v)));self.end_headers();self.wfile.write(v)
  def do_GET(self):
+  import re
+  match=re.fullmatch(r'/(?:css|modules|js|assets/fonts)/[a-zA-Z0-9_-]+\.(css|js|woff2|woff)',self.path)
+  if match:
+   file=FRONTEND_DIR/self.path[1:]
+   if not file.is_file():return self.send('Thiếu tài nguyên',status=404)
+   return self.send(file.read_bytes(),{'css':'text/css;charset=utf-8','js':'text/javascript;charset=utf-8','woff2':'font/woff2','woff':'font/woff'}[match[1]])
   if self.path=='/studio.js':return self.send((FRONTEND_DIR / 'studio.js').read_bytes(),'text/javascript;charset=utf-8')
+  if self.path.startswith(('/embedded/','/thumb/')):
+   try:return self.send(*studio.embedded_asset(self.path.split('/',2)[2],self.path.startswith('/thumb/')))
+   except (ValueError,OSError):return self.send('Thiếu ảnh Excel',status=404)
   if self.path.startswith('/asset/'):
    try:return self.send(studio.path(self.path[7:]).read_bytes(),'image/png')
    except Exception:return self.send('Thiếu ảnh',status=404)
@@ -180,6 +189,8 @@ class Handler(BaseHTTPRequestHandler):
   if self.path=='/server-sample':return self.send(server_sample())
   if self.path=='/sample':return self.send(prepare(json.loads((SAMPLES_DIR / 'T031.json').read_text('utf8'))))
   if self.path=='/logic':return self.send(library)
+  if self.path=='/favicon.ico':return self.send(b'','image/x-icon',204)
+  if self.path.split('?')[0] not in ('/','/index.html'):return self.send('Không tìm thấy',status=404)
   self.send((FRONTEND_DIR / 'index.html').read_bytes(),'text/html;charset=utf-8')
  def do_POST(self):
   try:

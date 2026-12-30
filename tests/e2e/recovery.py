@@ -1,4 +1,8 @@
 from app import *
+def meta_edit(p,text):
+ p.locator('[data-key="Tên"]').click()
+ p.locator('dialog input[name=v]').fill(text)
+ p.locator('dialog button.on').click()
 from playwright.sync_api import sync_playwright
 import zipfile
 art=Path(os.environ['QA_ART'])
@@ -14,15 +18,15 @@ with ThreadingHTTPServer(('127.0.0.1',int(os.environ['QA_PORT'])),Handler) as se
   p=page();p.get_by_text('Thử với mẫu T031').click()
   p.locator('nav button').first.click()
   q=page();q.wait_for_selector('nav')
-  p.locator('.grid input').first.fill('QA A')
-  q.locator('.grid input').first.fill('QA B')
+  meta_edit(p,'QA A')
+  meta_edit(q,'QA B')
   q.wait_for_selector('#storageWarning')
   assert q.evaluate("JSON.parse(localStorage.order).meta['Tên'].value")=='QA A'
   assert q.evaluate("d.meta['Tên'].value")=='QA B'
   q.reload();q.wait_for_selector('nav')
   q.evaluate("""()=>{try{for(let i=0;i<200;i++)localStorage['fill'+i]='x'.repeat(100000)}catch{}
     try{for(let i=0;i<110;i++)localStorage['pad'+i]='x'.repeat(1000)}catch{}}""")
-  q.locator('.grid input').first.fill('Q'*2000)
+  meta_edit(q,'Q'*2000)
   q.wait_for_selector('#storageWarning')
   q.evaluate("()=>{for(const key of Object.keys(localStorage))if(/^(pad|fill)/.test(key))localStorage.removeItem(key)}")
   q.close()

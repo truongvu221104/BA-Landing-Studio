@@ -2,7 +2,7 @@ const fs=require('fs'), vm=require('vm'), assert=require('assert')
 let c={localStorage:{},page:{},document:{getElementById:()=>({scrollIntoView(){}})},msg:{},alert(){},confirm:()=>true}
 vm.createContext(c)
 function run(code){return vm.runInContext(code,c)}
-run(fs.readFileSync('frontend/index.html','utf8').split('<script>')[1].split('</script>')[0].split("fetch('/logic')")[0])
+for(const file of ['modules/excel-viewer.js', 'modules/order.js', 'modules/comparison.js', 'js/app.js'])run(fs.readFileSync('frontend/'+file,'utf8').split("fetch('/logic')")[0])
 run(fs.readFileSync('frontend/dynamic-form.js','utf8'))
 c.data=JSON.parse(fs.readFileSync('data/samples/T031.json'))
 c.logic=JSON.parse(fs.readFileSync('data/logic.json'))
