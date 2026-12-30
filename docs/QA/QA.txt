@@ -1,0 +1,15 @@
+BA Landing Studio 0.2.1 • 29/12/2026
+T031 10 sheets 18 candidates 10 questions
+T028 4 sheets 9 candidates 6 questions
+T037 4 sheets 10 candidates 6 questions
+PASS 3 JSON, draft Word, final blocked
+PASS AI mock
+PASS HTTP import and DOCX
+PASS JSON Schema, T031 reference scope 8 US
+PASS synthetic final export
+PASS Node simulated DOM: 6 tabs, reuse, persistence, library save
+PASS T037 Server sample, claim deadlines and conflict alert
+PASS JS + HTTP: conditions, VH, custom, conflict, regeneration, manual content, reload, final Word
+PASS T037 Server 7 US, 54 UI rows and Word draft
+PASS legacy import and protected AI decision
+Linux. AI mocked. DOM simulated with real local HTTP. Windows, Chromium and live AI not verified. Source match: 15 US, 139 AC, 80 BR. UI 93 T031 + 54 T037 Server.

@@ -1,0 +1,859 @@
+[
+ {
+  "key": 1,
+  "version": "1.0",
+  "source": "T031 · US_001_Xem thông tin Landing Page",
+  "actor": "Khách; Người dùng",
+  "goal": "Xem nội dung Landing, điều hướng đến các khu vực chức năng, xem thể lệ, thông tin nhân vật qua menu tài khoản và lịch sử.",
+  "benefit": "Nắm được thông tin sự kiện, cách thức tham gia và tra cứu các quyền lợi đã nhận.",
+  "ac": [
+   [
+    "Truy cập Landing",
+    "Given: Landing đã được công bố; thiết bị có Internet.\nWhen: Khách hoặc người dùng truy cập đường dẫn Landing.\nThen: Hệ thống hiển thị SCR_001 với đầy đủ nội dung theo thiết kế tương ứng Web PC/Mobile Web."
+   ],
+   [
+    "Trạng thái tài khoản",
+    "Given: Landing đã tải thành công. When: Hệ thống kiểm tra phiên đăng nhập. Then: Nếu chưa đăng nhập, hiển thị nút “Đăng nhập ngay” và số lượt quay bằng 0; nếu đã đăng nhập, hiển thị tên tài khoản/UID và số lượt quay còn lại của UID hiện tại. Chi tiết xác thực và menu tài khoản theo US_002, SCR_001."
+   ],
+   [
+    "Điều hướng Trang chủ",
+    "Given: Landing đã tải thành công.\nWhen: Khách hoặc người dùng chọn “Trang chủ” trên thanh menu.\nThen: Hệ thống mở trang chủ game Ta Là Hắc Ngộ Không tại tab mới. Không yêu cầu đăng nhập Landing."
+   ],
+   [
+    "Điều hướng Chơi ngay H5",
+    "Given: Landing đã tải thành công.\nWhen: Khách hoặc người dùng chọn “Chơi ngay H5”.\nThen: Hệ thống mở trang chơi game H5 tại tab mới. Không yêu cầu đăng nhập hoặc đăng ký nhân vật trên Landing trước khi điều hướng. Việc xác thực để chơi game thuộc hệ thống H5."
+   ],
+   [
+    "Mở/Đóng menu Mobile",
+    "Given: Khách hoặc người dùng đang truy cập Landing trên Mobile.\nWhen: Người dùng chọn biểu tượng menu.\nThen: Hệ thống mở danh sách các chức năng trên menu. Khi người dùng chọn đóng, hệ thống ẩn menu và quay lại giao diện Landing."
+   ],
+   [
+    "Xem Thể lệ",
+    "Given: Landing đã tải thành công.\nWhen: Khách hoặc người dùng chọn “Thể lệ”.\nThen: Hệ thống hiển thị SCR_003 – Popup Thể lệ với nội dung được cấu hình trên Event Manager; cho phép người dùng cuộn lên/xuống trong vùng nội dung để xem đầy đủ thể lệ."
+   ],
+   [
+    "Xem Thông Tin Nhân Vật khi chưa đăng ký",
+    "Given: Người dùng đã đăng nhập nhưng chưa đăng ký server, nhân vật. \nWhen: Người dùng chọn “Thông Tin Nhân Vật” trong menu tài khoản. \nThen: Hệ thống mở SCR_002.2, hiển thị trạng thái “Chưa đăng ký” và nút “Đăng ký ngay”. Nút “Đăng ký ngay” thực hiện theo US_003, AC-02."
+   ],
+   [
+    "Xem Thông Tin Nhân Vật đã đăng ký",
+    "Given: Người dùng đã đăng nhập và đăng ký server, nhân vật thành công. \nWhen: Người dùng chọn “Thông Tin Nhân Vật” trong menu tài khoản. \nThen: Hệ thống mở SCR_002.2, hiển thị thông tin đăng ký của UID ở chế độ chỉ xem theo US_003."
+   ],
+   [
+    "Xem Lịch sử nhận quà",
+    "Given: Người dùng đã đăng nhập.\nWhen: Người dùng chọn “Lịch sử” và chọn tab “Lịch sử nhận quà”.\nThen: Hệ thống hiển thị SCR_004 với danh sách phần thưởng đã nhận của UID hiện tại, gồm Tên quà và Thời gian nhận. Mỗi kết quả nhận quà là một bản ghi riêng."
+   ],
+   [
+    "Xem Lịch sử nhận lượt quay",
+    "Given: Người dùng đã đăng nhập.\nWhen: Người dùng chọn tab “Lịch sử nhận lượt quay” tại popup Lịch sử.\nThen: Hệ thống hiển thị danh sách nhiệm vụ đã hoàn thành và được cộng lượt của UID hiện tại, gồm Nhiệm vụ hoàn thành, Số lượt được cộng và Thời gian. Mỗi lần cộng lượt thành công ghi một bản ghi riêng."
+   ],
+   [
+    "Yêu cầu đăng nhập",
+    "Given: Khách chưa đăng nhập Landing.\nWhen: Khách chọn “Lịch sử” hoặc nhấn “Đăng nhập ngay” tại khu vực tài khoản để sử dụng chức năng yêu cầu tài khoản.\nThen: Hệ thống yêu cầu đăng nhập theo US_002; không hiển thị thông tin cá nhân hoặc lịch sử của tài khoản khác."
+   ],
+   [
+    "Danh sách lịch sử rỗng",
+    "Given: Người dùng đã đăng nhập và chưa có bản ghi lịch sử tại tab đang xem.\nWhen: Hệ thống tải dữ liệu lịch sử thành công.\nThen: Hệ thống giữ nguyên tiêu đề bảng và hiển thị nội dung tương ứng:\n• “Chưa có lịch sử nhận quà.”\n• “Chưa có lịch sử nhận lượt quay.”"
+   ],
+   [
+    "Đóng popup",
+    "Given: Popup Thể lệ, Thông Tin Nhân Vật hoặc Lịch sử đang mở.\nWhen: Người dùng chọn nút đóng (X).\nThen: Hệ thống đóng popup và quay lại vị trí trước đó trên Landing; giữ nguyên phiên đăng nhập, số lượt quay và dữ liệu đã ghi nhận."
+   ],
+   [
+    "Sự kiện kết thúc",
+    "Given: VH đã đóng sự kiện trên Event Manager.\nWhen: Khách hoặc người dùng truy cập hoặc tải lại Landing.\nThen: Landing ở trạng thái đã kết thúc; người dùng vẫn xem được nội dung và lịch sử đã ghi nhận. Không ghi nhận nhiệm vụ, điểm danh, cộng lượt hoặc mở quà mới."
+   ]
+  ],
+  "rules": [
+   "Landing được triển khai trên Web PC và Mobile Web.",
+   "Khách có thể xem nội dung Landing và Thể lệ mà không cần đăng nhập.",
+   "Menu điều hướng nhanh cuộn đến khu vực tương ứng trên cùng Landing, không tải lại trang.",
+   "Thông tin tài khoản, dữ liệu đăng ký, số lượt quay, tiến độ và lịch sử được quản lý theo UID; chỉ hiển thị dữ liệu của UID đang đăng nhập.",
+   "Ngày mới tính từ 00:00 GMT+7; nhiệm vụ hằng ngày reset theo quy tắc tương ứng; lượt quay chưa sử dụng được cộng dồn qua ngày trong thời gian sự kiện.",
+   "Lịch sử ghi riêng từng kết quả nhận quà và từng lần cộng lượt thành công; không gộp các kết quả trùng.",
+   "Nội dung Thể lệ được cấu hình trên Event Manager.",
+   "Khi VH đóng sự kiện trên Event Manager, Landing chỉ cho xem nội dung và lịch sử đã ghi nhận; không phát sinh nhiệm vụ, điểm danh, lượt hoặc mở quà mới."
+  ],
+  "ui": "Header | Navigation | Hiển thị logo game, Trang chủ, Thể lệ, Lịch sử, Chơi ngay H5 và khu vực tài khoản. | Web PC: hiển thị trực tiếp. Mobile Web: có nút menu.\nLogo game | Image / Link | Hiển thị logo Ta Là Hắc Ngộ Không theo thiết kế. | \nTrang chủ | Button / Link | Mở https://talahacngokhong.vplay.vn/ tại tab mới. | \nThể lệ | Button | Mở SCR_003 – Popup Thể lệ. Khách và người dùng đều được xem; nội dung có thể cuộn lên/xuống để xem toàn bộ thể lệ. | \nLịch sử | Button | Chưa đăng nhập: yêu cầu đăng nhập theo US_002; Đã đăng nhập: mở SCR_004 – Popup Lịch sử. | \nChơi ngay H5 | Button / Link | Mở https://talahacngokhong.vplay.vn/play-game tại tab mới. | \nKhu vực tài khoản | Button / Text | Chưa đăng nhập: hiển thị nút “Đăng nhập ngay”. Đã đăng nhập: hiển thị tên tài khoản/UID và số lượt quay; khi nhấn vào khu vực tài khoản, mở menu xổ xuống. | Tham chiếu US_002.\nMenu tài khoản | Dropdown / Menu | Menu xổ xuống khi người dùng nhấn vào khu vực tài khoản, gồm: • “Thông Tin Nhân Vật”: mở SCR_002.2 để xem trạng thái và thông tin server, nhân vật của UID hiện tại. Nếu chưa đăng ký, hiển thị trạng thái “Chưa đăng ký” và nút “Đăng ký ngay” để mở SCR_002.1 theo US_003. • “Đăng xuất”: thực hiện đăng xuất theo US_002. | \nMenu Mobile Web | Button / Icon | Bấm biểu tượng menu để mở/đóng danh sách chức năng Header. | \nMenu điều hướng nhanh | Anchor navigation | Gồm 3 nút tương ứng 3 khu vực: 1 – Banner/Mở quà; 2 – Điểm danh 7 ngày; 3 – Làm nhiệm vụ nhận lượt. Khi bấm, cuộn đến khu vực tương ứng trên cùng Landing; không tải lại trang. | \nKhu vực Banner – Mở quà | Image / Button | Hiển thị banner chủ đề Mùa Đông, nhân vật game, cây thông và 2 nút mở quà. | Tham chiếu SCR_007, US_008.\nTiêu đề và lưu ý | Text | Hiển thị tiêu đề “THÔNG TIN ĐĂNG KÝ”; nhắc người dùng chỉ được đăng ký một server và một nhân vật duy nhất trong toàn bộ sự kiện. Phần thưởng ingame được gửi về nhân vật đã đăng ký. | \nChọn máy chủ (*) | Dropdown | Hiển thị danh sách server để người dùng chọn một server. Hiển thị tên server đã chọn. | \nChọn nhân vật (*) | Dropdown | Chưa chọn server: chưa cho chọn nhân vật. Sau khi chọn server: hiển thị danh sách nhân vật của UID thuộc server đã chọn. | \nXác nhận | Button / Action | Hiển thị nút “Xác nhận” khi người dùng đã chọn đủ server và nhân vật hợp lệ. Khi bấm, hệ thống kiểm tra và lưu đăng ký trực tiếp theo US_003, AC-07. | \nHủy | Button / Icon | Đóng popup bằng nút Hủy; không lưu lựa chọn chưa xác nhận, giữ phiên đăng nhập và trạng thái chưa đăng ký (US_003, AC-06). | \nĐóng (X) | Button / Icon | Đóng popup bằng biểu tượng X; kết quả xử lý giống nút Hủy theo US_003, AC-06. | \nTiêu đề | Text | Hiển thị thông tin nhân vật và trạng thái đăng ký của UID hiện tại. | \nServer | Text / Read-only | Nếu UID đã đăng ký, hiển thị server đã đăng ký; nếu chưa đăng ký, hiển thị “—”. Không cho chỉnh sửa. | \nNhân vật | Text / Read-only | Nếu UID đã đăng ký, hiển thị nhân vật đã đăng ký; nếu chưa đăng ký, hiển thị “—”. Không cho chỉnh sửa. | \nTrạng thái đăng ký | Text / Button | Nếu UID đã đăng ký, hiển thị trạng thái “Bạn đã đăng ký thành công”; nếu chưa đăng ký, hiển thị “Chưa đăng ký” và nút “Đăng ký ngay” để mở SCR_002.1 theo US_003. | \nĐóng | Button / Icon | Bấm X để đóng popup, quay lại vị trí trước đó trên Landing. | \nTiêu đề và nội dung | Text / Read-only | Hiển thị thể lệ đang được cấu hình trên Event Manager. | Không dùng thể lệ demo.\nThanh cuộn | Scrollbar | Cho phép cuộn dọc danh sách khi nội dung vượt quá vùng hiển thị. | \nĐóng | Button / Icon | Đóng popup, quay lại vị trí trước đó trên Landing. | \nTiêu đề | Text | Hiển thị “LỊCH SỬ”. | \nTab Lịch sử nhận quà | Tab | Hiển thị trạng thái đang được chọn, nền đỏ đậm theo thiết kế. | Cần VH xác nhận tab mặc định.\nTab Lịch sử nhận lượt quay | Tab | Hiển thị trạng thái chưa được chọn, nền hồng nhạt. Khi bấm, chuyển sang SCR_004.2. | Không tải lại Landing.\nDanh sách lịch sử nhận quà | List | Hiển thị phần thưởng đã nhận của UID đang đăng nhập. Mỗi kết quả nhận quà hiển thị trên một dòng riêng. | Không gộp quà trùng.\nSTT | Number | Đánh số thứ tự bản ghi, bắt đầu từ 1. | \nTên quà | Text | Hiển thị tên phần thưởng đã nhận. Tự động xuống dòng nếu nội dung dài. | \nThời gian nhận | DateTime | Hiển thị thời điểm nhận quà theo định dạng HH:mm DD/MM/YYYY. | VD: 11:00 27/11/2026.\nThanh cuộn | Scrollbar | Cho phép cuộn dọc danh sách khi nội dung vượt quá vùng hiển thị. | \nKhông có dữ liệu | Text | Hiển thị “Chưa có lịch sử nhận quà.” khi danh sách rỗng. | \nĐóng | Button / Icon | Đóng popup, quay lại vị trí trước đó trên Landing. | \nTiêu đề | Text | Hiển thị “LỊCH SỬ”. | \nTab Lịch sử nhận quà | Tab | Hiển thị trạng thái chưa được chọn, nền hồng nhạt. Khi bấm, chuyển sang SCR_004.1. | Không tải lại Landing.\nTab Lịch sử nhận lượt quay | Tab | Hiển thị trạng thái đang được chọn, nền đỏ đậm theo thiết kế. | \nDanh sách lịch sử nhận lượt quay | List | Hiển thị các nhiệm vụ đã hoàn thành và được cộng lượt của UID đang đăng nhập. Mỗi lần cộng lượt thành công hiển thị một dòng riêng. | \nSTT | Number | Đánh số thứ tự bản ghi, bắt đầu từ 1. | \nNhiệm vụ hoàn thành | Text | Hiển thị tên nhiệm vụ đã hoàn thành. | VD: Chia sẻ sự kiện.\nSố lượt được cộng | Number / Text | Hiển thị số lượt quay được cộng theo định dạng “[X] lượt”. | VD: 3 lượt.\nThời gian | DateTime | Hiển thị thời điểm cộng lượt thành công theo định dạng HH:mm DD/MM/YYYY. | VD: 11:00 27/11/2026.\nThanh cuộn | Scrollbar | Cho phép cuộn dọc danh sách khi nội dung vượt quá vùng hiển thị. | \nKhông có dữ liệu | Text | Hiển thị “Chưa có lịch sử nhận lượt quay.” khi danh sách rỗng. | AC-12.\nĐóng | Button / Icon | Đóng popup, quay lại vị trí trước đó trên Landing. | "
+ },
+ {
+  "key": 2,
+  "version": "1.0",
+  "source": "T031 · US_002_Đăng nhập / Đăng xuất",
+  "actor": "Khách; Người dùng",
+  "goal": "Đăng nhập bằng tài khoản ON Live ID và đăng xuất khi không còn nhu cầu.",
+  "benefit": "Sử dụng các chức năng theo tài khoản, theo dõi quyền lợi của mình và bảo vệ dữ liệu cá nhân.",
+  "ac": [
+   [
+    "Điều hướng đăng nhập",
+    "Given: Khách chưa đăng nhập và Landing đã tải thành công. When: Khách chọn nút “Đăng nhập ngay” trên Landing. Then: Hệ thống điều hướng đến ON Live ID để xác thực tài khoản."
+   ],
+   [
+    "Yêu cầu đăng nhập",
+    "Given: Khách chưa đăng nhập Landing.\nWhen: Khách chọn Lịch sử hoặc thực hiện chức năng yêu cầu tài khoản.\nThen: Hệ thống yêu cầu đăng nhập; không hiển thị dữ liệu cá nhân hoặc ghi nhận thao tác nhận lượt, nhận quà khi chưa xác thực. Khi chọn “Đăng nhập”, chuyển sang ON Live ID."
+   ],
+   [
+    "Đăng nhập thành công",
+    "Given: Khách đang thực hiện xác thực tại ON Live ID.\nWhen: ON Live ID xác thực thành công và người dùng quay về Landing.\nThen: Hệ thống ghi nhận phiên đăng nhập; hiển thị tên tài khoản, số lượt quay còn lại của UID và menu tài khoản gồm “Thông Tin Nhân Vật”, “Đăng xuất”. Tải dữ liệu đăng ký, tiến độ và lịch sử của UID; nếu sự kiện đang diễn ra và chưa đăng ký nhân vật, xử lý theo US_003. Người dùng chủ động thực hiện lại thao tác nhiệm vụ hoặc mở quà sau khi đáp ứng điều kiện; không tự ghi nhận thao tác trước xác thực."
+   ],
+   [
+    "Đăng nhập thất bại",
+    "Given: Khách đang xác thực tại ON Live ID.\nWhen: ON Live ID xác thực không thành công.\nThen: ON Live ID hiển thị thông báo lỗi theo cơ chế hiện hành và cho phép thử lại. Landing không tạo phiên đăng nhập thành công."
+   ],
+   [
+    "Hủy đăng nhập",
+    "Given: Khách chưa hoàn tất xác thực. When: Khách hủy đăng nhập và quay lại Landing. Then: Hệ thống giữ trạng thái chưa đăng nhập; hiển thị nút “Đăng nhập ngay”, số lượt quay bằng 0 và nội dung công khai."
+   ],
+   [
+    "Đăng xuất",
+    "Given: Người dùng đang đăng nhập Landing. When: Người dùng chọn “Đăng xuất” và hoàn tất thao tác đăng xuất. Then: Hệ thống kết thúc phiên, trở về trạng thái khách, hiển thị nút “Đăng nhập ngay” và số lượt quay bằng 0; không hiển thị thông tin đăng ký, tiến độ cá nhân hoặc lịch sử của UID vừa đăng xuất."
+   ],
+   [
+    "Đăng nhập tài khoản khác",
+    "Given: UID A đã đăng xuất khỏi Landing.\nWhen: UID B đăng nhập thành công.\nThen: Hệ thống chỉ hiển thị thông tin tài khoản, đăng ký, số lượt quay, tiến độ và lịch sử của UID B. Nếu sự kiện đang diễn ra và UID B chưa đăng ký nhân vật, xử lý theo US_003, AC-01."
+   ],
+   [
+    "Hết phiên đăng nhập",
+    "Given: Phiên đăng nhập không còn hợp lệ.\nWhen: Người dùng truy cập lại Landing hoặc thực hiện chức năng yêu cầu tài khoản.\nThen: Hệ thống yêu cầu xác thực lại; không ghi nhận thao tác chưa được xác thực, không hiển thị dữ liệu cá nhân như phiên hợp lệ."
+   ],
+   [
+    "Đăng nhập sau khi kết thúc sự kiện",
+    "Given: VH đã đóng sự kiện trên Event Manager; khách muốn xem lịch sử.\nWhen: Khách chọn Đăng nhập và xem lịch sử, thể lệ và tổng quan Landing.\nThen: Hiện thông tin của UID; không mở quyền tham gia, không cộng lượt hoặc mở quà mới."
+   ]
+  ],
+  "rules": [
+   "Xác thực và đăng ký tài khoản được thực hiện trên hệ thống ON Live ID hiện hành; Landing không xây dựng cơ chế tài khoản riêng.",
+   "Đăng nhập không phát sinh lượt quay miễn phí; khi chưa đăng nhập, số lượt quay hiển thị bằng 0.",
+   "Đăng xuất không xóa thông tin đăng ký, tiến độ, số lượt quay hoặc lịch sử đã ghi nhận.",
+   "Các chức năng yêu cầu tài khoản chỉ được thực hiện khi phiên đăng nhập hợp lệ."
+  ],
+  "ui": ""
+ },
+ {
+  "key": 4,
+  "version": "1.0",
+  "source": "T031 · US_003_Đăng ký nhân vật nhận quà",
+  "actor": "Người dùng",
+  "goal": "Chọn server và nhân vật trong game Ta Là Hắc Ngộ Không để đăng ký tham gia các nhiệm vụ nhận lượt và mở quà.",
+  "benefit": "Tham gia sự kiện, tích lũy lượt quay và nhận phần thưởng gửi đúng nhân vật đã đăng ký.",
+  "ac": [
+   [
+    "Yêu cầu đăng ký sau đăng nhập",
+    "Given: Người dùng đăng nhập thành công trong thời gian sự kiện; UID chưa đăng ký nhân vật.\nWhen: Hệ thống kiểm tra thông tin đăng ký.\nThen: Hệ thống hiển thị SCR_002.1 yêu cầu chọn server, nhân vật. Người dùng có thể đóng popup để tiếp tục xem Landing."
+   ],
+   [
+    "Chủ động đăng ký nhân vật",
+    "Given: Người dùng đã đăng nhập, sự kiện đang diễn ra nhưng chưa đăng ký nhân vật.\nWhen: Người dùng chọn “Thông Tin Nhân Vật” trong menu tài khoản tại SCR_001, sau đó bấm “Đăng ký ngay” tại SCR_002.2.\nThen: Hệ thống mở SCR_002.1 để người dùng chọn server và nhân vật."
+   ],
+   [
+    "Chọn server",
+    "Given: SCR_002.1 đang hiển thị; tài khoản có nhân vật trong game.\nWhen: Người dùng bấm “Chọn máy chủ” và chọn một server trong danh sách.\nThen: Hệ thống hiển thị server đã chọn và cho phép chọn nhân vật thuộc server đó."
+   ],
+   [
+    "Chọn nhân vật",
+    "Given: Người dùng đã chọn server.\nWhen: Người dùng bấm “Chọn nhân vật” và chọn một nhân vật trong danh sách.\nThen: Hệ thống hiển thị nhân vật đã chọn thuộc server và UID hiện tại. Người dùng chỉ được chọn một nhân vật."
+   ],
+   [
+    "Đổi server trước đăng ký",
+    "Given: Người dùng đã chọn server hoặc nhân vật nhưng chưa xác nhận đăng ký thành công.\nWhen: Người dùng thay đổi server.\nThen: Hệ thống cập nhật danh sách nhân vật theo server mới; xóa lựa chọn nhân vật cũ nếu không còn phù hợp."
+   ],
+   [
+    "Hủy hoặc đóng popup",
+    "Given: SCR_002.1 đang mở và người dùng chưa xác nhận đăng ký. When: Người dùng bấm “Hủy” hoặc nút đóng (X). Then: Hệ thống đóng popup, không lưu lựa chọn chưa xác nhận; giữ trạng thái chưa đăng ký và phiên đăng nhập."
+   ],
+   [
+    "Đăng ký thành công",
+    "Given: UID chưa đăng ký; server và nhân vật đã chọn hợp lệ; sự kiện đang diễn ra. When: Người dùng bấm “Xác nhận” tại SCR_002.1. Then: Hệ thống kiểm tra lựa chọn, lưu server và nhân vật theo UID, chuyển sang SCR_002.2; sử dụng nhân vật đã đăng ký để gửi quà ingame trong toàn bộ sự kiện. Không cho đăng ký lại hoặc thay đổi thông tin."
+   ],
+   [
+    "Chưa có nhân vật",
+    "Given: Người dùng đã đăng nhập nhưng tài khoản chưa có nhân vật trong game.\nWhen: Hệ thống kiểm tra hoặc tải danh sách nhân vật.\nThen: Hệ thống không cho đăng ký khi chưa có nhân vật hợp lệ; thông báo ‘Chưa có nhân vật, vui lòng vào game để tạo nhân vật’."
+   ],
+   [
+    "Yêu cầu đăng ký khi thực hiện nhiệm vụ hoặc mở quà",
+    "Given: Người dùng đã đăng nhập, sự kiện đang diễn ra nhưng chưa đăng ký server, nhân vật.\nWhen: Người dùng bấm Điểm danh, Chia sẻ ngay, “Đăng nhập ngay” tại nhiệm vụ Đăng nhập mỗi ngày, “Nạp OnG ngay”, “Nhận lượt” hoặc Mở quà.\nThen: Hệ thống hiển thị SCR_002.1 yêu cầu đăng ký server, nhân vật theo US_003. Không ghi nhận nhiệm vụ, cộng lượt, điều hướng game/nạp từ nhiệm vụ hoặc mở quà khi chưa đăng ký thành công. Sau khi đăng ký, người dùng chủ động thực hiện lại thao tác."
+   ]
+  ],
+  "rules": [
+   "Server và nhân vật đăng ký phải thuộc UID đang đăng nhập; người dùng chọn server trước và chỉ chọn nhân vật thuộc server đã chọn.",
+   "Mỗi UID chỉ được đăng ký một server và một nhân vật trong toàn bộ sự kiện; sau khi đăng ký thành công không được thay đổi hoặc đăng ký lại.",
+   "Chỉ UID đã đăng ký server và nhân vật thành công mới được điểm danh, thực hiện nhiệm vụ nhận lượt hoặc mở quà; chưa đăng ký thì không ghi nhận lượt hoặc quà."
+  ],
+  "ui": ""
+ },
+ {
+  "key": 8,
+  "version": "1.0",
+  "source": "T031 · US_004_Điểm danh 7 ngày nhận lượt",
+  "actor": "Người dùng",
+  "goal": "Theo dõi tiến độ điểm danh và nhận lượt quay theo từng mốc điểm danh",
+  "benefit": "Tích lũy thêm lượt quay để tham gia hoạt động Mở quà",
+  "ac": [
+   [
+    "Xem khu vực điểm danh",
+    "Given: Landing đã tải thành công. \nWhen: Khách hoặc người dùng xem khu vực Điểm danh 7 ngày.\nThen: Hệ thống hiển thị SCR_005 gồm 7 thẻ Ngày 1–7, hình quà, số lượt quay sẽ nhận khi điểm danh và nút Điểm danh/Đã nhận. Nếu đã đăng nhập, hiển thị trạng thái theo UID hiện tại."
+   ],
+   [
+    "Chưa đăng nhập",
+    "Given: Khách đang xem khu vực điểm danh.\nWhen: Khách chọn Điểm danh.\nThen: Hệ thống yêu cầu đăng nhập theo US_002; không cộng lượt hoặc ghi nhận tiến độ."
+   ],
+   [
+    "Chưa đăng ký nhân vật",
+    "Given: Người dùng đã đăng nhập, sự kiện đang diễn ra nhưng chưa đăng ký server, nhân vật.\nWhen: Người dùng chọn Điểm danh.\nThen: Hệ thống hiển thị SCR_002.1 yêu cầu đăng ký theo US_003; không ghi nhận điểm danh hoặc cộng lượt khi chưa đăng ký thành công."
+   ],
+   [
+    "Điểm danh lần đầu",
+    "Given: Người dùng đã đăng ký nhân vật, sự kiện đang diễn ra, chưa có mốc đã nhận và chưa điểm danh trong ngày.\nWhen: Người dùng chọn Điểm danh tại mốc Ngày 1.\nThen: Hệ thống tự động cộng 1 lượt quay khi xử lý thành công, cập nhật Ngày 1 sang Đã nhận, khóa các mốc còn lại trong ngày, ghi lịch sử nhận lượt và cập nhật số lượt còn lại trên cả hai nút Mở quà."
+   ],
+   [
+    "Chưa đến mốc",
+    "Given: UID chưa hoàn thành các mốc trước mốc được chọn hoặc đã điểm danh trong ngày.\nWhen: Người dùng xem các mốc chưa mở hoặc yêu cầu điểm danh tại các mốc này.\nThen: Hệ thống hiển thị thẻ và nút Điểm danh ở trạng thái mờ, không cho điểm danh vượt mốc hoặc nhận thêm lượt trong ngày; giữ nguyên tiến độ và số lượt."
+   ],
+   [
+    "Hoàn thành 7 mốc",
+    "Given: UID đã điểm danh thành công đủ 7 mốc.\nWhen: Người dùng quay lại khu vực điểm danh hoặc sang ngày mới.\nThen: Hệ thống giữ cả 7 mốc ở trạng thái Đã nhận; không mở mốc Ngày 8, không tạo chu kỳ mới hoặc cộng thêm lượt."
+   ],
+   [
+    "Sự kiện kết thúc",
+    "Given: VH đã đóng sự kiện trên Event Manager.\nWhen: Người dùng xem khu vực điểm danh hoặc yêu cầu điểm danh.\nThen: Hệ thống vẫn hiển thị tiến độ đã ghi nhận; không cho điểm danh hoặc cộng lượt mới."
+   ],
+   [
+    "Điểm danh mốc kế tiếp",
+    "Given: Người dùng đã đăng ký nhân vật, đã nhận từ 1 đến 6 mốc, sự kiện đang diễn ra và chưa điểm danh trong ngày mới.\nWhen: Người dùng bấm Điểm danh tại mốc kế tiếp đang mở.\nThen: Hệ thống cộng lượt theo bảng thưởng của mốc kế tiếp, chuyển mốc đó sang “Đã nhận”, khóa các mốc còn lại trong ngày; cập nhật tiến độ, số lượt quay và lịch sử nhận lượt."
+   ],
+   [
+    "Đăng nhập Landing nhưng không bấm Điểm danh",
+    "Given: Sự kiện đang diễn ra. Người dùng đã đăng ký nhân vật và còn mốc điểm danh chưa nhận.\nWhen: Người dùng đăng nhập Landing nhưng không bấm “Điểm danh”.\nThen: Hệ thống không ghi nhận hoàn thành điểm danh, không cộng lượt quay từ điểm danh, không tạo bản ghi lịch sử nhận lượt và giữ nguyên tiến độ."
+   ]
+  ],
+  "rules": [
+   "Mỗi UID chỉ được điểm danh một lần/ngày tại mốc kế tiếp đang mở, chưa nhận. Chỉ ghi nhận tiến độ khi người dùng bấm “Điểm danh” và được cộng lượt thành công; đăng nhập Landing không thay thế thao tác điểm danh.",
+   "Ngày 1–7 là thứ tự các lần điểm danh thành công của UID, không phải ngày lịch tính từ lúc bắt đầu sự kiện. Bỏ lỡ ngày không làm mất tiến độ; không điểm danh bù nhiều mốc trong cùng ngày.",
+   "Mỗi mốc chỉ được nhận một lần; hoàn thành đủ 7 mốc thì dừng, không mở chu kỳ mới.",
+   "Số lượt quay được cộng tại từng mốc theo bảng phần thưởng điểm danh; tổng cộng 11 lượt nếu hoàn thành đủ 7 mốc."
+  ],
+  "ui": "Danh sách mốc | Nhóm thẻ | Hiển thị 7 thẻ theo thứ tự từ Ngày 1 đến Ngày 7. | \nNhãn ngày | Text | Hiển thị “Ngày [X]”, với X từ 1 đến 7. | \nHình quà | Image | Hiển thị hình hộp quà tương ứng theo thiết kế. | \nSố lượt quay | Text / Number | Hiển thị số lượt quay được nhận của từng gói theo bảng thưởng. | \nĐiểm danh – mốc đang mở | Button | Thẻ có màu rõ, nút Điểm danh màu xanh đậm. Bấm để thực hiện luồng US_004; kiểm tra đăng nhập và đăng ký nhân vật trước khi cộng lượt. Nếu chưa bấm Điểm danh, giữ nguyên mốc đang mở khi đăng nhập hoặc sang ngày mới. | \nĐiểm danh – mốc chưa mở | Button / Disabled | Thẻ và nút Điểm danh hiển thị mờ; không cho điểm danh khi chưa đến mốc kế tiếp hoặc đã điểm danh trong ngày. | Theo ảnh Ngày 3–7.\nĐã nhận | Button / Disabled | Thẻ chuyển màu xám; nút hiển thị “Đã nhận”, không cho nhận lại. | Theo ảnh Ngày 1."
+ },
+ {
+  "key": 10,
+  "version": "1.0",
+  "source": "T031 · US_005_Nhận lượt khi Chia sẻ sự kiện",
+  "actor": "Người dùng",
+  "goal": "Thực hiện nhiệm vụ Chia sẻ sự kiện để nhận lượt quay",
+  "benefit": "Có thêm lượt để tham gia hoạt động Mở quà",
+  "ac": [
+   [
+    "Xem nhiệm vụ",
+    "Given: Landing đã tải thành công.\nWhen: Khách hoặc người dùng xem khu vực Làm nhiệm vụ.\nThen: Hệ thống hiển thị thẻ “Chia sẻ sự kiện”, nội dung nhận tối đa 3 lượt quay/ngày và nút “Chia sẻ ngay” hoặc “Đã nhận” theo trạng thái UID."
+   ],
+   [
+    "Chưa đăng nhập",
+    "Given: Khách chưa đăng nhập Landing.\nWhen: Khách bấm “Chia sẻ ngay”.\nThen: Hệ thống yêu cầu đăng nhập theo US_002, không ghi nhận hoàn thành hoặc cộng lượt."
+   ],
+   [
+    "Chưa đăng ký nhân vật",
+    "Given: Người dùng đã đăng nhập, sự kiện đang diễn ra nhưng chưa đăng ký server, nhân vật.\nWhen: Người dùng bấm “Chia sẻ ngay”.\nThen: Hệ thống hiển thị SCR_002.1 yêu cầu đăng ký theo US_003; chưa ghi nhận hoàn thành nhiệm vụ hoặc cộng lượt khi chưa đăng ký thành công."
+   ],
+   [
+    "Hoàn thành lần đầu trong ngày",
+    "Given: Người dùng đã đăng ký nhân vật, sự kiện đang diễn ra và UID chưa nhận lượt từ nhiệm vụ trong ngày.\nWhen: Người dùng bấm “Chia sẻ ngay”.\nThen: Hệ thống ghi nhận hoàn thành và tự động cộng 3 lượt quay tại thời điểm bấm hợp lệ; cập nhật số lượt còn lại trên cả hai nút Mở quà, ghi lịch sử nhận lượt và chuyển thẻ sang Đã nhận. Sau đó hiển thị SCR_006.1.1 – Popup chia sẻ liên kết. Các thao tác chia sẻ trong popup không cộng thêm lượt."
+   ],
+   [
+    "Ngày mới",
+    "Given: Người dùng đã hoàn thành nhiệm vụ ngày trước; sự kiện vẫn đang diễn ra.\nWhen: Qua 00:00 GMT+7 và người dùng truy cập lại Landing hoặc hệ thống cập nhật trạng thái.\nThen: Hệ thống mở lại quyền thực hiện nhiệm vụ trong ngày mới, hiển thị nút “Chia sẻ ngay”."
+   ],
+   [
+    "Sự kiện kết thúc",
+    "Given: VH đã đóng sự kiện trên Event Manager.\nWhen: Người dùng truy cập hoặc thao tác tại nhiệm vụ.\nThen: Hệ thống vẫn hiển thị nội dung và lịch sử; không ghi nhận nhiệm vụ mới hoặc cộng lượt."
+   ],
+   [
+    "Thao tác trong popup chia sẻ liên kết",
+    "Given: Người dùng đã đăng ký nhân vật, popup chia sẻ liên kết đang mở.\nWhen: Người dùng chọn Sao chép, Facebook, Instagram, Telegram hoặc Đóng (X).\nThen: Xử lý thao tác theo SCR_006.1.1. Giữ popup sau khi sao chép hoặc khi người dùng quay lại Landing từ nền tảng chia sẻ; bấm Đóng (X) để đóng popup. Không cộng thêm lượt."
+   ]
+  ],
+  "rules": [
+   "Mỗi UID được ghi nhận nhiệm vụ Chia sẻ sự kiện tối đa một lần/ngày; lần bấm “Chia sẻ ngay” hợp lệ đầu tiên khi sự kiện đang diễn ra và UID đã đăng ký nhân vật tự động cộng 3 lượt quay.",
+   "Không kiểm tra việc chia sẻ thành công trên Facebook, Instagram hoặc Telegram; thao tác Sao chép hoặc mở nền tảng trong popup không cộng thêm lượt.",
+   "Chia sẻ sự kiện và Đăng nhập mỗi ngày được xét độc lập; hoàn thành cả hai nhận tổng 6 lượt quay/ngày."
+  ],
+  "ui": "Thẻ nhiệm vụ | Image / Text | Hiển thị thẻ “Chia sẻ sự kiện” và hình minh họa theo thiết kế. | \nQuyền lợi | Text | Hiển thị “Nhận tối đa 3 lượt quay/ngày”. | \nChia sẻ ngay | Button | Chưa hoàn thành trong ngày: hiển thị nút “Chia sẻ ngay” theo thiết kế. Khi bấm, kiểm tra đăng nhập, đăng ký nhân vật và trạng thái nhiệm vụ theo US_005. | US_002, US_003.\nĐã nhận | Button / Read-only | Sau khi ghi nhận thành công, hiển thị “Đã nhận”, không cho cộng lượt lần nữa trong ngày. Thẻ chuyển màu xám. | \nLiên kết sự kiện | Text / Read-only | Hiển thị URL Landing để chia sẻ. | \nSao chép | Button | Sao chép URL Landing vào bộ nhớ tạm. | \nFacebook | Button / Icon | Mở chức năng chia sẻ trên Facebook kèm URL Landing. | \nInstagram | Button / Icon | Mở Instagram để người dùng chia sẻ theo chức năng ứng dụng hỗ trợ. | Không có cơ chế chia sẻ URL trực tiếp phổ thông như Facebook/Telegram.\nTelegram | Button / Icon | Mở chức năng chia sẻ trên Telegram kèm URL Landing. | \nĐóng (X) | Button / Icon | Đóng popup, quay lại Landing. | Các thao tác trong popup không cộng thêm lượt (AC-07)."
+ },
+ {
+  "key": 9,
+  "version": "1.0",
+  "source": "T031 · US_006_Nhận lượt khi Đăng nhập mỗi ngày",
+  "actor": "Người dùng",
+  "goal": "Thực hiện nhiệm vụ Đăng nhập mỗi ngày để nhận lượt quay.",
+  "benefit": "Có thêm lượt quay để tham gia hoạt động Mở quà.",
+  "ac": [
+   [
+    "Xem nhiệm vụ",
+    "Given: Landing đã tải thành công.\nWhen: Khách hoặc người dùng xem khu vực Làm nhiệm vụ.\nThen: Hệ thống hiển thị thẻ “Đăng nhập mỗi ngày”, nội dung nhận tối đa 3 lượt quay/ngày và nút “Đăng nhập ngay” hoặc “Đã nhận” theo trạng thái UID."
+   ],
+   [
+    "Chưa đăng nhập Landing",
+    "Given: Khách chưa đăng nhập Landing.\nWhen: Khách bấm “Đăng nhập ngay” tại thẻ nhiệm vụ Đăng nhập mỗi ngày.\nThen: Hệ thống yêu cầu đăng nhập Landing theo US_002; chưa điều hướng game từ nhiệm vụ, không ghi nhận hoàn thành hoặc cộng lượt."
+   ],
+   [
+    "Chưa đăng ký nhân vật",
+    "Given: Người dùng đã đăng nhập Landing, sự kiện đang diễn ra nhưng chưa đăng ký server, nhân vật.\nWhen: Người dùng bấm “Đăng nhập ngay” tại thẻ nhiệm vụ Đăng nhập mỗi ngày.\nThen: Hệ thống hiển thị SCR_002.1 yêu cầu đăng ký theo US_003; chưa điều hướng game từ nhiệm vụ, không ghi nhận hoàn thành hoặc cộng lượt khi chưa đăng ký thành công."
+   ],
+   [
+    "Hoàn thành lần đầu trong ngày",
+    "Given: Người dùng đã đăng ký nhân vật, sự kiện đang diễn ra và UID chưa nhận lượt từ nhiệm vụ Đăng nhập mỗi ngày trong ngày.\nWhen: Người dùng bấm “Đăng nhập ngay” tại thẻ nhiệm vụ và hệ thống thực hiện điều hướng đến trang đích tương ứng với thiết bị theo AC-07–AC-09.\nThen: Hệ thống ghi nhận hoàn thành, tự động cộng 3 lượt quay; cập nhật số lượt còn lại trên cả hai nút Mở quà, ghi lịch sử nhận lượt và chuyển thẻ sang Đã nhận. Không kiểm tra việc đăng nhập game thực tế."
+   ],
+   [
+    "Ngày mới",
+    "Given: Người dùng đã hoàn thành nhiệm vụ ngày trước; sự kiện vẫn đang diễn ra.\nWhen: Qua 00:00 GMT+7 và người dùng truy cập lại Landing hoặc hệ thống cập nhật trạng thái.\nThen: Hệ thống mở lại quyền thực hiện nhiệm vụ trong ngày mới, hiển thị nút “Đăng nhập ngay”."
+   ],
+   [
+    "Sự kiện kết thúc",
+    "Given: VH đã đóng sự kiện trên Event Manager.\nWhen: Người dùng truy cập hoặc thao tác tại nhiệm vụ.\nThen: Hệ thống vẫn hiển thị nội dung và lịch sử; không ghi nhận nhiệm vụ mới hoặc cộng lượt."
+   ],
+   [
+    "Điều hướng trên PC",
+    "Given: Đáp ứng điều kiện thực hiện nhiệm vụ tại AC-04; đang truy cập Landing trên PC.\nWhen: Người dùng bấm “Đăng nhập ngay” tại thẻ nhiệm vụ.\nThen: Hệ thống điều hướng đến trang H5 của game Ta Là Hắc Ngộ Không và ghi nhận hoàn thành theo AC-04."
+   ],
+   [
+    "Điều hướng trên Android",
+    "Given: Đáp ứng điều kiện thực hiện nhiệm vụ tại AC-04; đang truy cập Landing trên Android.\nWhen: Người dùng bấm “Đăng nhập ngay” tại thẻ nhiệm vụ.\nThen: Nếu thiết bị Android đã cài game, hệ thống mở ứng dụng game; nếu chưa cài, điều hướng đến trang tải game trên Google Play theo liên kết được VH cung cấp. Hệ thống ghi nhận hoàn thành theo AC-04 khi thao tác điều hướng hợp lệ."
+   ],
+   [
+    "Điều hướng trên iOS",
+    "Given: Đáp ứng điều kiện thực hiện nhiệm vụ tại AC-04; đang truy cập Landing trên iOS.\nWhen: Người dùng bấm “Đăng nhập ngay” tại thẻ nhiệm vụ.\nThen: Nếu thiết bị iOS đã cài game, hệ thống mở ứng dụng game; nếu chưa cài, điều hướng đến trang tải game trên App Store theo liên kết được VH cung cấp. Hệ thống ghi nhận hoàn thành theo AC-04 khi thao tác điều hướng hợp lệ."
+   ],
+   [
+    "Đã hoàn thành nhiệm vụ",
+    "Given: UID đã nhận 3 lượt từ nhiệm vụ Đăng nhập mỗi ngày trong ngày.\nWhen: Người dùng truy cập lại khu vực nhiệm vụ hoặc gửi lại yêu cầu thực hiện nhiệm vụ.\nThen: Hệ thống giữ trạng thái Đã nhận, không cộng thêm lượt hoặc tạo thêm bản ghi nhận lượt trong ngày."
+   ]
+  ],
+  "rules": [
+   "Mỗi UID nhận tối đa 3 lượt từ nhiệm vụ Đăng nhập mỗi ngày một lần/ngày; hệ thống tự động cộng lượt khi thao tác điều hướng hợp lệ, không có bước nhận lượt riêng.",
+   "Không xác minh người dùng có thực sự đăng nhập hoặc chơi game sau điều hướng; việc hoàn thành dựa trên thao tác điều hướng hợp lệ. Trang đích theo nền tảng được mô tả tại AC-07–AC-09."
+  ],
+  "ui": "Tên nhiệm vụ | Text | Hiển thị “Đăng nhập mỗi ngày”. | \nSố lượt quay | Text / Number | Hiển thị quyền lợi nhận 3 lượt quay/ngày. | \nHình ảnh | Image | Hiển thị hình ảnh minh họa nhiệm vụ theo thiết kế. | \nĐăng nhập ngay | Button | Hiển thị khi chưa hoàn thành nhiệm vụ trong ngày. Bấm để thực hiện nhiệm vụ và điều hướng theo US_006. | US_006, AC-04, AC-07–AC-09.\nĐã nhận | Button / Disabled | Hiển thị sau khi người dùng hoàn thành nhiệm vụ và được cộng lượt thành công. Không cho thực hiện lại nhiệm vụ trong ngày. | Reset lúc 00:00 GMT+7 nếu sự kiện còn diễn ra."
+ },
+ {
+  "key": 13,
+  "version": "1.0",
+  "source": "T031 · US_007_Nhận lượt khi Nạp đúng gói",
+  "actor": "Người dùng",
+  "goal": "Nạp OnG theo đúng từng gói quy định trong ngày và chủ động nhận lượt quay tương ứng.",
+  "benefit": "Có thêm lượt quay tương ứng với từng gói nạp hợp lệ đã hoàn thành.",
+  "ac": [
+   [
+    "Xem nhiệm vụ nạp",
+    "Given: Landing đã tải thành công.\nWhen: Khách hoặc người dùng xem khu vực Làm nhiệm vụ.\nThen: Hệ thống hiển thị ba gói nạp 425 OnG, 4.250 OnG và 42.500 OnG, tương ứng 1, 3 và 10 lượt quay; Khách thấy nút “Nạp OnG ngay”. Khi đã đăng nhập, hiển thị “Nạp OnG ngay”, “Nhận lượt” hoặc “Đã nhận” theo trạng thái từng gói của UID trong ngày hiện tại, kể cả khi tải lại Landing hoặc đăng nhập lại."
+   ],
+   [
+    "Điều hướng nạp OnG",
+    "Given: Người dùng đã đăng ký nhân vật, sự kiện đang diễn ra và nhiệm vụ nạp đang hiển thị.\nWhen: Người dùng bấm “Nạp OnG ngay”.\nThen: Hệ thống điều hướng sang trang nạp theo đường dẫn cấu hình; không cộng lượt chỉ vì bấm nút."
+   ],
+   [
+    "Chưa đăng nhập",
+    "Given: Khách chưa đăng nhập Landing, sự kiện đang diễn ra.\nWhen: Khách bấm “Nạp OnG ngay”.\nThen: Hệ thống yêu cầu đăng nhập theo US_002; không ghi nhận hoàn thành nhiệm vụ hoặc cộng lượt từ thao tác bấm nút."
+   ],
+   [
+    "Chưa đăng ký nhân vật",
+    "Given: Người dùng đã đăng nhập, sự kiện đang diễn ra nhưng chưa đăng ký server, nhân vật.\nWhen: Người dùng bấm “Nạp OnG ngay”.\nThen: Hệ thống hiển thị SCR_002.1 yêu cầu đăng ký theo US_003; chưa điều hướng nạp từ Landing và chưa ghi nhận lượt khi chưa đăng ký thành công."
+   ],
+   [
+    "Nạp đúng gói",
+    "Given: UID đã đăng ký một server và một nhân vật trên Landing; sự kiện đang diễn ra và UID chưa nhận lượt từ gói nạp tương ứng trong ngày.\nWhen: Hệ thống ghi nhận giao dịch nạp OnG thành công, có giá trị đúng 425, 4.250 hoặc 42.500 OnG và được ghi nhận cho đúng server, nhân vật đã đăng ký trên Landing của UID.\nThen: Hệ thống ghi nhận gói nạp đủ điều kiện và hiển thị nút “Nhận lượt” tương ứng. Chưa cộng lượt quay, chưa chuyển sang “Đã nhận” và chưa ghi lịch sử nhận lượt cho đến khi người dùng nhận lượt thành công trong ngày."
+   ],
+   [
+    "Nạp không đúng gói hoặc giao dịch thất bại",
+    "Given: UID thực hiện giao dịch nạp OnG.\nWhen: Giao dịch không thành công, giá trị giao dịch khác ba gói quy định hoặc giao dịch được ghi nhận cho nhân vật khác với nhân vật đã đăng ký trên Landing.\nThen: Hệ thống không mở quyền nhận lượt từ giao dịch không hợp lệ; không cộng dồn giá trị nhiều giao dịch để xét gói và không xét giao dịch của nhân vật khác."
+   ],
+   [
+    "Nạp thêm trong ngày",
+    "Given: UID đã có giao dịch nạp hợp lệ từ một hoặc nhiều gói trong ngày.\nWhen: UID tiếp tục thực hiện giao dịch nạp thành công.\nThen: Nếu giao dịch hợp lệ thuộc gói chưa đủ điều kiện, hệ thống mở quyền nhận lượt của gói đó. Nếu nạp lại cùng gói trước khi nhận, chỉ giữ một quyền nhận lượt trong ngày. Nếu gói đã nhận, giữ trạng thái “Đã nhận”; không mở thêm quyền nhận lượt. Giao dịch không hợp lệ không làm thay đổi trạng thái gói."
+   ],
+   [
+    "Ngày mới",
+    "Given: Sự kiện vẫn mở.\nWhen: Qua 00:00 GMT+7.\nThen: Hệ thống reset trạng thái nhiệm vụ của từng gói nạp, hiển thị lại nút “Nạp OnG ngay”. Các quyền nhận lượt chưa nhận của ngày trước hết hiệu lực, không được nhận bù. Giữ nguyên số lượt quay đã nhận nhưng chưa sử dụng."
+   ],
+   [
+    "Sự kiện kết thúc",
+    "Given: VH đã đóng sự kiện trên Event Manager.\nWhen: UID nạp mới, bấm “Nhận lượt” hoặc truy cập Landing sau thời điểm kết thúc.\nThen: Không mở quyền nhận lượt mới; không cho nhận lượt từ các gói đủ điều kiện nhưng chưa nhận trước thời điểm kết thúc sự kiện; không cộng lượt. Vẫn xem được nội dung và lịch sử đã ghi nhận."
+   ],
+   [
+    "Nhận lượt thành công",
+    "Given: Người dùng đã đăng nhập, đăng ký nhân vật; sự kiện đang diễn ra, gói nạp đủ điều kiện và UID chưa nhận lượt từ gói tương ứng trong ngày hiện tại.\nWhen: Người dùng bấm “Nhận lượt” tại gói nạp.\nThen: Hệ thống kiểm tra điều kiện, cộng ngay số lượt quay tương ứng khi nhận thành công trong ngày; chuyển gói sang “Đã nhận”, cập nhật số lượt trên cả hai nút Mở quà và ghi một bản ghi lịch sử nhận lượt. Không cộng thêm lượt hoặc tạo thêm lịch sử nếu gửi lại yêu cầu nhận cùng gói trong ngày."
+   ],
+   [
+    "Nạp đúng gói nhưng không bấm Nhận lượt",
+    "Given: Sự kiện đang diễn ra. Người dùng đã nạp đúng gói và hệ thống hiển thị nút “Nhận lượt”.\nWhen: Người dùng không bấm “Nhận lượt” trong ngày.\nThen: Hệ thống không cộng lượt quay, không tạo bản ghi lịch sử nhận lượt. Khi sang ngày mới, quyền nhận lượt của ngày trước hết hiệu lực và người dùng không được nhận bù."
+   ]
+  ],
+  "rules": [
+   "Chỉ xét từng giao dịch OnG thành công có giá trị đúng 425, 4.250 hoặc 42.500 OnG và đúng server/nhân vật đã đăng ký; không cộng dồn nhiều giao dịch hoặc tính giao dịch của nhân vật khác.",
+   "Mỗi UID chỉ có một quyền nhận lượt và được nhận tối đa một lần/ngày cho từng gói. Ba gói được xét độc lập, tối đa 14 lượt/ngày nếu nhận đủ cả ba gói.",
+   "Giao dịch hợp lệ chỉ mở quyền nhận lượt. Người dùng phải bấm “Nhận lượt” thành công trong ngày và trong thời gian sự kiện để được cộng lượt quay và ghi lịch sử. Hệ thống không tự động cộng lượt; không nhận lại quyền đã nhận.",
+   "Trạng thái nhiệm vụ của từng gói reset lúc 00:00 GMT+7. Quyền nhận lượt chưa nhận của ngày trước hết hiệu lực, không được nhận bù. Lượt quay đã nhận nhưng chưa sử dụng được giữ lại. Khi sự kiện kết thúc, không cho nhận lượt từ các gói chưa nhận."
+  ],
+  "ui": "Danh sách gói nạp | Nhóm thẻ | Hiển thị 03 thẻ gói nạp theo thứ tự: 425 OnG, 4.250 OnG và 42.500 OnG. | Các gói được xét độc lập.\nGiá trị gói nạp | Text / Number | Hiển thị giá trị OnG cần nạp tương ứng với từng gói. | \nSố lượt quay | Text / Number | Hiển thị số lượt quay được nhận tương ứng: 425 OnG – 1 lượt; 4.250 OnG – 3 lượt; 42.500 OnG – 10 lượt. | \nHình ảnh | Image | Hiển thị hình ảnh minh họa tương ứng với từng gói nạp theo thiết kế. | \nNạp OnG ngay | Button | Hiển thị khi gói nạp chưa đủ điều kiện nhận lượt. Bấm để kiểm tra điều kiện và điều hướng đến trang nạp OnG. | US_007, AC-02–AC-04.\nNhận lượt | Button | Hiển thị nút màu xanh khi gói nạp đủ điều kiện nhưng chưa nhận lượt trong ngày. Bấm để nhận lượt theo US_007, AC-10. | Không được nhận bù sang ngày mới (AC-11).\nĐã nhận | Button / Disabled | Hiển thị sau khi người dùng nhận lượt thành công. Không cho nhận lại từ gói tương ứng trong ngày. | "
+ },
+ {
+  "key": 25,
+  "version": "1.0",
+  "source": "T031 · US_008_Mở quà ngẫu nhiên",
+  "actor": "Người dùng",
+  "goal": "Sử dụng lượt quay tích lũy để mở 1 lượt hoặc 5 lượt",
+  "benefit": "Nhận phần thưởng ngẫu nhiên gửi về nhân vật đã đăng ký",
+  "ac": [
+   [
+    "Xem khu vực Mở quà",
+    "Given: Landing đã tải thành công.\nWhen: Khách hoặc người dùng xem khu vực Mở quà.\nThen: Hệ thống hiển thị hai nút “Mở 1 lượt (còn lại X)” và “Mở 5 lượt (còn lại X)”; X bằng 0 khi chưa đăng nhập, hoặc số lượt quay còn lại của UID khi đã đăng nhập."
+   ],
+   [
+    "Chưa đăng nhập",
+    "Given: Khách chưa đăng nhập Landing.\nWhen: Khách bấm Mở 1 lượt hoặc Mở 5 lượt.\nThen: Hệ thống yêu cầu đăng nhập theo US_002, không trừ lượt hoặc ghi nhận kết quả mở quà."
+   ],
+   [
+    "Chưa đăng ký nhân vật",
+    "Given: Người dùng đã đăng nhập, sự kiện đang diễn ra nhưng chưa đăng ký server, nhân vật.\nWhen: Người dùng bấm Mở 1 lượt hoặc Mở 5 lượt.\nThen: Hệ thống hiển thị SCR_002.1 yêu cầu đăng ký nhân vật theo US_003; chưa trừ lượt hoặc thực hiện mở quà khi chưa đăng ký thành công."
+   ],
+   [
+    "Mở 1 lượt",
+    "Given: Người dùng đã đăng ký nhân vật, sự kiện đang diễn ra và còn ít nhất 1 lượt.\nWhen: Người dùng bấm “Mở 1 lượt”.\nThen: Hệ thống hiển thị SCR_008.3 – Popup xác nhận sử dụng 01 lượt quay. Chưa trừ lượt, chưa xác định hoặc gửi phần thưởng và chưa ghi lịch sử nhận quà tại thời điểm hiển thị popup."
+   ],
+   [
+    "Mở 5 lượt",
+    "Given: Người dùng đã đăng ký nhân vật, sự kiện đang diễn ra và còn ít nhất 5 lượt.\nWhen: Người dùng bấm “Mở 5 lượt”.\nThen: Hệ thống hiển thị SCR_008.3 – Popup xác nhận sử dụng 05 lượt quay. Chưa trừ lượt, chưa xác định hoặc gửi phần thưởng và chưa ghi lịch sử nhận quà tại thời điểm hiển thị popup."
+   ],
+   [
+    "Không đủ lượt mở quà",
+    "Given: Người dùng đã đăng ký nhân vật, sự kiện đang diễn ra và số lượt còn lại dưới 1 khi chọn Mở 1 lượt hoặc dưới 5 khi chọn Mở 5 lượt.\nWhen: Người dùng bấm nút Mở quà tương ứng dù nút hiển thị màu xám.\nThen: Hệ thống hiển thị SCR_008.2 – Popup thông báo không đủ lượt, không hiển thị SCR_008.3. Không trừ lượt, không phát sinh phần thưởng. Bấm Xác nhận hoặc X chỉ đóng popup, không điều hướng."
+   ],
+   [
+    "Trả thưởng",
+    "Given: Người dùng có kết quả mở quà hợp lệ và đã đăng ký nhân vật.\nWhen: Hệ thống xử lý trả thưởng.\nThen: Phần thưởng được gửi qua thư ingame cho UID/nhân vật đã đăng ký."
+   ],
+   [
+    "Sự kiện kết thúc",
+    "Given: VH đã đóng sự kiện trên Event Manager.\nWhen: Người dùng truy cập hoặc thao tác tại khu vực Mở quà.\nThen: Hệ thống không cho mở quà mới hoặc trừ lượt; vẫn hiển thị nội dung và lịch sử đã ghi nhận."
+   ],
+   [
+    "Xác nhận mở quà thành công",
+    "Given: SCR_008.3 đang hiển thị; phiên đăng nhập hợp lệ, sự kiện đang diễn ra, nhân vật đã đăng ký hợp lệ và đủ lượt quay.\nWhen: Người dùng bấm “Xác nhận”.\nThen: Hệ thống kiểm tra lại điều kiện, xác định 1 hoặc 5 phần quà theo tỷ lệ cấu hình; khi xử lý thành công, ghi nhận quà, trừ số lượt tương ứng, gửi thưởng theo AC-07, cập nhật số lượt trên cả hai nút Mở quà, ghi lịch sử riêng từng phần quà và hiển thị SCR_008.1. Bấm “Xác nhận” hoặc Đóng (X) tại popup kết quả chỉ đóng popup, không cấp lại quà."
+   ],
+   [
+    "Hủy xác nhận",
+    "Given: SCR_008.3 đang hiển thị.\nWhen: Người dùng bấm “Hủy” hoặc Đóng (X).\nThen: Hệ thống đóng popup, quay lại Landing; không trừ lượt, không phát sinh phần thưởng hoặc lịch sử nhận quà; giữ nguyên số lượt và trạng thái trước đó."
+   ],
+   [
+    "Điều kiện không còn hợp lệ",
+    "Given: SCR_008.3 đang hiển thị.\nWhen: Người dùng bấm “Xác nhận” nhưng phiên đăng nhập hết hạn, sự kiện đã kết thúc, đăng ký nhân vật không còn hợp lệ hoặc số lượt không còn đủ.\nThen: Hệ thống không thực hiện mở quà, không trừ lượt và không ghi lịch sử. Hết phiên: yêu cầu đăng nhập lại theo US_002; sự kiện kết thúc: xử lý theo AC-08; chưa đăng ký: yêu cầu đăng ký theo US_003; thông tin đăng ký không còn hợp lệ: không cho mở quà; không đủ lượt: hiển thị SCR_008.2."
+   ]
+  ],
+  "rules": [
+   "Chỉ xử lý mở quà sau khi người dùng xác nhận; hệ thống kiểm tra lại sự kiện đang diễn ra, phiên đăng nhập hợp lệ, nhân vật đã đăng ký và đủ lượt. Mỗi yêu cầu chỉ xử lý một lần; chỉ trừ lượt, gửi thưởng và ghi lịch sử khi xử lý thành công. Nếu điều kiện không hợp lệ, không phát sinh quà hoặc trừ lượt.",
+   "Không giới hạn số phần thưởng theo UID hoặc từng loại quà; số lượt mở bị giới hạn bởi số lượt hiện có và thời gian sự kiện.",
+   "Phần thưởng được xác định theo tỷ lệ do VH quản lý trên Event Manager; cho phép nhận phần thưởng trùng nhau; Landing không đặc tả thuật toán xác định kết quả.",
+   "Phần thưởng được gửi qua thư ingame cho UID/nhân vật đã đăng ký."
+  ],
+  "ui": "Mở 1 lượt | Button | Hiển thị “Mở 1 lượt (còn lại X)”. Khi còn ít nhất 1 lượt: hiển thị màu xanh theo thiết kế. Khi còn 0 lượt: hiển thị màu xám. Khi bấm và đủ điều kiện, mở SCR_008.3 để xác nhận trước khi quay. | \nMở 5 lượt | Button | Hiển thị “Mở 5 lượt (còn lại X)”. Khi còn ít nhất 5 lượt: hiển thị màu đỏ theo thiết kế. Khi còn dưới 5 lượt: hiển thị màu xám. Khi bấm và đủ điều kiện, mở SCR_008.3 để xác nhận trước khi quay. | \nTrạng thái không đủ lượt | Button | Nút màu xám vẫn cho phép bấm; xử lý theo US_008, AC-02, AC-03, AC-06 và AC-08. | \nSố lượt còn lại (X) | Number | Hiển thị số lượt còn lại của UID đang đăng nhập trên cả hai nút Mở quà. Khi chưa đăng nhập, hiển thị 0. | \nHình ảnh phần thưởng | Image | Hiển thị hình minh họa quà theo thiết kế. | \nThông báo | Text | Hiển thị “CHÚC MỪNG BẠN ĐÃ NHẬN ĐƯỢC:”. | \nDanh sách quà | Text / List | Mở 1 lượt: hiển thị 1 tên quà. Mở 5 lượt: hiển thị 5 tên quà trong cùng popup, cho phép trùng tên. | Chưa có ảnh Mở 1 lượt.\nXác nhận | Button | Đóng popup kết quả, trở về Landing. | Không cấp lại quà (AC-09).\nĐóng (X) | Button / Icon | Đóng popup, giữ nguyên kết quả đã ghi nhận. | \nTiêu đề | Text | Hiển thị “Thông báo”. | \nNội dung | Text | Không đủ lượt cho lần mở quà này. Hãy làm nhiệm vụ để nhận thêm lượt nhé | \nXác nhận | Button | Đóng popup và quay lại vị trí hiện tại trên Landing Page, không điều hướng. | \nĐóng | Button / Icon | Đóng popup, giữ nguyên vị trí hiện tại trên Landing. | \nTiêu đề | Text | Hiển thị “THÔNG BÁO”. | \nNội dung | Text | Hiển thị “Bạn chắc chắn muốn sử dụng X lượt quay?” | X = 01 hoặc 05; hiển thị đúng số lượt sẽ sử dụng.\nHủy | Button | Đóng popup và quay lại Landing; không trừ lượt, không phát sinh phần thưởng hoặc lịch sử nhận quà. | AC-10.\nXác nhận | Button | Kiểm tra lại điều kiện và thực hiện mở quà theo US_008, AC-09; nếu không hợp lệ, xử lý theo AC-11. | \nĐóng (X) | Button / Icon | Đóng popup, tương tự nút Hủy. | AC-10."
+ },
+ {
+  "key": 1,
+  "version": "1.0",
+  "source": "T037 Server · US_001_Xem thông tin landing page",
+  "actor": "Khách; Người dùng",
+  "goal": "xem nội dung landing, thể lệ, thông tin đăng ký và lịch sử",
+  "benefit": "nắm được cách tham gia, thời hạn và các phần thưởng đã nhận",
+  "ac": [
+   [
+    "Truy cập landing page",
+    "Given: Landing page đã được công bố; thiết bị có kết nối Internet.\nWhen: Khách hoặc người dùng truy cập URL landing Server mới: Link dự kiến: https://tamquocdaiminhtinh.vplay.vn/servermoi                            \nThen: Hệ thống hiển thị landing page server mới SCR1_Landing page. Khách được xem nội dung công khai mà không phải đăng nhập."
+   ],
+   [
+    "Điều hướng đến hoạt động",
+    "Given:  Landing page đã tải thành công.\nWhen: Người dùng chọn một mục điều hướng.\nThen: Hệ thống điều hướng đến đúng khu vực được chọn."
+   ],
+   [
+    "Xem thể lệ",
+    "Given:  Người dùng đang ở landing page.\nWhen: Người dùng chọn “Thể lệ”.\nThen: Hệ thống mở popup SCR3_Pop up thể lệ, hiển thị đầy đủ thể lệ."
+   ],
+   [
+    "Xem thông tin đã đăng ký",
+    "Given: Người dùng đã đăng nhập và đăng ký nhân vật thành công.\nWhen: Người dùng chọn “Thông tin đăng ký”.\nThen: Hệ thống mở SCR2_Pop up Thông tin đăng ký với đúng server và nhân vật đã lưu ở trạng thái chỉ   đọc; hiển thị “Bạn đã đăng ký thông tin thành công.” và không cho đăng ký lại."
+   ],
+   [
+    "Xem thông tin khi chưa đăng ký",
+    "Given: Người dùng đã đăng nhập nhưng chưa đăng ký nhân vật.\nWhen: Người dùng chọn “Thông tin đăng ký”.\nThen: Hệ thống mở  SCR2_Pop up Thông tin đăng ký để chọn nhân vật theo US_003"
+   ],
+   [
+    "Xem chức năng cá nhân khi chưa đăng nhập",
+    "Given: Khách chưa đăng nhập landing.\nWhen: Khách chọn “Thông tin đăng ký” hoặc “Lịch sử”.\nThen: Hệ thống yêu cầu đăng nhập theo US_002; chưa hiển thị dữ liệu cá nhân."
+   ],
+   [
+    "Xem thời gian tham gia",
+    "Given: Người dùng đã đăng ký nhân vật.\nWhen: Người dùng mở lại landing hoặc đăng nhập lại.\nThen: Hệ thống hiển thị số ngày còn lại theo thời hạn đã lưu."
+   ],
+   [
+    "Xem landing khi hết thời hạn",
+    "Given: Thời điểm hiện tại đã vượt thời điểm kết thúc lượt tham gia.\nWhen: Người dùng xem landing.\nThen: Hệ thống không cho nhận quà tại các hoạt động; không xem lại được lịch sử, thông tin trước đó của tài khoản."
+   ],
+   [
+    "Xem lịch sử nhận thưởng",
+    "Given: Người dùng đã đăng nhập và có lần nhận thưởng thành công.\nWhen: Người dùng chọn “Lịch sử”.\nThen: Hệ thống mở SCR_004, hiển thị STT, tên hoạt động/mốc quà và thời gian nhận của đúng UID, sắp xếp mới nhất trước. Mỗi lần nhận một mốc là một bản ghi."
+   ],
+   [
+    "Chưa có lịch sử nhận thưởng",
+    "Given:   Người dùng đã đăng nhập và chưa nhận thưởng thành công.\nWhen: Người dùng chọn “Lịch sử”.\nThen: Hệ thống mở SCR_004 và hiển thị “Chưa có lịch sử nhận quà.”; không hiển   thị mốc mới đạt điều kiện như một lần đã nhận."
+   ],
+   [
+    "Đóng popup thông tin",
+    "Given: Popup thể lệ, thông tin đăng ký hoặc lịch sử đang mở.\nWhen: Người dùng chọn nút đóng.\nThen: Hệ thống đóng popup, trở về landing tại vị trí trước đó; giữ nguyên phiên đăng nhập và dữ liệu đã ghi nhận."
+   ]
+  ],
+  "rules": [
+   "Landing gồm bốn hoạt động diễn ra đồng thời: Nạp tích lũy, Nạp đúng gói, Nạp 7 ngày và Điểm danh 7 ngày.",
+   "Khách được xem nội dung landing và thể lệ mà không cần đăng nhập.",
+   "Thông tin đăng ký và lịch sử chỉ được hiển thị cho UID đang đăng nhập.",
+   "Thời hạn tham gia là 14 ngày tính từ khi đăng ký nhân vật thành công; ngày đăng ký được tính là ngày 1.",
+   "Thời điểm kết thúc là 23:59:59 của ngày đăng ký cộng 13 ngày lịch theo múi giờ chương trình.",
+   "Khi hết thời hạn, cả bốn hoạt động ngừng ghi nhận điều kiện mới và không cho nhận quà, kể cả mốc đã đạt nhưng chưa nhận.",
+   "Lịch sử   chỉ ghi các lần nhận thưởng thành công; mỗi mốc nhận thành công tạo một bản ghi, không tách theo từng vật phẩm trong mốc.",
+   "Quà của chương trình là vật phẩm ingame, không quy đổi thành tiền mặt hoặc hiện vật."
+  ],
+  "ui": "Khu vực Banner và nhận diện game | Image / Text |  | \nBanner | Video | Hiển thị banner, logo, nội dung giới thiệu và cảnh báo theo bộ thiết kế T037 Landing server mới vận hành đã gửi. | \nCác nút điều hướng | Button + QRcode | QRcode: Scan điều hướng đến app trên Google Play/ Apple store tùy theo hệ điều hành của người dùng. Tải game Apple Store: Điều hướng đến app trên Apple Store Tải game Google Play: Điều hướng đến app trên Google Play Tải APK: Tải file APK về thiết bị. | \nĐiều hướng các trang 1-5 | Anchor navigation | Điều hướng lần lượt đến banner và bốn khu vực hoạt động trên landing. | Thành phần hoạt động: xem US_004–US_007.\nMenu chức năng | Navigation | Gồm: Thể lệ Thông tin đăng ký Lịch sử Khu vực tài khoản: TH chưa Đăng nhập --> Hiển thị nút Đăng nhập TH đã đăng nhập --> chuyển thành nút Đăng xuất | \nKhu vực Tích lũy nạp |  | Tham chiếu SCR005 | \nKhu vực Nạp đúng gói |  | Tham chiếu SCR006 | \nKhu vực Nạp liên tiếp 7 ngày |  | Tham chiếu SCR007 | \nKhu vực Điểm danh 7 ngày |  | Tham chiếu SCR008 | \nFooter |  | Như thiết kế | \nTiêu đề | Text | Thông tin đăng ký | \nChọn máy chủ (*) | Dropdown | Chọn vào hiển thị danh sách server để người dùng chọn. Người dùng chỉ được chọn 1 server. | \nChọn nhân vật (*) | Dropdown | Chọn vào hiển thị danh sách nhân vật để người dùng chọn. Người dùng chỉ được chọn một nhân vật. | \nCập nhật | Button | Khi bấm, hệ thống kiểm tra nhân vật đã chọn và điều kiện tham gia. Nếu hợp lệ, lưu liên kết nhân vật với tài khoản, ghi nhận thời điểm bắt đầu tham gia và thông báo đăng ký thành công. | \nĐóng | Button | Khi bấm, đóng popup và trở lại landing. Nếu chưa đăng ký thành công thì không lưu lựa chọn thành lượt tham gia. | \nTiêu đề | Text | Thông tin đăng ký | \nChọn máy chủ (*) | Read only | Hiển thị tên server đã chọn trước đó | \nChọn nhân vật (*) | Read only | Hiển thị tên nhân vật đã chọn trước đó và không cho phép sửa. | \nLưu ý | Text | Hiển thị cố định như thiết kế - dưới trường Nhân vật để người dùng đọc trước khi xác nhận. | \nDòng thông báo | Text | \"Bạn đã đăng ký nhân vật\" | \nĐóng | Button | Khi bấm, đóng popup và trở lại landing. | \nTiêu đề và nội dung thể lệ | Text / Read-only | Hiển thị tiêu đề “Thể lệ” và toàn bộ nội dung thể lệ sự kiện. | \nVùng nội dung và đóng popup | Scroll / Button | Cho phép cuộn khi nội dung dài. Nút đóng để trở về vị trí landing trước đó. | \nTiêu đề | Text | Hiển thị “Lịch sử”. | \nDanh sách lịch sử | Table |  | \nSTT | Number | Đánh số bản ghi theo thứ tự hiển thị, bắt đầu từ 1. | \nTên hoạt động và mốc quà | Text | Hiển thị tên hoạt động, mốc quà đã nhận và kết quả nhận thưởng. Cấu trúc: [Tên hoạt động] – [Mốc quà] – Thành công. | Ví dụ: - \"Điểm danh 7 ngày: 1/7 ngày - Thành công\"; - \"Nạp đúng gói: 30NP - Thành công.\"\nThời gian nhận | DateTime | Hiển thị thời điểm người dùng nhận quà thành công, theo định dạng DD/MM/YYYY HH:mm:ss | \nTrạng thái không có dữ liệu | Text | Hiển thị “Chưa có lịch sử nhận quà.” khi danh sách rỗng. | \nĐóng popup | Button / Icon | Đóng popup Lịch sử, trở về landing page. | ",
+  "preset": {}
+ },
+ {
+  "key": 2,
+  "version": "1.0",
+  "source": "T037 Server · US_002: Đăng nhập",
+  "actor": "Khách",
+  "goal": "đăng nhập bằng tài khoản ON Live ID",
+  "benefit": "sử dụng các chức năng dành cho tài khoản trên landing",
+  "ac": [
+   [
+    "Điều hướng đăng nhập",
+    "Given: Khách chưa đăng nhập landing.\nWhen: Khách chọn nút “Đăng nhập” tteen Landing hoặc chọn \"Đăng nhập\" từ các thông báo yêu cầu đăng nhập.\nThen: Hệ thống điều hướng đến hệ thống ON Live ID để xác thực tài khoản."
+   ],
+   [
+    "Chưa có tài khoản",
+    "Given: Người dùng đang ở hệ thống tài khoản ON Live ID.\nWhen: Người dùng chọn đăng ký tài khoản.\nThen: ON Live ID xử lý đăng ký theo cơ chế hiện hành."
+   ],
+   [
+    "Hủy đăng nhập",
+    "Given: Người dùng chưa hoàn tất xác thực.\nWhen: Người dùng hủy đăng nhập.\nThen: Không tạo phiên mới và không ghi nhận đăng nhập; khách vẫn xem được nội dung công khai trên landing."
+   ],
+   [
+    "Đăng xuất",
+    "Given: Người dùng đang đăng nhập landing.\nWhen: Người dùng chọn và xác nhận đăng xuất.\nThen: Hệ thống kết thúc phiên, chuyển về trạng thái chưa đăng nhập và ngừng hiển thị dữ liệu cá nhân; giữ nguyên thông tin, tiến độ và lịch sử đã lưu."
+   ],
+   [
+    "Hủy đăng xuất",
+    "Given: Hệ thống đang yêu cầu xác nhận đăng xuất.\nWhen: Người dùng chọn hủy.\nThen: Hệ thống đóng xác nhận và giữ nguyên phiên hiện tại."
+   ],
+   [
+    "Đăng nhập bằng tài khoản khác",
+    "Given: Tài khoản A đã đăng xuất khỏi landing.\nWhen: Tài khoản B đăng nhập thành công.\nThen: Hệ thống chỉ hiển thị thông tin và dữ liệu của TK B; không tiếp tục hiển thị dữ liệu riêng của TK A."
+   ]
+  ],
+  "rules": [
+   "Việc xác thực và đăng ký tài khoản thuộc hệ thống ON Live ID; landing không có cơ chế tài khoản riêng.",
+   "Đăng nhập thành công chưa đồng nghĩa đã đăng ký nhân vật tham gia chương trình."
+  ],
+  "ui": "",
+  "preset": {}
+ },
+ {
+  "key": 4,
+  "version": "1.0",
+  "source": "T037 Server · US_003: Đăng ký nhân vật tham gia",
+  "actor": "Người dùng",
+  "goal": "chọn nhân vật để đăng ký tham gia chương trình",
+  "benefit": "xác định nhân vật nhận thưởng và bắt đầu thời hạn tham gia",
+  "ac": [
+   [
+    "Đăng ký nhân vật tại popup đăng ký",
+    "Given: Người dùng đã đăng nhập thành công. Hệ thống tự động mở popup SCR2_Pop up Thông tin đăng ký.\nWhen: Người dùng chọn server, nhận vật > Cập nhật.\nThen: Hệ thống lưu lựa chọn của người dùng."
+   ],
+   [
+    "Đăng ký nhân vật tại mục \"Thông tin đăng ký\"",
+    "Given: Người dùng đã đăng nhập và chưa đăng ký nhân vật\nWhen: Người dùng chọn menu “Thông tin đăng ký” \nThen: Hệ thống mở SCR2_Pop up Thông tin đăng ký để người dùng đăng ký."
+   ],
+   [
+    "Chọn nhân vật",
+    "Given: Popup đăng ký đang mở; TK chưa chọn nhân vật.\nWhen: Người dùng chọn máy chủ, nhân vật trong danh sách > bấm Đăng ký\nThen: Hệ thống xác định TK gắn với nhân vật đã chọn. Kích hoạt chương trình của TK. Không cho phép thay đổi nhân vật."
+   ],
+   [
+    "Đóng khi chưa đăng ký",
+    "Given:   Người dùng đã chọn thông tin nhưng chưa đăng ký thành công.\nWhen: Người dùng đóng popup.\nThen: Hệ thống trở lại landing, không tạo lượt tham gia và không bắt đầu thời hạn 14 ngày."
+   ],
+   [
+    "Xem lại sau đăng ký",
+    "Given:  TK đã đăng ký thành công.\nWhen: Người dùng mở lại Thông tin đăng ký.\nThen: Hệ thống hiển thị thông tin nhân vật đã chọn trước đó, chỉ xem."
+   ],
+   [
+    "Chưa đăng nhập",
+    "Given:   Khách chưa có phiên đăng nhập.\nWhen: Khách yêu cầu đăng ký nhân vật.\nThen: Hệ thống popup yêu cầu đăng nhập \"Bạn chưa đăng nhập. Vui lòng đăng nhập để tiếp tục\""
+   ]
+  ],
+  "rules": [
+   "Mỗi TK chỉ được đăng ký tham gia một lần trong toàn chương trình.",
+   "Mỗi lượt tham gia chỉ liên kết một server và một nhân vật duy nhất.",
+   "Server và nhân vật không được thay đổi sau khi đăng ký thành công.",
+   "Không yêu cầu phát sinh giao dịch nạp trước khi đăng ký nhân vật.",
+   "Bốn hoạt động dùng chung thông tin nhân vật đã đăng ký; không đăng ký riêng theo từng hoạt động.",
+   "Thời hạn bắt đầu từ thời điểm đăng ký nhân vật thành công và kết thúc theo cách tính tại US_001.",
+   "Chỉ dữ liệu hợp lệ gắn với nhân vật tham gia, phát sinh trong thời hạn, được xét cho các hoạt động."
+  ],
+  "ui": "",
+  "preset": {}
+ },
+ {
+  "key": 14,
+  "version": "1.0",
+  "source": "T037 Server · US_004 Theo dõi và nhận thưởng nạp tích lũy 7 ngày",
+  "actor": "Người dùng đã đăng ký nhân vật",
+  "goal": "theo dõi tổng NP đã nạp và nhận quà tại các mốc đạt điều kiện",
+  "benefit": "nhận phần thưởng tương ứng với giá trị nạp tích lũy",
+  "ac": [
+   [
+    "Xem tiến độ tích lũy",
+    "Given: Người dùng đã đăng nhập và đăng ký nhân vật.\nWhen: Người dùng xem khu vực Nạp tích lũy.\nThen: Hệ thống hiển thị tổng NP hợp lệ, ngày tham gia trong thời hạn 14 ngày và 8 mốc thưởng với trạng thái tương ứng của tài khoản."
+   ],
+   [
+    "Cập nhật sau khi nạp",
+    "Given: Người dùng đã có giao dịch nạp thành công trong thời hạn tham gia.\nWhen: Người dùng chọn “Cập nhật”.\nThen: Hệ thống lấy dữ liệu mới nhất, cập nhật tổng NP và trạng thái các mốc. Tải lại nhiều lần không cộng lặp giao dịch đã được ghi nhận."
+   ],
+   [
+    "Nhận quà của mốc đủ điều kiện",
+    "Given: Người dùng còn thời hạn; tổng NP đạt mốc và chưa nhận quà.\nWhen: Người dùng chọn “Nhận quà” tại mốc.\nThen: Hệ thống gửi đúng vật phẩm, số lượng của mốc qua thư ingame; đổi mốc   thành “Đã nhận” và ghi lịch sử theo US_001."
+   ],
+   [
+    "Nhận bù mốc đã đạt",
+    "Given: Mốc đã đủ điều kiện ở ngày trước, chưa nhận; lượt tham gia vẫn còn thời hạn.\nWhen: Người dùng chọn “Nhận quà” ở mốc đó vào ngày sau.\nThen: Hệ thống cho nhận quà mà không yêu cầu nạp thêm trong ngày nhận; cập nhật trạng thái và lịch sử như AC-03."
+   ],
+   [
+    "Chưa đạt mốc tích lũy",
+    "Given: Tổng NP hợp lệ chưa đạt ngưỡng của mốc đang xét.\nWhen: Người dùng bấm Nhận quà tại mốc thưởng.\nThen: Hệ thống hiển thị popup thông báo: \"Chưa đủ điều kiện nhận thưởng do chưa đạt mốc. Hãy nạp thêm để được nhận thưởng.\""
+   ],
+   [
+    "Mốc tích lũy đã nhận",
+    "Given: Mốc tích lũy đã nhận thành công.\nWhen: Người dùng xem lại mốc hoặc tải lại landing.\nThen: Mốc giữ trạng thái “Đã nhận”; không cho nhận thêm lần nữa."
+   ],
+   [
+    "Chưa đăng nhập",
+    "Given: Khách chưa có phiên đăng nhập.\nWhen: Khách yêu cầu nhận quà.\nThen: Hệ thống hiển thị popup yêu cầu đăng nhập theo US_002; chưa trao thưởng:"
+   ],
+   [
+    "Chưa đăng ký nhân vật",
+    "Given: Người dùng đã đăng nhập nhưng chưa đăng ký nhân vật.\nWhen: Người dùng yêu cầu nhận quà.\nThen: Hệ thống mở popup yêu cầu đăng ký nhân vật theo US_003; chưa trao thưởng:"
+   ],
+   [
+    "Hết thời hạn nhận quà",
+    "Given: Thời gian tham gia đã kết thúc, kể cả khi còn mốc đã đạt nhưng chưa nhận.\nWhen: Người dùng yêu cầu nhận quà tích lũy.\nThen: Hệ thống thông báo sự kiện đã kết thúc đối với tài khoản và không cho nhận quà."
+   ],
+   [
+    "Hết quà",
+    "Given: Đủ điều kiện nhận quà, bấm nhận quà \nWhen: Chương trình đã phát hết giftcode của ngày\nThen: Hệ thống popup thông báo \"Giftcode của phần quà này đã hết. Vui lòng liên hệ hỗ trợ để được hướng dẫn\""
+   ]
+  ],
+  "rules": [
+   "Đơn vị xét giá trị nạp là NP (Ngân phiếu).",
+   "Tổng tích lũy bằng tổng NP của các giao dịch hợp lệ",
+   "Các mốc tích lũy là 68, 128, 328, 648, 1.288, 2.888, 3.888 và 5.888 NP.",
+   "Tổng NP đạt hoặc vượt ngưỡng nào thì mốc đó đủ điều kiện nhận ngay.",
+   "Nhiều giao dịch trong cùng ngày đều được cộng vào tổng NP.",
+   "Mỗi mốc được nhận một lần trong lượt tham gia.",
+   "Nhận quà không làm giảm tổng NP tích lũy.",
+   "Mốc đã đạt nhưng chưa nhận được nhận bù trong thời hạn tham gia.",
+   "Giao dịch được tính cho các hoạt động khác. Ví dụ:\nNgười dùng mua đúng gói 150 NP hợp lệ; đây là ngày nạp đầu tiên của lượt tham gia. --> Tổng tích lũy tăng 150 NP; gói 150 NP được xét theo Thưởng nạp tích lũy theo mốc; Thưởng nạp đúng gói; Thưởng nạp 7 ngày. Quyền nhận từng hoạt động độc lập."
+  ],
+  "ui": "Tiêu đề | Văn bản / hình ảnh | Hiển thị tên hoạt động “TÍCH LŨY NẠP 7 NGÀY”. | \nThông tin hoạt động | Văn bản | Hiển thị điều kiện tham gia, thời hạn và cách nhận thưởng: đăng ký nhân vật tham gia; thời hạn cá nhân là 14 ngày, ngày đăng ký tính là ngày 1; tích lũy NP đạt mốc nào được nhận thưởng mốc đó; mỗi mốc chỉ nhận một lần. | \nTổng NP đã nạp | Văn bản và số | Hiển thị “Số NP đã nạp: [Tổng NP]”. Giá trị là tổng NP hợp lệ được ghi nhận cho nhân vật đã đăng ký trong thời gian tham gia. Mặc định bằng 0 khi chưa phát sinh nạp hợp lệ. | \nNgày sự kiện | Văn bản và số | Hiển thị “Ngày sự kiện: [X]/14”, trong đó X là ngày tham gia tính từ ngày đăng ký nhân vật thành công. | \nDanh sách mốc thưởng | Danh sách thẻ | Hiển thị 8 thẻ mốc thưởng, sắp xếp theo giá trị NP tăng dần. Mỗi thẻ gồm các vật phẩm thưởng, giá trị NP cần đạt và nút nhận quà. | \nPhần thưởng của mốc | Nhóm biểu tượng vật phẩm | Hiển thị các vật phẩm và số lượng tương ứng được nhận tại mốc. | \nGiá trị mốc nạp | Văn bản và số | Hiển thị “[Giá trị] NP” trên từng thẻ. Mốc đủ điều kiện khi tổng NP tích lũy lớn hơn hoặc bằng giá trị này. | \nNhận quà | Nút | Cho phép nhận thưởng của mốc khi đủ điều kiện, chưa nhận và còn thời hạn tham gia. Nhận thành công thì cập nhật trạng thái mốc và ghi lịch sử nhận thưởng. | TH đã nhận hiển thị nút thành \"Đã nhận\" và không thể tương tác.\nCập nhật | Nút | Khi nhấn, tải lại tổng NP đã nạp, ngày sự kiện và trạng thái các mốc thưởng theo dữ liệu mới nhất. | ",
+  "preset": {
+   "payment": "Nạp tích lũy",
+   "multi": "Nhận tất cả mốc đủ điều kiện"
+  }
+ },
+ {
+  "key": 13,
+  "version": "1.0",
+  "source": "T037 Server · US_005: Theo dõi và nhận thưởng nạp đúng gói",
+  "actor": "Người dùng đã đăng ký nhân vật",
+  "goal": "xem các gói quà áp dụng và nhận quà khi nạp đúng gói",
+  "benefit": "nhận phần thưởng của từng gói đã đáp ứng điều kiện",
+  "ac": [
+   [
+    "Xem các gói thưởng",
+    "Given: Người dùng đã đăng nhập và đăng ký nhân vật.\nWhen: Người dùng xem khu vực Nạp đúng gói.\nThen: Hệ thống hiển thị các gói 30, 60 và 150 NP, phần thưởng và trạng thái nhận của từng gói."
+   ],
+   [
+    "Mở thưởng khi mua đúng gói",
+    "Given: Người dùng có giao dịch hợp lệ mua đúng gói 60 NP trong thời hạn tham gia.\nWhen: Người dùng xem lại khu vực Nạp đúng gói sau khi giao dịch được ghi nhận.\nThen: Mốc gói 60 NP đủ điều kiện nhận ngay"
+   ],
+   [
+    "Nhận quà đúng gói",
+    "Given: Gói đã đủ điều kiện, chưa nhận và người dùng còn thời hạn.\nWhen: Người dùng chọn “Nhận quà” tại gói ngay sau khi điều kiện được ghi nhận.\nThen: Hệ thống gửi đúng phần thưởng của gói qua thư ingame, chuyển thành “Đã   nhận” và ghi lịch sử theo US_001."
+   ],
+   [
+    "Mua lại gói đã nhận",
+    "Given:   Người dùng đã nhận quà gói 30 NP.\nWhen: Người dùng nạp thêm đúng gói 30 NP và xem lại hoạt động.\nThen: Gói 30 NP vẫn ở trạng thái “Đã nhận”, không cấp lại quà; giao dịch mới   vẫn được xét ở US_004 và US_006 theo điều kiện riêng."
+   ],
+   [
+    "Hết thời hạn nhận quà",
+    "Given: Lượt tham gia đã kết thúc.\nWhen: Người dùng yêu cầu nhận quà gói.\nThen: Hệ thống hiển thị trạng thái kết thúc theo US_001 và không trao quà."
+   ]
+  ],
+  "rules": [
+   "Các gói áp dụng là 30, 60 và 150 NP.",
+   "Chỉ giao dịch mua đúng gói được chỉ định và hợp lệ theo US_003 mới mở quyền nhận của gói đó.",
+   "Không cộng nhiều giao dịch gói nhỏ để đáp ứng một gói lớn.",
+   "Mua gói lớn không tự mở quà của các gói nhỏ.",
+   "Mỗi gói được nhận thưởng một lần trong lượt tham gia.",
+   "Các gói được xét độc lập, không bắt buộc nhận theo thứ tự giá trị.",
+   "Đủ điều kiện chỉ mở quyền nhận; người dùng phải bấm “Nhận quà” trên landing để nhận thưởng."
+  ],
+  "ui": "Tiêu đề | Văn bản / hình ảnh | Hiển thị “NẠP ĐÚNG GÓI”. | \nDanh sách gói nạp | Nhóm thẻ | Hiển thị 3 thẻ: Gói 30 NP, Gói 60 NP, Gói 150 NP. Mỗi thẻ gồm tên gói, vùng hình ảnh phần thưởng và nút nhận quà. | \nTên gói | Văn bản | Hiển thị “GÓI [Giá trị] NP”, xác định gói người dùng cần nạp để đủ điều kiện nhận thưởng. | \nHình ảnh phần thưởng | Hình ảnh | Hiển thị hình đại diện phần thưởng của từng gói tại vùng tròn ở giữa thẻ. | \nNhận quà | Nút | Hiển thị tại từng thẻ. Cho phép nhận khi người dùng đã đăng ký nhân vật, có giao dịch nạp thành công đúng gói, chưa nhận thưởng gói đó và còn thời hạn tham gia. | Khi nhận thành công: gửi quà về nhân vật đã đăng ký, chuyển nút sang “Đã nhận” và ghi lịch sử nhận thưởng.",
+  "preset": {
+   "payment": "Đúng mệnh giá",
+   "claim": "Người chơi bấm nhận"
+  }
+ },
+ {
+  "key": 16,
+  "version": "1.0",
+  "source": "T037 Server · US_006: Theo dõi và nhận thưởng nạp 7 ngày",
+  "actor": "Người dùng đã đăng ký nhân vật",
+  "goal": "theo dõi số ngày có nạp và nhận quà từng mốc ngày",
+  "benefit": "nhận phần thưởng theo số ngày nạp đã được ghi nhận",
+  "ac": [
+   [
+    "Xem tiến độ nạp theo ngày",
+    "Given: Người dùng đã đăng nhập và đăng ký nhân vật.\nWhen: Người dùng xem khu vực Nạp 7 ngày.\nThen: Hệ thống hiển thị 7 mốc ngày, phần thưởng và trạng thái của từng mốc  theo số ngày nạp hợp lệ."
+   ],
+   [
+    "Nạp ngày đầu tiên",
+    "Given: Người dùng chưa có ngày nạp hợp lệ; lượt tham gia còn thời hạn.\nWhen: Người dùng nạp thành công một gói bất kỳ và xem lại hoạt động sau khi giao dịch được ghi nhận.\nThen: Hệ thống ghi nhận 1 ngày nạp và mở mốc ngày 1 để nhận ngay; không yêu cầu chờ đến ngày 7."
+   ],
+   [
+    "Nạp nhiều giao dịch cùng ngày",
+    "Given: Ngày hiện tại đã được tính là một ngày nạp.\nWhen: Người dùng nạp thêm trong cùng ngày và xem lại tiến độ.\nThen: Số ngày nạp không tăng thêm; không mở mốc ngày tiếp theo dù tổng giá trị nạp lớn."
+   ],
+   [
+    "Nạp cách ngày",
+    "Given: Người dùng đã có một ngày nạp; ngày tiếp theo không nạp.\nWhen: Người dùng có giao dịch hợp lệ vào một ngày sau đó và xem lại hoạt động.\nThen: Tiến độ tăng thành hai ngày và mở mốc ngày 2"
+   ],
+   [
+    "Nhận quà theo mốc ngày",
+    "Given: Mốc ngày đang xét đã đạt, chưa nhận và sự kiện còn thời hạn.\nWhen: Người dùng chọn “Nhận quà” tại mốc.\nThen: Hệ thống gửi đúng phần thưởng qua thư ingame, chuyển mốc thành “Đã nhận”   và ghi lịch sử; không yêu cầu đã đạt đủ 7 ngày."
+   ],
+   [
+    "Nhận bù mốc ngày đã đạt",
+    "Given: Mốc ngày 1 và 2 đã đạt nhưng chưa nhận; lượt tham gia còn thời hạn.\nWhen: Người dùng vào landing vào ngày sau và chọn nhận từng mốc.\nThen: Hệ thống cho nhận từng mốc chưa nhận, kể cả khi ngày nhận không phát   sinh giao dịch mới."
+   ],
+   [
+    "Đã đủ 7 ngày nạp",
+    "Given: Người dùng đã có bảy ngày nạp hợp lệ.\nWhen: Người dùng tiếp tục nạp vào ngày khác trong thời hạn.\nThen: Không tạo mốc ngày 8 hoặc chu kỳ 7 ngày mới; giao dịch vẫn được xét ở các hoạt động nạp khác."
+   ],
+   [
+    "Chưa đạt mốc ngày nạp",
+    "Given: Số ngày nạp hợp lệ chưa đạt mốc đang xét.\nWhen: Người dùng xem mốc ngày.\nThen: Thông báo chưa đủ điều kiện và không cho nhận quà:"
+   ],
+   [
+    "Mốc ngày nạp đã nhận",
+    "Given: Người dùng đã nhận thành công mốc ngày đang xét.\nWhen: Người dùng xem lại hoặc yêu cầu nhận mốc.\nThen: Mốc giữ trạng thái “Đã nhận”; không cấp thêm quà."
+   ],
+   [
+    "Hết thời hạn nhận quà",
+    "Given: Lượt tham gia đã kết thúc, còn mốc đã đạt nhưng chưa nhận.\nWhen: Người dùng yêu cầu nhận bù.\nThen: Hệ thống hiển thị trạng thái kết thúc theo US_001 và không cho nhận bù."
+   ]
+  ],
+  "rules": [
+   "Hoạt động xét số ngày có giao dịch nạp, không xét ngưỡng tổng giá trị nạp.",
+   "Một ngày đạt điều kiện khi có ít nhất một giao dịch nạp mệnh giá bất kỳ hợp lệ theo US_003.",
+   "Một ngày có nhiều giao dịch chỉ được tính một ngày nạp.",
+   "Không bắt buộc các ngày nạp liên tiếp theo lịch; ngày không nạp không làm mất tiến độ đã có.",
+   "Ngày 1–7 là thứ tự ngày đạt điều kiện, không phải ngày lịch tính từ lúc đăng ký.",
+   "Mỗi ngày đạt điều kiện mở ngay mốc tương ứng, tối đa 7 mốc.",
+   "Mỗi mốc chỉ được nhận một lần trong lượt tham gia.",
+   "Mốc đã đạt nhưng chưa nhận được nhận bù trong thời hạn 14 ngày, không yêu cầu có giao dịch mới vào ngày nhận."
+  ],
+  "ui": "Tiêu đề | Văn bản / hình ảnh | Hiển thị “NẠP LIÊN TIẾP 7 NGÀY” theo thiết kế. | \nDanh sách mốc thưởng | Nhóm thẻ | Hiển thị 7 thẻ thưởng, tương ứng Ngày 1 đến Ngày 7, bố trí xung quanh hình nhân vật. Mỗi thẻ gồm nhãn ngày, các vật phẩm thưởng và nút nhận quà. | \nNhãn ngày | Văn bản và số | Hiển thị “Ngày [X]”, với X từ 1 đến 7. X là thứ tự ngày có giao dịch nạp hợp lệ kể từ khi đăng ký tham gia. | \nPhần thưởng của mốc | Nhóm biểu tượng vật phẩm | Hiển thị hình ảnh và số lượng các vật phẩm được nhận tại từng mốc. Thiết kế bố trí 4 ô vật phẩm/thẻ. | \nNhận quà | Nút | Hiển thị dưới mỗi thẻ. Cho phép nhận khi số ngày nạp hợp lệ đã đạt mốc tương ứng, mốc chưa nhận và còn thời hạn tham gia. | Nhận thành công thì chuyển nút của mốc sang “Đã nhận”, gửi quà về nhân vật đã đăng ký và ghi lịch sử nhận thưởng.",
+  "preset": {
+   "claim": "Người chơi bấm nhận",
+   "days": "7",
+   "progress": "Tích lũy",
+   "count": "Tối đa một ngày hợp lệ mỗi ngày",
+   "deadline": "Nhận bù trong thời hạn tham gia",
+   "window": "14"
+  }
+ },
+ {
+  "key": 8,
+  "version": "1.0",
+  "source": "T037 Server · US_007: Theo dõi và nhận thưởng    điểm danh 7 ngày",
+  "actor": "Người dùng đã đăng ký nhân vật",
+  "goal": "theo dõi ngày đăng nhập game và nhận quà điểm danh trên landing",
+  "benefit": "nhận phần thưởng của ngày đăng nhập hợp lệ",
+  "ac": [
+   [
+    "Xem tiến độ điểm danh",
+    "Given: Người dùng đã đăng nhập landing và đăng ký nhân vật.\nWhen: Người dùng xem khu vực Điểm danh 7 ngày.\nThen: Hệ thống hiển thị 7 mốc, phần thưởng và trạng thái theo dữ liệu đăng   nhập game của tài khoản và nhân vật đã liên kết."
+   ],
+   [
+    "Chỉ đăng nhập landing",
+    "Given: Nhân vật chưa đăng nhập game hợp lệ trong ngày.\nWhen: Người dùng đăng nhập landing hoặc xem khu vực điểm danh.\nThen: Hệ thống không tăng số ngày điểm danh và chưa mở mốc mới chỉ từ việc truy cập landing."
+   ],
+   [
+    "Đăng nhập game ngày đầu tiên",
+    "Given: Nhân vật có ngày đăng nhập game hợp lệ đầu tiên trong thời hạn tham gia.\nWhen: Người dùng vào landing sau khi dữ liệu đăng nhập được ghi nhận.\nThen: Hệ thống mở mốc ngày 1 để nhận trong chính ngày đó."
+   ],
+   [
+    "Đăng nhập game nhiều lần trong ngày",
+    "Given: Ngày hiện tại đã được ghi nhận điểm danh.\nWhen: Nhân vật đăng nhập game thêm lần nữa và người dùng xem lại landing.\nThen: Số ngày điểm danh không tăng thêm; không mở mốc ngày kế tiếp."
+   ],
+   [
+    "Đăng nhập game cách ngày",
+    "Given: Nhân vật đã có một ngày điểm danh, sau đó bỏ qua một ngày.\nWhen: Nhân vật đăng nhập game vào ngày sau và người dùng xem lại landing.\nThen: Hệ thống mở mốc ngày 2 theo thứ tự ngày đạt điều kiện; không yêu cầu chuỗi ngày liên tục."
+   ],
+   [
+    "Nhận quà trong ngày đạt điều kiện",
+    "Given: Mốc hiện tại đủ điều kiện trong ngày, chưa nhận và lượt tham gia còn thời hạn.\nWhen: Người dùng chọn “Nhận quà” tại mốc điểm danh.\nThen: Hệ thống gửi đúng phần thưởng qua thư ingame, đổi thành “Đã nhận” và ghi lịch sử theo US_001."
+   ],
+   [
+    "Bỏ lỡ quà của ngày trước",
+    "Given: Nhân vật đã đăng nhập game ở ngày đạt điều kiện thứ nhất nhưng người dùng   chưa nhận quà.\nWhen: Người dùng trở lại landing vào ngày khác.\nThen: Khi có ngày đăng nhập game hợp lệ thứ 2, hệ thống mở mốc ngày 1, không mở mốc ngày 2."
+   ],
+   [
+    "Đã đủ 7 ngày điểm danh",
+    "Given: Nhân vật đã có bảy ngày điểm danh hợp lệ.\nWhen: Nhân vật tiếp tục đăng nhập game và người dùng xem lại landing. \nThen: Không tạo mốc ngày 8 hoặc chu kỳ điểm danh mới."
+   ],
+   [
+    "Mốc điểm danh đã nhận",
+    "Given: Người dùng đã nhận thành công mốc điểm danh đang xét.\nWhen: Người dùng xem lại hoặc yêu cầu nhận mốc.\nThen: Mốc giữ trạng thái “Đã nhận”; không cấp thêm quà."
+   ],
+   [
+    "Chưa đủ điều kiện nhận quà",
+    "Given: Nhân vật chưa đủ ngày điểm danh\nWhen: Người dùng bấm nhận quà tại mốc chưa đủ ngày điểm danh\nThen: Hệ thống popup thông báo \"Chưa đủ điều kiện nhận mốc quà này: Yêu cầu đăng nhập Game ... ngày, bạn đã đăng nhập: ... ngày\""
+   ],
+   [
+    "Hết thời hạn tham gia",
+    "Given: Lượt tham gia đã kết thúc.\nWhen: Nhân vật đăng nhập game hoặc người dùng yêu cầu quà điểm danh.\nThen: Hệ thống không ghi nhận ngày điểm danh mới và không cho nhận thêm quà."
+   ]
+  ],
+  "rules": [
+   "Điều kiện điểm danh là đăng nhập game bằng nhân vật đã liên kết; đăng nhập landing không thay thế điều kiện này.",
+   "Mỗi ngày chỉ được tính một ngày điểm danh dù nhân vật đăng nhập game nhiều lần.",
+   "Không bắt buộc các ngày đăng nhập game liên tiếp theo lịch.",
+   "Mốc ngày 1–7 là thứ tự ngày đăng nhập game hợp lệ trong thời hạn tham gia.",
+   "Tiến độ tăng theo ngày đạt điều kiện, không phụ thuộc đã nhận quà hay chưa.",
+   "Quà điểm danh phải được nhận trong chính ngày đạt điều kiện; không nhận bù vào ngày sau.",
+   "Mỗi mốc nhận một lần, tối đa 7 mốc trong lượt tham gia."
+  ],
+  "ui": "Tiêu đề | Văn bản / hình ảnh | Hiển thị “ĐIỂM DANH 7 NGÀY” phía trên danh sách quà. | \nDanh sách mốc thưởng | Nhóm thẻ | Hiển thị 7 thẻ thưởng tương ứng Ngày 1–7; hàng trên gồm 4 thẻ, hàng dưới gồm 3 thẻ. Mỗi thẻ gồm nhãn ngày, danh sách vật phẩm và nút nhận quà. | \nNhãn ngày | Văn bản và số | Hiển thị “NGÀY [X]”, với X là thứ tự ngày nhân vật đã đăng ký có đăng nhập game hợp lệ trong thời gian tham gia, từ 1 đến 7. | \nDanh sách vật phẩm | Hình ảnh và văn bản | Mỗi vật phẩm hiển thị biểu tượng, tên và số lượng theo định dạng “[Tên vật phẩm] ×[Số lượng]”. | \nNhận quà | Nút | Hiển thị dưới từng thẻ. Cho phép nhận khi nhân vật đã đăng nhập game đạt mốc tương ứng trong ngày, mốc chưa nhận và còn thời hạn tham gia. Nhận thành công thì chuyển sang “Đã nhận”, gửi quà về nhân vật đã đăng ký và ghi lịch sử nhận thưởng. | ",
+  "preset": {
+   "claim": "Người chơi bấm nhận",
+   "channel": "Trong game",
+   "days": "7",
+   "progress": "Tích lũy",
+   "deadline": "Trong ngày đạt điều kiện"
+  }
+ }
+]

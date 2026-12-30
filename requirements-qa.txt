@@ -1,0 +1,5 @@
+-r requirements.txt
+jsonschema>=4
+playwright>=1.40
+psutil>=5.9
+pymupdf>=1.24

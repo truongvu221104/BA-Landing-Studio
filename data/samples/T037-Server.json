@@ -1,0 +1,1128 @@
+{
+ "schema": "1.0",
+ "file": "T037 Server mới · Word tham chiếu",
+ "features": [
+  {
+   "key": 1,
+   "name": "US_001_Xem thông tin landing page",
+   "source": "T037 Server · US_001_Xem thông tin landing page",
+   "mode": "Configure",
+   "matches": [
+    "T031 · US_001_Xem thông tin Landing Page",
+    "T037 Server · US_001_Xem thông tin landing page",
+    "T031 · US_002_Đăng nhập / Đăng xuất"
+   ],
+   "actor": "Khách; Người dùng",
+   "goal": "xem nội dung landing, thể lệ, thông tin đăng ký và lịch sử",
+   "benefit": "nắm được cách tham gia, thời hạn và các phần thưởng đã nhận",
+   "ac": "Truy cập landing page | Given: Landing page đã được công bố; thiết bị có kết nối Internet. When: Khách hoặc người dùng truy cập URL landing Server mới: Link dự kiến: https://tamquocdaiminhtinh.vplay.vn/servermoi Then: Hệ thống hiển thị landing page server mới SCR1_Landing page. Khách được xem nội dung công khai mà không phải đăng nhập.\nĐiều hướng đến hoạt động | Given: Landing page đã tải thành công. When: Người dùng chọn một mục điều hướng. Then: Hệ thống điều hướng đến đúng khu vực được chọn.\nXem thể lệ | Given: Người dùng đang ở landing page. When: Người dùng chọn “Thể lệ”. Then: Hệ thống mở popup SCR3_Pop up thể lệ, hiển thị đầy đủ thể lệ.\nXem thông tin đã đăng ký | Given: Người dùng đã đăng nhập và đăng ký nhân vật thành công. When: Người dùng chọn “Thông tin đăng ký”. Then: Hệ thống mở SCR2_Pop up Thông tin đăng ký với đúng server và nhân vật đã lưu ở trạng thái chỉ đọc; hiển thị “Bạn đã đăng ký thông tin thành công.” và không cho đăng ký lại.\nXem thông tin khi chưa đăng ký | Given: Người dùng đã đăng nhập nhưng chưa đăng ký nhân vật. When: Người dùng chọn “Thông tin đăng ký”. Then: Hệ thống mở SCR2_Pop up Thông tin đăng ký để chọn nhân vật theo US_003\nXem chức năng cá nhân khi chưa đăng nhập | Given: Khách chưa đăng nhập landing. When: Khách chọn “Thông tin đăng ký” hoặc “Lịch sử”. Then: Hệ thống yêu cầu đăng nhập theo US_002; chưa hiển thị dữ liệu cá nhân.\nXem thời gian tham gia | Given: Người dùng đã đăng ký nhân vật. When: Người dùng mở lại landing hoặc đăng nhập lại. Then: Hệ thống hiển thị số ngày còn lại theo thời hạn đã lưu.\nXem landing khi hết thời hạn | Given: Thời điểm hiện tại đã vượt thời điểm kết thúc lượt tham gia. When: Người dùng xem landing. Then: Hệ thống không cho nhận quà tại các hoạt động; không xem lại được lịch sử, thông tin trước đó của tài khoản.\nXem lịch sử nhận thưởng | Given: Người dùng đã đăng nhập và có lần nhận thưởng thành công. When: Người dùng chọn “Lịch sử”. Then: Hệ thống mở SCR_004, hiển thị STT, tên hoạt động/mốc quà và thời gian nhận của đúng UID, sắp xếp mới nhất trước. Mỗi lần nhận một mốc là một bản ghi.\nChưa có lịch sử nhận thưởng | Given: Người dùng đã đăng nhập và chưa nhận thưởng thành công. When: Người dùng chọn “Lịch sử”. Then: Hệ thống mở SCR_004 và hiển thị “Chưa có lịch sử nhận quà.”; không hiển thị mốc mới đạt điều kiện như một lần đã nhận.\nĐóng popup thông tin | Given: Popup thể lệ, thông tin đăng ký hoặc lịch sử đang mở. When: Người dùng chọn nút đóng. Then: Hệ thống đóng popup, trở về landing tại vị trí trước đó; giữ nguyên phiên đăng nhập và dữ liệu đã ghi nhận.",
+   "rules": "Landing gồm bốn hoạt động diễn ra đồng thời: Nạp tích lũy, Nạp đúng gói, Nạp 7 ngày và Điểm danh 7 ngày.\nKhách được xem nội dung landing và thể lệ mà không cần đăng nhập.\nThông tin đăng ký và lịch sử chỉ được hiển thị cho UID đang đăng nhập.\nThời hạn tham gia là 14 ngày tính từ khi đăng ký nhân vật thành công; ngày đăng ký được tính là ngày 1.\nThời điểm kết thúc là 23:59:59 của ngày đăng ký cộng 13 ngày lịch theo múi giờ chương trình.\nKhi hết thời hạn, cả bốn hoạt động ngừng ghi nhận điều kiện mới và không cho nhận quà, kể cả mốc đã đạt nhưng chưa nhận.\nLịch sử chỉ ghi các lần nhận thưởng thành công; mỗi mốc nhận thành công tạo một bản ghi, không tách theo từng vật phẩm trong mốc.\nQuà của chương trình là vật phẩm ingame, không quy đổi thành tiền mặt hoặc hiện vật.",
+   "config": "",
+   "ui": "Khu vực Banner và nhận diện game | Image / Text |  | \nBanner | Video | Hiển thị banner, logo, nội dung giới thiệu và cảnh báo theo bộ thiết kế T037 Landing server mới vận hành đã gửi. | \nCác nút điều hướng | Button + QRcode | QRcode: Scan điều hướng đến app trên Google Play/ Apple store tùy theo hệ điều hành của người dùng. Tải game Apple Store: Điều hướng đến app trên Apple Store Tải game Google Play: Điều hướng đến app trên Google Play Tải APK: Tải file APK về thiết bị. | \nĐiều hướng các trang 1-5 | Anchor navigation | Điều hướng lần lượt đến banner và bốn khu vực hoạt động trên landing. | Thành phần hoạt động: xem US_004–US_007.\nMenu chức năng | Navigation | Gồm: Thể lệ Thông tin đăng ký Lịch sử Khu vực tài khoản: TH chưa Đăng nhập --> Hiển thị nút Đăng nhập TH đã đăng nhập --> chuyển thành nút Đăng xuất | \nKhu vực Tích lũy nạp |  | Tham chiếu SCR005 | \nKhu vực Nạp đúng gói |  | Tham chiếu SCR006 | \nKhu vực Nạp liên tiếp 7 ngày |  | Tham chiếu SCR007 | \nKhu vực Điểm danh 7 ngày |  | Tham chiếu SCR008 | \nFooter |  | Như thiết kế | \nTiêu đề | Text | Thông tin đăng ký | \nChọn máy chủ (*) | Dropdown | Chọn vào hiển thị danh sách server để người dùng chọn. Người dùng chỉ được chọn 1 server. | \nChọn nhân vật (*) | Dropdown | Chọn vào hiển thị danh sách nhân vật để người dùng chọn. Người dùng chỉ được chọn một nhân vật. | \nCập nhật | Button | Khi bấm, hệ thống kiểm tra nhân vật đã chọn và điều kiện tham gia. Nếu hợp lệ, lưu liên kết nhân vật với tài khoản, ghi nhận thời điểm bắt đầu tham gia và thông báo đăng ký thành công. | \nĐóng | Button | Khi bấm, đóng popup và trở lại landing. Nếu chưa đăng ký thành công thì không lưu lựa chọn thành lượt tham gia. | \nTiêu đề | Text | Thông tin đăng ký | \nChọn máy chủ (*) | Read only | Hiển thị tên server đã chọn trước đó | \nChọn nhân vật (*) | Read only | Hiển thị tên nhân vật đã chọn trước đó và không cho phép sửa. | \nLưu ý | Text | Hiển thị cố định như thiết kế - dưới trường Nhân vật để người dùng đọc trước khi xác nhận. | \nDòng thông báo | Text | \"Bạn đã đăng ký nhân vật\" | \nĐóng | Button | Khi bấm, đóng popup và trở lại landing. | \nTiêu đề và nội dung thể lệ | Text / Read-only | Hiển thị tiêu đề “Thể lệ” và toàn bộ nội dung thể lệ sự kiện. | \nVùng nội dung và đóng popup | Scroll / Button | Cho phép cuộn khi nội dung dài. Nút đóng để trở về vị trí landing trước đó. | \nTiêu đề | Text | Hiển thị “Lịch sử”. | \nDanh sách lịch sử | Table |  | \nSTT | Number | Đánh số bản ghi theo thứ tự hiển thị, bắt đầu từ 1. | \nTên hoạt động và mốc quà | Text | Hiển thị tên hoạt động, mốc quà đã nhận và kết quả nhận thưởng. Cấu trúc: [Tên hoạt động] – [Mốc quà] – Thành công. | Ví dụ: - \"Điểm danh 7 ngày: 1/7 ngày - Thành công\"; - \"Nạp đúng gói: 30NP - Thành công.\"\nThời gian nhận | DateTime | Hiển thị thời điểm người dùng nhận quà thành công, theo định dạng DD/MM/YYYY HH:mm:ss | \nTrạng thái không có dữ liệu | Text | Hiển thị “Chưa có lịch sử nhận quà.” khi danh sách rỗng. | \nĐóng popup | Button / Icon | Đóng popup Lịch sử, trở về landing page. | ",
+   "reference": "T037 Server · US_001_Xem thông tin landing page",
+   "status": "INHERITED",
+   "uid": "5927e4d79cff4c549509d7e8dce1804a",
+   "fields": [
+    {
+     "id": "scope",
+     "group": "Chức năng",
+     "label": "Phạm vi hiển thị",
+     "options": [
+      "Web PC",
+      "Mobile Web"
+     ],
+     "type": "multi",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "conditions",
+     "group": "Điều kiện",
+     "label": "Điều kiện tham gia",
+     "options": [
+      "Đã đăng nhập",
+      "Đã chọn máy chủ",
+      "Đã chọn nhân vật",
+      "Đạt cấp độ"
+     ],
+     "type": "multi",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "level",
+     "group": "Điều kiện",
+     "label": "Cấp độ tối thiểu",
+     "options": [],
+     "type": "number",
+     "when": [
+      "conditions",
+      "Đạt cấp độ"
+     ],
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "exception",
+     "group": "Ngoại lệ",
+     "label": "Khi không đủ điều kiện",
+     "options": [
+      "Khóa thao tác",
+      "Hiển thị thông báo",
+      "Hướng dẫn hoàn thành điều kiện"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "key": 2,
+   "name": "US_002: Đăng nhập",
+   "source": "T037 Server · US_002: Đăng nhập",
+   "mode": "Configure",
+   "matches": [
+    "T031 · US_002_Đăng nhập / Đăng xuất",
+    "T037 Server · US_002: Đăng nhập",
+    "T037 Server · US_007: Theo dõi và nhận thưởng    điểm danh 7 ngày"
+   ],
+   "actor": "Khách",
+   "goal": "đăng nhập bằng tài khoản ON Live ID",
+   "benefit": "sử dụng các chức năng dành cho tài khoản trên landing",
+   "ac": "Điều hướng đăng nhập | Given: Khách chưa đăng nhập landing. When: Khách chọn nút “Đăng nhập” tteen Landing hoặc chọn \"Đăng nhập\" từ các thông báo yêu cầu đăng nhập. Then: Hệ thống điều hướng đến hệ thống ON Live ID để xác thực tài khoản.\nChưa có tài khoản | Given: Người dùng đang ở hệ thống tài khoản ON Live ID. When: Người dùng chọn đăng ký tài khoản. Then: ON Live ID xử lý đăng ký theo cơ chế hiện hành.\nHủy đăng nhập | Given: Người dùng chưa hoàn tất xác thực. When: Người dùng hủy đăng nhập. Then: Không tạo phiên mới và không ghi nhận đăng nhập; khách vẫn xem được nội dung công khai trên landing.\nĐăng xuất | Given: Người dùng đang đăng nhập landing. When: Người dùng chọn và xác nhận đăng xuất. Then: Hệ thống kết thúc phiên, chuyển về trạng thái chưa đăng nhập và ngừng hiển thị dữ liệu cá nhân; giữ nguyên thông tin, tiến độ và lịch sử đã lưu.\nHủy đăng xuất | Given: Hệ thống đang yêu cầu xác nhận đăng xuất. When: Người dùng chọn hủy. Then: Hệ thống đóng xác nhận và giữ nguyên phiên hiện tại.\nĐăng nhập bằng tài khoản khác | Given: Tài khoản A đã đăng xuất khỏi landing. When: Tài khoản B đăng nhập thành công. Then: Hệ thống chỉ hiển thị thông tin và dữ liệu của TK B; không tiếp tục hiển thị dữ liệu riêng của TK A.",
+   "rules": "Việc xác thực và đăng ký tài khoản thuộc hệ thống ON Live ID; landing không có cơ chế tài khoản riêng.\nĐăng nhập thành công chưa đồng nghĩa đã đăng ký nhân vật tham gia chương trình.",
+   "config": "",
+   "ui": "",
+   "reference": "T037 Server · US_002: Đăng nhập",
+   "status": "INHERITED",
+   "uid": "6c716d6d213648d6ab62562c7c247cf0",
+   "fields": [
+    {
+     "id": "account",
+     "group": "Chức năng",
+     "label": "Thông tin cần chọn",
+     "options": [
+      "Tài khoản",
+      "Máy chủ",
+      "Nhân vật"
+     ],
+     "type": "multi",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "conditions",
+     "group": "Điều kiện",
+     "label": "Điều kiện tham gia",
+     "options": [
+      "Đã đăng nhập",
+      "Đã chọn máy chủ",
+      "Đã chọn nhân vật",
+      "Đạt cấp độ"
+     ],
+     "type": "multi",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "level",
+     "group": "Điều kiện",
+     "label": "Cấp độ tối thiểu",
+     "options": [],
+     "type": "number",
+     "when": [
+      "conditions",
+      "Đạt cấp độ"
+     ],
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "exception",
+     "group": "Ngoại lệ",
+     "label": "Khi không đủ điều kiện",
+     "options": [
+      "Khóa thao tác",
+      "Hiển thị thông báo",
+      "Hướng dẫn hoàn thành điều kiện"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "key": 4,
+   "name": "US_003: Đăng ký nhân vật tham gia",
+   "source": "T037 Server · US_003: Đăng ký nhân vật tham gia",
+   "mode": "Configure",
+   "matches": [
+    "T031 · US_003_Đăng ký nhân vật nhận quà",
+    "T037 Server · US_003: Đăng ký nhân vật tham gia",
+    "T037 Server · US_002: Đăng nhập"
+   ],
+   "actor": "Người dùng",
+   "goal": "chọn nhân vật để đăng ký tham gia chương trình",
+   "benefit": "xác định nhân vật nhận thưởng và bắt đầu thời hạn tham gia",
+   "ac": "Đăng ký nhân vật tại popup đăng ký | Given: Người dùng đã đăng nhập thành công. Hệ thống tự động mở popup SCR2_Pop up Thông tin đăng ký. When: Người dùng chọn server, nhận vật > Cập nhật. Then: Hệ thống lưu lựa chọn của người dùng.\nĐăng ký nhân vật tại mục \"Thông tin đăng ký\" | Given: Người dùng đã đăng nhập và chưa đăng ký nhân vật When: Người dùng chọn menu “Thông tin đăng ký” Then: Hệ thống mở SCR2_Pop up Thông tin đăng ký để người dùng đăng ký.\nChọn nhân vật | Given: Popup đăng ký đang mở; TK chưa chọn nhân vật. When: Người dùng chọn máy chủ, nhân vật trong danh sách > bấm Đăng ký Then: Hệ thống xác định TK gắn với nhân vật đã chọn. Kích hoạt chương trình của TK. Không cho phép thay đổi nhân vật.\nĐóng khi chưa đăng ký | Given: Người dùng đã chọn thông tin nhưng chưa đăng ký thành công. When: Người dùng đóng popup. Then: Hệ thống trở lại landing, không tạo lượt tham gia và không bắt đầu thời hạn 14 ngày.\nXem lại sau đăng ký | Given: TK đã đăng ký thành công. When: Người dùng mở lại Thông tin đăng ký. Then: Hệ thống hiển thị thông tin nhân vật đã chọn trước đó, chỉ xem.\nChưa đăng nhập | Given: Khách chưa có phiên đăng nhập. When: Khách yêu cầu đăng ký nhân vật. Then: Hệ thống popup yêu cầu đăng nhập \"Bạn chưa đăng nhập. Vui lòng đăng nhập để tiếp tục\"",
+   "rules": "Mỗi TK chỉ được đăng ký tham gia một lần trong toàn chương trình.\nMỗi lượt tham gia chỉ liên kết một server và một nhân vật duy nhất.\nServer và nhân vật không được thay đổi sau khi đăng ký thành công.\nKhông yêu cầu phát sinh giao dịch nạp trước khi đăng ký nhân vật.\nBốn hoạt động dùng chung thông tin nhân vật đã đăng ký; không đăng ký riêng theo từng hoạt động.\nThời hạn bắt đầu từ thời điểm đăng ký nhân vật thành công và kết thúc theo cách tính tại US_001.\nChỉ dữ liệu hợp lệ gắn với nhân vật tham gia, phát sinh trong thời hạn, được xét cho các hoạt động.",
+   "config": "",
+   "ui": "",
+   "reference": "T037 Server · US_003: Đăng ký nhân vật tham gia",
+   "status": "INHERITED",
+   "uid": "8382deb7670240608252fab2f88b15c5",
+   "fields": [
+    {
+     "id": "account",
+     "group": "Chức năng",
+     "label": "Thông tin cần chọn",
+     "options": [
+      "Tài khoản",
+      "Máy chủ",
+      "Nhân vật"
+     ],
+     "type": "multi",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "conditions",
+     "group": "Điều kiện",
+     "label": "Điều kiện tham gia",
+     "options": [
+      "Đã đăng nhập",
+      "Đã chọn máy chủ",
+      "Đã chọn nhân vật",
+      "Đạt cấp độ"
+     ],
+     "type": "multi",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "level",
+     "group": "Điều kiện",
+     "label": "Cấp độ tối thiểu",
+     "options": [],
+     "type": "number",
+     "when": [
+      "conditions",
+      "Đạt cấp độ"
+     ],
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "exception",
+     "group": "Ngoại lệ",
+     "label": "Khi không đủ điều kiện",
+     "options": [
+      "Khóa thao tác",
+      "Hiển thị thông báo",
+      "Hướng dẫn hoàn thành điều kiện"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "key": 14,
+   "name": "US_004 Theo dõi và nhận thưởng nạp tích lũy 7 ngày",
+   "source": "T037 Server · US_004 Theo dõi và nhận thưởng nạp tích lũy 7 ngày",
+   "mode": "Configure",
+   "matches": [
+    "T037 Server · US_004 Theo dõi và nhận thưởng nạp tích lũy 7 ngày",
+    "T037 Server · US_006: Theo dõi và nhận thưởng nạp 7 ngày",
+    "T037 Server · US_007: Theo dõi và nhận thưởng    điểm danh 7 ngày"
+   ],
+   "actor": "Người dùng đã đăng ký nhân vật",
+   "goal": "theo dõi tổng NP đã nạp và nhận quà tại các mốc đạt điều kiện",
+   "benefit": "nhận phần thưởng tương ứng với giá trị nạp tích lũy",
+   "ac": "Xem tiến độ tích lũy | Given: Người dùng đã đăng nhập và đăng ký nhân vật. When: Người dùng xem khu vực Nạp tích lũy. Then: Hệ thống hiển thị tổng NP hợp lệ, ngày tham gia trong thời hạn 14 ngày và 8 mốc thưởng với trạng thái tương ứng của tài khoản.\nCập nhật sau khi nạp | Given: Người dùng đã có giao dịch nạp thành công trong thời hạn tham gia. When: Người dùng chọn “Cập nhật”. Then: Hệ thống lấy dữ liệu mới nhất, cập nhật tổng NP và trạng thái các mốc. Tải lại nhiều lần không cộng lặp giao dịch đã được ghi nhận.\nNhận quà của mốc đủ điều kiện | Given: Người dùng còn thời hạn; tổng NP đạt mốc và chưa nhận quà. When: Người dùng chọn “Nhận quà” tại mốc. Then: Hệ thống gửi đúng vật phẩm, số lượng của mốc qua thư ingame; đổi mốc thành “Đã nhận” và ghi lịch sử theo US_001.\nNhận bù mốc đã đạt | Given: Mốc đã đủ điều kiện ở ngày trước, chưa nhận; lượt tham gia vẫn còn thời hạn. When: Người dùng chọn “Nhận quà” ở mốc đó vào ngày sau. Then: Hệ thống cho nhận quà mà không yêu cầu nạp thêm trong ngày nhận; cập nhật trạng thái và lịch sử như AC-03.\nChưa đạt mốc tích lũy | Given: Tổng NP hợp lệ chưa đạt ngưỡng của mốc đang xét. When: Người dùng bấm Nhận quà tại mốc thưởng. Then: Hệ thống hiển thị popup thông báo: \"Chưa đủ điều kiện nhận thưởng do chưa đạt mốc. Hãy nạp thêm để được nhận thưởng.\"\nMốc tích lũy đã nhận | Given: Mốc tích lũy đã nhận thành công. When: Người dùng xem lại mốc hoặc tải lại landing. Then: Mốc giữ trạng thái “Đã nhận”; không cho nhận thêm lần nữa.\nChưa đăng nhập | Given: Khách chưa có phiên đăng nhập. When: Khách yêu cầu nhận quà. Then: Hệ thống hiển thị popup yêu cầu đăng nhập theo US_002; chưa trao thưởng:\nChưa đăng ký nhân vật | Given: Người dùng đã đăng nhập nhưng chưa đăng ký nhân vật. When: Người dùng yêu cầu nhận quà. Then: Hệ thống mở popup yêu cầu đăng ký nhân vật theo US_003; chưa trao thưởng:\nHết thời hạn nhận quà | Given: Thời gian tham gia đã kết thúc, kể cả khi còn mốc đã đạt nhưng chưa nhận. When: Người dùng yêu cầu nhận quà tích lũy. Then: Hệ thống thông báo sự kiện đã kết thúc đối với tài khoản và không cho nhận quà.\nHết quà | Given: Đủ điều kiện nhận quà, bấm nhận quà When: Chương trình đã phát hết giftcode của ngày Then: Hệ thống popup thông báo \"Giftcode của phần quà này đã hết. Vui lòng liên hệ hỗ trợ để được hướng dẫn\"",
+   "rules": "Đơn vị xét giá trị nạp là NP (Ngân phiếu).\nTổng tích lũy bằng tổng NP của các giao dịch hợp lệ\nCác mốc tích lũy là 68, 128, 328, 648, 1.288, 2.888, 3.888 và 5.888 NP.\nTổng NP đạt hoặc vượt ngưỡng nào thì mốc đó đủ điều kiện nhận ngay.\nNhiều giao dịch trong cùng ngày đều được cộng vào tổng NP.\nMỗi mốc được nhận một lần trong lượt tham gia.\nNhận quà không làm giảm tổng NP tích lũy.\nMốc đã đạt nhưng chưa nhận được nhận bù trong thời hạn tham gia.\nGiao dịch được tính cho các hoạt động khác. Ví dụ: Người dùng mua đúng gói 150 NP hợp lệ; đây là ngày nạp đầu tiên của lượt tham gia. --> Tổng tích lũy tăng 150 NP; gói 150 NP được xét theo Thưởng nạp tích lũy theo mốc; Thưởng nạp đúng gói; Thưởng nạp 7 ngày. Quyền nhận từng hoạt động độc lập.",
+   "config": "",
+   "ui": "Tiêu đề | Văn bản / hình ảnh | Hiển thị tên hoạt động “TÍCH LŨY NẠP 7 NGÀY”. | \nThông tin hoạt động | Văn bản | Hiển thị điều kiện tham gia, thời hạn và cách nhận thưởng: đăng ký nhân vật tham gia; thời hạn cá nhân là 14 ngày, ngày đăng ký tính là ngày 1; tích lũy NP đạt mốc nào được nhận thưởng mốc đó; mỗi mốc chỉ nhận một lần. | \nTổng NP đã nạp | Văn bản và số | Hiển thị “Số NP đã nạp: [Tổng NP]”. Giá trị là tổng NP hợp lệ được ghi nhận cho nhân vật đã đăng ký trong thời gian tham gia. Mặc định bằng 0 khi chưa phát sinh nạp hợp lệ. | \nNgày sự kiện | Văn bản và số | Hiển thị “Ngày sự kiện: [X]/14”, trong đó X là ngày tham gia tính từ ngày đăng ký nhân vật thành công. | \nDanh sách mốc thưởng | Danh sách thẻ | Hiển thị 8 thẻ mốc thưởng, sắp xếp theo giá trị NP tăng dần. Mỗi thẻ gồm các vật phẩm thưởng, giá trị NP cần đạt và nút nhận quà. | \nPhần thưởng của mốc | Nhóm biểu tượng vật phẩm | Hiển thị các vật phẩm và số lượng tương ứng được nhận tại mốc. | \nGiá trị mốc nạp | Văn bản và số | Hiển thị “[Giá trị] NP” trên từng thẻ. Mốc đủ điều kiện khi tổng NP tích lũy lớn hơn hoặc bằng giá trị này. | \nNhận quà | Nút | Cho phép nhận thưởng của mốc khi đủ điều kiện, chưa nhận và còn thời hạn tham gia. Nhận thành công thì cập nhật trạng thái mốc và ghi lịch sử nhận thưởng. | TH đã nhận hiển thị nút thành \"Đã nhận\" và không thể tương tác.\nCập nhật | Nút | Khi nhấn, tải lại tổng NP đã nạp, ngày sự kiện và trạng thái các mốc thưởng theo dữ liệu mới nhất. | ",
+   "reference": "T037 Server · US_004 Theo dõi và nhận thưởng nạp tích lũy 7 ngày",
+   "status": "INHERITED",
+   "uid": "6e7def08866c4f68ba483d8ffd9a6dbe",
+   "fields": [
+    {
+     "id": "payment",
+     "group": "Chức năng",
+     "label": "Cách tính giao dịch",
+     "options": [
+      "Đúng mệnh giá",
+      "Từ mệnh giá trở lên",
+      "Nạp tích lũy"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "T037 Server · US_004 Theo dõi và nhận thưởng nạp tích lũy 7 ngày",
+     "value": "Nạp tích lũy",
+     "other": "",
+     "state": "template",
+     "note": ""
+    },
+    {
+     "id": "period",
+     "group": "Điều kiện",
+     "label": "Thời gian cộng dồn",
+     "options": [
+      "Theo ngày",
+      "Toàn sự kiện"
+     ],
+     "type": "radio",
+     "when": [
+      "payment",
+      "Nạp tích lũy"
+     ],
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "reset",
+     "group": "Điều kiện",
+     "label": "Đặt lại tiến độ",
+     "options": [
+      "Đầu ngày",
+      "Cuối sự kiện",
+      "Khi nhận quà"
+     ],
+     "type": "radio",
+     "when": [
+      "payment",
+      "Nạp tích lũy"
+     ],
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "multi",
+     "group": "Điều kiện",
+     "label": "Đạt nhiều mốc cùng lúc",
+     "options": [
+      "Nhận tất cả mốc đủ điều kiện",
+      "Chỉ nhận mốc cao nhất"
+     ],
+     "type": "radio",
+     "when": [
+      "payment",
+      "Nạp tích lũy"
+     ],
+     "source": "T037 Server · US_004 Theo dõi và nhận thưởng nạp tích lũy 7 ngày",
+     "value": "Nhận tất cả mốc đủ điều kiện",
+     "other": "",
+     "state": "template",
+     "note": ""
+    },
+    {
+     "id": "limit",
+     "group": "Điều kiện",
+     "label": "Giới hạn theo gói",
+     "options": [
+      "Một lần mỗi ngày",
+      "Một lần trong sự kiện",
+      "Không giới hạn",
+      "Theo bảng gói nạp"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "conditions",
+     "group": "Điều kiện",
+     "label": "Điều kiện tham gia",
+     "options": [
+      "Đã đăng nhập",
+      "Đã chọn máy chủ",
+      "Đã chọn nhân vật",
+      "Đạt cấp độ"
+     ],
+     "type": "multi",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "level",
+     "group": "Điều kiện",
+     "label": "Cấp độ tối thiểu",
+     "options": [],
+     "type": "number",
+     "when": [
+      "conditions",
+      "Đạt cấp độ"
+     ],
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "reward",
+     "group": "Phần thưởng",
+     "label": "Hình thức thưởng",
+     "options": [
+      "Lượt chơi",
+      "Điểm",
+      "Giftcode",
+      "Quà ingame"
+     ],
+     "type": "multi",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "claim",
+     "group": "Phần thưởng",
+     "label": "Cách nhận thưởng",
+     "options": [
+      "Tự động cộng",
+      "Người chơi bấm nhận"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "exception",
+     "group": "Ngoại lệ",
+     "label": "Khi không đủ điều kiện",
+     "options": [
+      "Khóa thao tác",
+      "Hiển thị thông báo",
+      "Hướng dẫn hoàn thành điều kiện"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "key": 13,
+   "name": "US_005: Theo dõi và nhận thưởng nạp đúng gói",
+   "source": "T037 Server · US_005: Theo dõi và nhận thưởng nạp đúng gói",
+   "mode": "Configure",
+   "matches": [
+    "T031 · US_007_Nhận lượt khi Nạp đúng gói",
+    "T037 Server · US_005: Theo dõi và nhận thưởng nạp đúng gói",
+    "T037 Server · US_004 Theo dõi và nhận thưởng nạp tích lũy 7 ngày"
+   ],
+   "actor": "Người dùng đã đăng ký nhân vật",
+   "goal": "xem các gói quà áp dụng và nhận quà khi nạp đúng gói",
+   "benefit": "nhận phần thưởng của từng gói đã đáp ứng điều kiện",
+   "ac": "Xem các gói thưởng | Given: Người dùng đã đăng nhập và đăng ký nhân vật. When: Người dùng xem khu vực Nạp đúng gói. Then: Hệ thống hiển thị các gói 30, 60 và 150 NP, phần thưởng và trạng thái nhận của từng gói.\nMở thưởng khi mua đúng gói | Given: Người dùng có giao dịch hợp lệ mua đúng gói 60 NP trong thời hạn tham gia. When: Người dùng xem lại khu vực Nạp đúng gói sau khi giao dịch được ghi nhận. Then: Mốc gói 60 NP đủ điều kiện nhận ngay\nNhận quà đúng gói | Given: Gói đã đủ điều kiện, chưa nhận và người dùng còn thời hạn. When: Người dùng chọn “Nhận quà” tại gói ngay sau khi điều kiện được ghi nhận. Then: Hệ thống gửi đúng phần thưởng của gói qua thư ingame, chuyển thành “Đã nhận” và ghi lịch sử theo US_001.\nMua lại gói đã nhận | Given: Người dùng đã nhận quà gói 30 NP. When: Người dùng nạp thêm đúng gói 30 NP và xem lại hoạt động. Then: Gói 30 NP vẫn ở trạng thái “Đã nhận”, không cấp lại quà; giao dịch mới vẫn được xét ở US_004 và US_006 theo điều kiện riêng.\nHết thời hạn nhận quà | Given: Lượt tham gia đã kết thúc. When: Người dùng yêu cầu nhận quà gói. Then: Hệ thống hiển thị trạng thái kết thúc theo US_001 và không trao quà.",
+   "rules": "Các gói áp dụng là 30, 60 và 150 NP.\nChỉ giao dịch mua đúng gói được chỉ định và hợp lệ theo US_003 mới mở quyền nhận của gói đó.\nKhông cộng nhiều giao dịch gói nhỏ để đáp ứng một gói lớn.\nMua gói lớn không tự mở quà của các gói nhỏ.\nMỗi gói được nhận thưởng một lần trong lượt tham gia.\nCác gói được xét độc lập, không bắt buộc nhận theo thứ tự giá trị.\nĐủ điều kiện chỉ mở quyền nhận; người dùng phải bấm “Nhận quà” trên landing để nhận thưởng.",
+   "config": "",
+   "ui": "Tiêu đề | Văn bản / hình ảnh | Hiển thị “NẠP ĐÚNG GÓI”. | \nDanh sách gói nạp | Nhóm thẻ | Hiển thị 3 thẻ: Gói 30 NP, Gói 60 NP, Gói 150 NP. Mỗi thẻ gồm tên gói, vùng hình ảnh phần thưởng và nút nhận quà. | \nTên gói | Văn bản | Hiển thị “GÓI [Giá trị] NP”, xác định gói người dùng cần nạp để đủ điều kiện nhận thưởng. | \nHình ảnh phần thưởng | Hình ảnh | Hiển thị hình đại diện phần thưởng của từng gói tại vùng tròn ở giữa thẻ. | \nNhận quà | Nút | Hiển thị tại từng thẻ. Cho phép nhận khi người dùng đã đăng ký nhân vật, có giao dịch nạp thành công đúng gói, chưa nhận thưởng gói đó và còn thời hạn tham gia. | Khi nhận thành công: gửi quà về nhân vật đã đăng ký, chuyển nút sang “Đã nhận” và ghi lịch sử nhận thưởng.",
+   "reference": "T037 Server · US_005: Theo dõi và nhận thưởng nạp đúng gói",
+   "status": "INHERITED",
+   "uid": "f39b5844fe314a78a7fbecae649c187c",
+   "fields": [
+    {
+     "id": "payment",
+     "group": "Chức năng",
+     "label": "Cách tính giao dịch",
+     "options": [
+      "Đúng mệnh giá",
+      "Từ mệnh giá trở lên",
+      "Nạp tích lũy"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "T037 Server · US_005: Theo dõi và nhận thưởng nạp đúng gói",
+     "value": "Đúng mệnh giá",
+     "other": "",
+     "state": "template",
+     "note": ""
+    },
+    {
+     "id": "period",
+     "group": "Điều kiện",
+     "label": "Thời gian cộng dồn",
+     "options": [
+      "Theo ngày",
+      "Toàn sự kiện"
+     ],
+     "type": "radio",
+     "when": [
+      "payment",
+      "Nạp tích lũy"
+     ],
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "reset",
+     "group": "Điều kiện",
+     "label": "Đặt lại tiến độ",
+     "options": [
+      "Đầu ngày",
+      "Cuối sự kiện",
+      "Khi nhận quà"
+     ],
+     "type": "radio",
+     "when": [
+      "payment",
+      "Nạp tích lũy"
+     ],
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "multi",
+     "group": "Điều kiện",
+     "label": "Đạt nhiều mốc cùng lúc",
+     "options": [
+      "Nhận tất cả mốc đủ điều kiện",
+      "Chỉ nhận mốc cao nhất"
+     ],
+     "type": "radio",
+     "when": [
+      "payment",
+      "Nạp tích lũy"
+     ],
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "limit",
+     "group": "Điều kiện",
+     "label": "Giới hạn theo gói",
+     "options": [
+      "Một lần mỗi ngày",
+      "Một lần trong sự kiện",
+      "Không giới hạn",
+      "Theo bảng gói nạp"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "conditions",
+     "group": "Điều kiện",
+     "label": "Điều kiện tham gia",
+     "options": [
+      "Đã đăng nhập",
+      "Đã chọn máy chủ",
+      "Đã chọn nhân vật",
+      "Đạt cấp độ"
+     ],
+     "type": "multi",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "level",
+     "group": "Điều kiện",
+     "label": "Cấp độ tối thiểu",
+     "options": [],
+     "type": "number",
+     "when": [
+      "conditions",
+      "Đạt cấp độ"
+     ],
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "reward",
+     "group": "Phần thưởng",
+     "label": "Hình thức thưởng",
+     "options": [
+      "Lượt chơi",
+      "Điểm",
+      "Giftcode",
+      "Quà ingame"
+     ],
+     "type": "multi",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "claim",
+     "group": "Phần thưởng",
+     "label": "Cách nhận thưởng",
+     "options": [
+      "Tự động cộng",
+      "Người chơi bấm nhận"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "T037 Server · US_005: Theo dõi và nhận thưởng nạp đúng gói",
+     "value": "Người chơi bấm nhận",
+     "other": "",
+     "state": "template",
+     "note": ""
+    },
+    {
+     "id": "exception",
+     "group": "Ngoại lệ",
+     "label": "Khi không đủ điều kiện",
+     "options": [
+      "Khóa thao tác",
+      "Hiển thị thông báo",
+      "Hướng dẫn hoàn thành điều kiện"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "key": 16,
+   "name": "US_006: Theo dõi và nhận thưởng nạp 7 ngày",
+   "source": "T037 Server · US_006: Theo dõi và nhận thưởng nạp 7 ngày",
+   "mode": "Configure",
+   "matches": [
+    "T037 Server · US_006: Theo dõi và nhận thưởng nạp 7 ngày",
+    "T037 Server · US_007: Theo dõi và nhận thưởng    điểm danh 7 ngày",
+    "T031 · US_004_Điểm danh 7 ngày nhận lượt"
+   ],
+   "actor": "Người dùng đã đăng ký nhân vật",
+   "goal": "theo dõi số ngày có nạp và nhận quà từng mốc ngày",
+   "benefit": "nhận phần thưởng theo số ngày nạp đã được ghi nhận",
+   "ac": "Xem tiến độ nạp theo ngày | Given: Người dùng đã đăng nhập và đăng ký nhân vật. When: Người dùng xem khu vực Nạp 7 ngày. Then: Hệ thống hiển thị 7 mốc ngày, phần thưởng và trạng thái của từng mốc theo số ngày nạp hợp lệ.\nNạp ngày đầu tiên | Given: Người dùng chưa có ngày nạp hợp lệ; lượt tham gia còn thời hạn. When: Người dùng nạp thành công một gói bất kỳ và xem lại hoạt động sau khi giao dịch được ghi nhận. Then: Hệ thống ghi nhận 1 ngày nạp và mở mốc ngày 1 để nhận ngay; không yêu cầu chờ đến ngày 7.\nNạp nhiều giao dịch cùng ngày | Given: Ngày hiện tại đã được tính là một ngày nạp. When: Người dùng nạp thêm trong cùng ngày và xem lại tiến độ. Then: Số ngày nạp không tăng thêm; không mở mốc ngày tiếp theo dù tổng giá trị nạp lớn.\nNạp cách ngày | Given: Người dùng đã có một ngày nạp; ngày tiếp theo không nạp. When: Người dùng có giao dịch hợp lệ vào một ngày sau đó và xem lại hoạt động. Then: Tiến độ tăng thành hai ngày và mở mốc ngày 2\nNhận quà theo mốc ngày | Given: Mốc ngày đang xét đã đạt, chưa nhận và sự kiện còn thời hạn. When: Người dùng chọn “Nhận quà” tại mốc. Then: Hệ thống gửi đúng phần thưởng qua thư ingame, chuyển mốc thành “Đã nhận” và ghi lịch sử; không yêu cầu đã đạt đủ 7 ngày.\nNhận bù mốc ngày đã đạt | Given: Mốc ngày 1 và 2 đã đạt nhưng chưa nhận; lượt tham gia còn thời hạn. When: Người dùng vào landing vào ngày sau và chọn nhận từng mốc. Then: Hệ thống cho nhận từng mốc chưa nhận, kể cả khi ngày nhận không phát sinh giao dịch mới.\nĐã đủ 7 ngày nạp | Given: Người dùng đã có bảy ngày nạp hợp lệ. When: Người dùng tiếp tục nạp vào ngày khác trong thời hạn. Then: Không tạo mốc ngày 8 hoặc chu kỳ 7 ngày mới; giao dịch vẫn được xét ở các hoạt động nạp khác.\nChưa đạt mốc ngày nạp | Given: Số ngày nạp hợp lệ chưa đạt mốc đang xét. When: Người dùng xem mốc ngày. Then: Thông báo chưa đủ điều kiện và không cho nhận quà:\nMốc ngày nạp đã nhận | Given: Người dùng đã nhận thành công mốc ngày đang xét. When: Người dùng xem lại hoặc yêu cầu nhận mốc. Then: Mốc giữ trạng thái “Đã nhận”; không cấp thêm quà.\nHết thời hạn nhận quà | Given: Lượt tham gia đã kết thúc, còn mốc đã đạt nhưng chưa nhận. When: Người dùng yêu cầu nhận bù. Then: Hệ thống hiển thị trạng thái kết thúc theo US_001 và không cho nhận bù.",
+   "rules": "Hoạt động xét số ngày có giao dịch nạp, không xét ngưỡng tổng giá trị nạp.\nMột ngày đạt điều kiện khi có ít nhất một giao dịch nạp mệnh giá bất kỳ hợp lệ theo US_003.\nMột ngày có nhiều giao dịch chỉ được tính một ngày nạp.\nKhông bắt buộc các ngày nạp liên tiếp theo lịch; ngày không nạp không làm mất tiến độ đã có.\nNgày 1–7 là thứ tự ngày đạt điều kiện, không phải ngày lịch tính từ lúc đăng ký.\nMỗi ngày đạt điều kiện mở ngay mốc tương ứng, tối đa 7 mốc.\nMỗi mốc chỉ được nhận một lần trong lượt tham gia.\nMốc đã đạt nhưng chưa nhận được nhận bù trong thời hạn 14 ngày, không yêu cầu có giao dịch mới vào ngày nhận.",
+   "config": "",
+   "ui": "Tiêu đề | Văn bản / hình ảnh | Hiển thị “NẠP LIÊN TIẾP 7 NGÀY” theo thiết kế. | \nDanh sách mốc thưởng | Nhóm thẻ | Hiển thị 7 thẻ thưởng, tương ứng Ngày 1 đến Ngày 7, bố trí xung quanh hình nhân vật. Mỗi thẻ gồm nhãn ngày, các vật phẩm thưởng và nút nhận quà. | \nNhãn ngày | Văn bản và số | Hiển thị “Ngày [X]”, với X từ 1 đến 7. X là thứ tự ngày có giao dịch nạp hợp lệ kể từ khi đăng ký tham gia. | \nPhần thưởng của mốc | Nhóm biểu tượng vật phẩm | Hiển thị hình ảnh và số lượng các vật phẩm được nhận tại từng mốc. Thiết kế bố trí 4 ô vật phẩm/thẻ. | \nNhận quà | Nút | Hiển thị dưới mỗi thẻ. Cho phép nhận khi số ngày nạp hợp lệ đã đạt mốc tương ứng, mốc chưa nhận và còn thời hạn tham gia. | Nhận thành công thì chuyển nút của mốc sang “Đã nhận”, gửi quà về nhân vật đã đăng ký và ghi lịch sử nhận thưởng.",
+   "reference": "T037 Server · US_006: Theo dõi và nhận thưởng nạp 7 ngày",
+   "status": "INHERITED",
+   "uid": "d8eab0f8b1e945d0a0998f811fee7379",
+   "fields": [
+    {
+     "id": "days",
+     "group": "Chức năng",
+     "label": "Số ngày nạp cần đạt",
+     "options": [],
+     "type": "number",
+     "when": null,
+     "source": "T037 Server · US_006: Theo dõi và nhận thưởng nạp 7 ngày",
+     "value": "7",
+     "other": "",
+     "state": "template",
+     "note": ""
+    },
+    {
+     "id": "count",
+     "group": "Điều kiện",
+     "label": "Nhiều giao dịch trong cùng ngày",
+     "options": [
+      "Tối đa một ngày hợp lệ mỗi ngày",
+      "Tính theo từng giao dịch"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "T037 Server · US_006: Theo dõi và nhận thưởng nạp 7 ngày",
+     "value": "Tối đa một ngày hợp lệ mỗi ngày",
+     "other": "",
+     "state": "template",
+     "note": ""
+    },
+    {
+     "id": "progress",
+     "group": "Điều kiện",
+     "label": "Cách tính ngày nạp",
+     "options": [
+      "Tích lũy",
+      "Liên tiếp"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "T037 Server · US_006: Theo dõi và nhận thưởng nạp 7 ngày",
+     "value": "Tích lũy",
+     "other": "",
+     "state": "template",
+     "note": ""
+    },
+    {
+     "id": "miss",
+     "group": "Ngoại lệ",
+     "label": "Ngày không nạp",
+     "options": [
+      "Tính lại từ đầu",
+      "Cho nạp bù"
+     ],
+     "type": "radio",
+     "when": [
+      "progress",
+      "Liên tiếp"
+     ],
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "conditions",
+     "group": "Điều kiện",
+     "label": "Điều kiện tham gia",
+     "options": [
+      "Đã đăng nhập",
+      "Đã chọn máy chủ",
+      "Đã chọn nhân vật",
+      "Đạt cấp độ"
+     ],
+     "type": "multi",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "level",
+     "group": "Điều kiện",
+     "label": "Cấp độ tối thiểu",
+     "options": [],
+     "type": "number",
+     "when": [
+      "conditions",
+      "Đạt cấp độ"
+     ],
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "reward",
+     "group": "Phần thưởng",
+     "label": "Hình thức thưởng",
+     "options": [
+      "Lượt chơi",
+      "Điểm",
+      "Giftcode",
+      "Quà ingame"
+     ],
+     "type": "multi",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "claim",
+     "group": "Phần thưởng",
+     "label": "Cách nhận thưởng",
+     "options": [
+      "Tự động cộng",
+      "Người chơi bấm nhận"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "T037 Server · US_006: Theo dõi và nhận thưởng nạp 7 ngày",
+     "value": "Người chơi bấm nhận",
+     "other": "",
+     "state": "template",
+     "note": ""
+    },
+    {
+     "id": "deadline",
+     "group": "Phần thưởng",
+     "label": "Hạn nhận quà của từng mốc",
+     "options": [
+      "Trong ngày đạt điều kiện",
+      "Nhận bù trong thời hạn tham gia"
+     ],
+     "type": "radio",
+     "when": [
+      "claim",
+      "Người chơi bấm nhận"
+     ],
+     "source": "T037 Server · US_006: Theo dõi và nhận thưởng nạp 7 ngày",
+     "value": "Nhận bù trong thời hạn tham gia",
+     "other": "",
+     "state": "template",
+     "note": ""
+    },
+    {
+     "id": "window",
+     "group": "Phần thưởng",
+     "label": "Thời hạn tham gia (ngày)",
+     "options": [],
+     "type": "number",
+     "when": [
+      "deadline",
+      "Nhận bù trong thời hạn tham gia"
+     ],
+     "source": "T037 Server · US_006: Theo dõi và nhận thưởng nạp 7 ngày",
+     "value": "14",
+     "other": "",
+     "state": "template",
+     "note": ""
+    },
+    {
+     "id": "exception",
+     "group": "Ngoại lệ",
+     "label": "Khi không đủ điều kiện",
+     "options": [
+      "Khóa thao tác",
+      "Hiển thị thông báo",
+      "Hướng dẫn hoàn thành điều kiện"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "key": 8,
+   "name": "US_007: Theo dõi và nhận thưởng    điểm danh 7 ngày",
+   "source": "T037 Server · US_007: Theo dõi và nhận thưởng    điểm danh 7 ngày",
+   "mode": "Configure",
+   "matches": [
+    "T031 · US_004_Điểm danh 7 ngày nhận lượt",
+    "T037 Server · US_007: Theo dõi và nhận thưởng    điểm danh 7 ngày",
+    "T037 Server · US_001_Xem thông tin landing page"
+   ],
+   "actor": "Người dùng đã đăng ký nhân vật",
+   "goal": "theo dõi ngày đăng nhập game và nhận quà điểm danh trên landing",
+   "benefit": "nhận phần thưởng của ngày đăng nhập hợp lệ",
+   "ac": "Xem tiến độ điểm danh | Given: Người dùng đã đăng nhập landing và đăng ký nhân vật. When: Người dùng xem khu vực Điểm danh 7 ngày. Then: Hệ thống hiển thị 7 mốc, phần thưởng và trạng thái theo dữ liệu đăng nhập game của tài khoản và nhân vật đã liên kết.\nChỉ đăng nhập landing | Given: Nhân vật chưa đăng nhập game hợp lệ trong ngày. When: Người dùng đăng nhập landing hoặc xem khu vực điểm danh. Then: Hệ thống không tăng số ngày điểm danh và chưa mở mốc mới chỉ từ việc truy cập landing.\nĐăng nhập game ngày đầu tiên | Given: Nhân vật có ngày đăng nhập game hợp lệ đầu tiên trong thời hạn tham gia. When: Người dùng vào landing sau khi dữ liệu đăng nhập được ghi nhận. Then: Hệ thống mở mốc ngày 1 để nhận trong chính ngày đó.\nĐăng nhập game nhiều lần trong ngày | Given: Ngày hiện tại đã được ghi nhận điểm danh. When: Nhân vật đăng nhập game thêm lần nữa và người dùng xem lại landing. Then: Số ngày điểm danh không tăng thêm; không mở mốc ngày kế tiếp.\nĐăng nhập game cách ngày | Given: Nhân vật đã có một ngày điểm danh, sau đó bỏ qua một ngày. When: Nhân vật đăng nhập game vào ngày sau và người dùng xem lại landing. Then: Hệ thống mở mốc ngày 2 theo thứ tự ngày đạt điều kiện; không yêu cầu chuỗi ngày liên tục.\nNhận quà trong ngày đạt điều kiện | Given: Mốc hiện tại đủ điều kiện trong ngày, chưa nhận và lượt tham gia còn thời hạn. When: Người dùng chọn “Nhận quà” tại mốc điểm danh. Then: Hệ thống gửi đúng phần thưởng qua thư ingame, đổi thành “Đã nhận” và ghi lịch sử theo US_001.\nBỏ lỡ quà của ngày trước | Given: Nhân vật đã đăng nhập game ở ngày đạt điều kiện thứ nhất nhưng người dùng chưa nhận quà. When: Người dùng trở lại landing vào ngày khác. Then: Khi có ngày đăng nhập game hợp lệ thứ 2, hệ thống mở mốc ngày 1, không mở mốc ngày 2.\nĐã đủ 7 ngày điểm danh | Given: Nhân vật đã có bảy ngày điểm danh hợp lệ. When: Nhân vật tiếp tục đăng nhập game và người dùng xem lại landing. Then: Không tạo mốc ngày 8 hoặc chu kỳ điểm danh mới.\nMốc điểm danh đã nhận | Given: Người dùng đã nhận thành công mốc điểm danh đang xét. When: Người dùng xem lại hoặc yêu cầu nhận mốc. Then: Mốc giữ trạng thái “Đã nhận”; không cấp thêm quà.\nChưa đủ điều kiện nhận quà | Given: Nhân vật chưa đủ ngày điểm danh When: Người dùng bấm nhận quà tại mốc chưa đủ ngày điểm danh Then: Hệ thống popup thông báo \"Chưa đủ điều kiện nhận mốc quà này: Yêu cầu đăng nhập Game ... ngày, bạn đã đăng nhập: ... ngày\"\nHết thời hạn tham gia | Given: Lượt tham gia đã kết thúc. When: Nhân vật đăng nhập game hoặc người dùng yêu cầu quà điểm danh. Then: Hệ thống không ghi nhận ngày điểm danh mới và không cho nhận thêm quà.",
+   "rules": "Điều kiện điểm danh là đăng nhập game bằng nhân vật đã liên kết; đăng nhập landing không thay thế điều kiện này.\nMỗi ngày chỉ được tính một ngày điểm danh dù nhân vật đăng nhập game nhiều lần.\nKhông bắt buộc các ngày đăng nhập game liên tiếp theo lịch.\nMốc ngày 1–7 là thứ tự ngày đăng nhập game hợp lệ trong thời hạn tham gia.\nTiến độ tăng theo ngày đạt điều kiện, không phụ thuộc đã nhận quà hay chưa.\nQuà điểm danh phải được nhận trong chính ngày đạt điều kiện; không nhận bù vào ngày sau.\nMỗi mốc nhận một lần, tối đa 7 mốc trong lượt tham gia.",
+   "config": "",
+   "ui": "Tiêu đề | Văn bản / hình ảnh | Hiển thị “ĐIỂM DANH 7 NGÀY” phía trên danh sách quà. | \nDanh sách mốc thưởng | Nhóm thẻ | Hiển thị 7 thẻ thưởng tương ứng Ngày 1–7; hàng trên gồm 4 thẻ, hàng dưới gồm 3 thẻ. Mỗi thẻ gồm nhãn ngày, danh sách vật phẩm và nút nhận quà. | \nNhãn ngày | Văn bản và số | Hiển thị “NGÀY [X]”, với X là thứ tự ngày nhân vật đã đăng ký có đăng nhập game hợp lệ trong thời gian tham gia, từ 1 đến 7. | \nDanh sách vật phẩm | Hình ảnh và văn bản | Mỗi vật phẩm hiển thị biểu tượng, tên và số lượng theo định dạng “[Tên vật phẩm] ×[Số lượng]”. | \nNhận quà | Nút | Hiển thị dưới từng thẻ. Cho phép nhận khi nhân vật đã đăng nhập game đạt mốc tương ứng trong ngày, mốc chưa nhận và còn thời hạn tham gia. Nhận thành công thì chuyển sang “Đã nhận”, gửi quà về nhân vật đã đăng ký và ghi lịch sử nhận thưởng. | ",
+   "reference": "T037 Server · US_007: Theo dõi và nhận thưởng    điểm danh 7 ngày",
+   "status": "INHERITED",
+   "uid": "bf5d05853c124572bdfa4984a276da5c",
+   "fields": [
+    {
+     "id": "channel",
+     "group": "Chức năng",
+     "label": "Ghi nhận hoạt động ở đâu?",
+     "options": [
+      "Trên Landing",
+      "Trong game"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "T037 Server · US_007: Theo dõi và nhận thưởng    điểm danh 7 ngày",
+     "value": "Trong game",
+     "other": "",
+     "state": "template",
+     "note": ""
+    },
+    {
+     "id": "days",
+     "group": "Chức năng",
+     "label": "Số ngày cần đạt",
+     "options": [],
+     "type": "number",
+     "when": null,
+     "source": "T037 Server · US_007: Theo dõi và nhận thưởng    điểm danh 7 ngày",
+     "value": "7",
+     "other": "",
+     "state": "template",
+     "note": ""
+    },
+    {
+     "id": "progress",
+     "group": "Điều kiện",
+     "label": "Cách tính tiến độ",
+     "options": [
+      "Tích lũy",
+      "Liên tiếp"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "T037 Server · US_007: Theo dõi và nhận thưởng    điểm danh 7 ngày",
+     "value": "Tích lũy",
+     "other": "",
+     "state": "template",
+     "note": ""
+    },
+    {
+     "id": "miss",
+     "group": "Ngoại lệ",
+     "label": "Khi bỏ lỡ một ngày",
+     "options": [
+      "Tính lại từ đầu",
+      "Cho nhận bù"
+     ],
+     "type": "radio",
+     "when": [
+      "progress",
+      "Liên tiếp"
+     ],
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "conditions",
+     "group": "Điều kiện",
+     "label": "Điều kiện tham gia",
+     "options": [
+      "Đã đăng nhập",
+      "Đã chọn máy chủ",
+      "Đã chọn nhân vật",
+      "Đạt cấp độ"
+     ],
+     "type": "multi",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "level",
+     "group": "Điều kiện",
+     "label": "Cấp độ tối thiểu",
+     "options": [],
+     "type": "number",
+     "when": [
+      "conditions",
+      "Đạt cấp độ"
+     ],
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "reward",
+     "group": "Phần thưởng",
+     "label": "Hình thức thưởng",
+     "options": [
+      "Lượt chơi",
+      "Điểm",
+      "Giftcode",
+      "Quà ingame"
+     ],
+     "type": "multi",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "claim",
+     "group": "Phần thưởng",
+     "label": "Cách nhận thưởng",
+     "options": [
+      "Tự động cộng",
+      "Người chơi bấm nhận"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "T037 Server · US_007: Theo dõi và nhận thưởng    điểm danh 7 ngày",
+     "value": "Người chơi bấm nhận",
+     "other": "",
+     "state": "template",
+     "note": ""
+    },
+    {
+     "id": "deadline",
+     "group": "Phần thưởng",
+     "label": "Hạn nhận quà của từng mốc",
+     "options": [
+      "Trong ngày đạt điều kiện",
+      "Nhận bù trong thời hạn tham gia"
+     ],
+     "type": "radio",
+     "when": [
+      "claim",
+      "Người chơi bấm nhận"
+     ],
+     "source": "T037 Server · US_007: Theo dõi và nhận thưởng    điểm danh 7 ngày",
+     "value": "Trong ngày đạt điều kiện",
+     "other": "",
+     "state": "template",
+     "note": ""
+    },
+    {
+     "id": "window",
+     "group": "Phần thưởng",
+     "label": "Thời hạn tham gia (ngày)",
+     "options": [],
+     "type": "number",
+     "when": [
+      "deadline",
+      "Nhận bù trong thời hạn tham gia"
+     ],
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "exception",
+     "group": "Ngoại lệ",
+     "label": "Khi không đủ điều kiện",
+     "options": [
+      "Khóa thao tác",
+      "Hiển thị thông báo",
+      "Hướng dẫn hoàn thành điều kiện"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    }
+   ]
+  }
+ ],
+ "tables": [],
+ "issues": [
+  {
+   "question": "Tiêu đề ghi “NẠP LIÊN TIẾP 7 NGÀY” nhưng quy tắc cho phép nạp cách ngày. VH chốt tiêu đề và cách tính nào? Hãy đồng bộ tại Review US.",
+   "source": "T037 Server · US_006: Theo dõi và nhận thưởng nạp 7 ngày",
+   "answer": ""
+  }
+ ],
+ "sheets": [],
+ "decisions": [],
+ "ai": "Tài liệu tham chiếu",
+ "meta": {
+  "Tên": {
+   "value": "T037 · Server mới",
+   "source": "T037 Server mới · Word tham chiếu"
+  },
+  "Loại": {
+   "value": "Server mới",
+   "source": "T037 Server mới · Word tham chiếu"
+  },
+  "Bắt đầu": {
+   "value": "",
+   "source": "T037 Server mới · Word tham chiếu"
+  },
+  "Kết thúc": {
+   "value": "",
+   "source": "T037 Server mới · Word tham chiếu"
+  },
+  "Nền tảng": {
+   "value": "Web PC và Mobile Web",
+   "source": "T037 Server mới · Word tham chiếu"
+  }
+ },
+ "formVersion": 2
+}

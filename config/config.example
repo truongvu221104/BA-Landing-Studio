@@ -1,0 +1,9 @@
+# Tệp tham khảo. Ứng dụng đọc biến môi trường của tiến trình.
+BA_PORT=8765
+BA_MODEL=gpt-4.1-mini
+BA_VISION_MODEL=gpt-4.1-mini
+BA_INPUT_USD=0
+BA_OUTPUT_USD=0
+# Chỉ cấp OPENAI_API_KEY cho tiến trình khi đã có quyền và ngân sách.
+# BA_DATA trỏ đến thư mục chứa Order XLSX và DOCM kiểm thử.
+# BA_REFERENCE trỏ đến thư mục nội bộ chứa data/logic.json và data/samples/ (hoặc logic.json và samples/ của bản cũ) đã được phép sử dụng trong test.

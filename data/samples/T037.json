@@ -1,0 +1,2593 @@
+{
+ "schema": "1.0",
+ "file": "03-T037-TAM-QU-C-I-MINH-TINH-LANDING-VIP-3-3-.xlsx",
+ "sheets": [
+  {
+   "name": "Tổng quát",
+   "rows": {
+    "1": [
+     {
+      "cell": "A1",
+      "value": "Tên Landing: HÀO QUANG TAM QUỐC \n ",
+      "format": "General",
+      "color": "FFF54A45"
+     }
+    ],
+    "2": [
+     {
+      "cell": "A2",
+      "value": "Link landing : https://tamquocdaiminhtinh.vplay.vn/haoquangtamquoc",
+      "format": "General",
+      "link": "https://tamquocdaiminhtinh.vplay.vn/haoquangtamquoc",
+      "color": "FF000000"
+     }
+    ],
+    "4": [
+     {
+      "cell": "A4",
+      "value": "VIP",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C4",
+      "value": "Mục đích",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D4",
+      "value": "Đối tượng",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "5": [
+     {
+      "cell": "C5",
+      "value": "Tối ưu chi phí chuyển đổi, tận dụng Data VIP cũ từng nạp tiền",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D5",
+      "value": "Áp dụng cho tất cả các khách hàng có tổng nạp của tất cả game của Vplay trước ...(ngày OB) lớn hơn 1 OnG",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "6": [
+     {
+      "cell": "C6",
+      "value": "Tăng tỷ lệ VIP cũ chuyển đổi sang game mới",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "7": [
+     {
+      "cell": "C7",
+      "value": "Tạo cảm giác danh giá, cá nhân hóa trải nghiệm dành cho VIP cũ từ đó kích hoạt hiệu ứng cộng đồng trong nhóm VIP nghỉ chơi",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "9": [
+     {
+      "cell": "A9",
+      "value": "EVENT VIP",
+      "format": "General",
+      "color": "FFF54A45"
+     }
+    ],
+    "10": [
+     {
+      "cell": "A10",
+      "value": "OVERVIEW",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "11": [
+     {
+      "cell": "A11",
+      "value": "Thời gian diễn ra",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "12": [
+     {
+      "cell": "A12",
+      "value": "Đối tượng áp dụng",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C12",
+      "value": "Dành cho toàn bộ  có tài khoản Vplay khởi tạo trước 16/09/2026 và có phát sinh tiêu bất kỳ",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "13": [
+     {
+      "cell": "A13",
+      "value": "Nội dung sự kiện",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C13",
+      "value": "Trong thời gian diễn ra sự kiện, Chúa Công đăng nhập bằng tài khoản Vplay vào Landing báo danh, tính tổng tiêu toàn bộ các game của Vplay cho tới thời điểm đăng nhập- cập nhật real time (ngoại trừ Tam Quốc Đại Minh Tinh)\nSo sánh tổng nạp với 06 mốc quà, cứ lớn hơn là được nhận, lớn hơn mốc số 6 thì sẽ nhận cả 6 mốc",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "14": [
+     {
+      "cell": "A14",
+      "value": "Note",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B14",
+      "value": "Policy",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C14",
+      "value": "- Phần quà sẽ được phát dưới dạng quà ingame\n- quà chỉ có hiệu lực sau thời gian Open beta game Tam Quốc Đại Minh Tinh Không và có giá trị sử dụng 1 lần duy nhất",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "15": [
+     {
+      "cell": "B15",
+      "value": "Nạp đầu",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C15",
+      "value": "Áp dụng cho tất cả tài khoản Vplay. Đăng nhập tạo nhân vật game Tam Quốc Đại Minh Tinh và nạp gói đầu tiên",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "16": [
+     {
+      "cell": "B16",
+      "value": "Fly button",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C16",
+      "value": "Tải ngay, Lịch sử cod, thể lệ",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "17": [
+     {
+      "cell": "B17",
+      "value": "Thể lệ",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C17",
+      "value": "Thể lệ\nSỰ KIỆN HÀO QUANG TAM QUỐC\n1. Thời gian diễn ra sự kiện\n    Từ ... đến hết 23h59' Ngày ...\n2. Đối tượng áp dụng\n   Dành cho toàn bộ Chúa Công có tài khoản Vplay khởi tạo và có phát sinh nạp vào Game bất kỳ trước ngày ...\n3. Nội dung sự kiện\n   Trong thời gian diễn ra sự kiện, Chúa Công khi đăng nhập tài khoản Vplay vào Landing báo danh sẽ nhận được quà tặng Tam Quốc Đại Minh Tinh theo mốc tổng nạp game Vplay tương ứng (bao gồm cả các mốc thấp hơn). Mỗi mốc quà chỉ nhận được một lần duy nhất.\n4. Lưu ý: \n- Landing sẽ chính thức đóng vào 23h59' Ngày ..., sau thời gian trên Chúa Công sẽ không thể đăng nhập nhận quà. \n- Phần quà sẽ được phát dưới dạng Quà Ingame qua thư. Chúa Công có thể kiểm tra các phần quà mình nhận được tại Lịch sử nhận quà. \n- Code chỉ có hiệu lực sau thời gian OpenBeta Tam Quốc Đại Minh Tinh và có giá trị sử dụng 1 lần duy nhất.",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "19": [
+     {
+      "cell": "A19",
+      "value": "EVENT NẠP ĐẦU",
+      "format": "General",
+      "color": "FFF54A45"
+     },
+     {
+      "cell": "E19",
+      "value": "Từ ..",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "F19",
+      "value": "Logic > hoặc =",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "20": [
+     {
+      "cell": "A20",
+      "value": "Đối tượng",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B20",
+      "value": "Áp dụng cho tất cả các khách hàng ",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E20",
+      "value": "> 1 ",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "21": [
+     {
+      "cell": "A21",
+      "value": "Chi tiết sự kiện",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B21",
+      "value": "Trong thời gian diễn ra sự kiện, khách hàng khi nạp lần đầu vào game Tam Quốc Đại Minh Tinh sẽ nhận thêm một phần quà đặc biệt",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E21",
+      "value": " > 200000",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "22": [
+     {
+      "cell": "A22",
+      "value": "Quà",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B22",
+      "value": "Quà gửi ingame, khi khách hàng nhận, sẽ hiển thị text là nhận quà thành công, vui lòng kiểm tra lại mục Lịch sử nhận quà",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E22",
+      "value": " > 500.000 ",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "23": [
+     {
+      "cell": "A23",
+      "value": "Quan trọng",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B23",
+      "value": "User đạt mốc nạp nào sẽ nhận được rương all mốc và nhận được tất cả các mốc bên dưới",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E23",
+      "value": " > 1.000.000 ",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "24": [
+     {
+      "cell": "B24",
+      "value": "Mỗi quà nhận được 1 lần duy nhất. Chưa nhận hiển thị \"Nhận quà\", đã nhận hiển thị \"Đã nhận\"",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E24",
+      "value": "> 2.000.000 ",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "25": [
+     {
+      "cell": "B25",
+      "value": "../.. Public trang đăng nhập có thể nhận quà luôn, quà đã nhận lưu ở Lịch sử nhận quà",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E25",
+      "value": "> 5.000.000 OnG ",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "27": [
+     {
+      "cell": "A27",
+      "value": "CÁC MỐC QUÀ VIP",
+      "format": "General",
+      "color": "FFF54A45"
+     },
+     {
+      "cell": "B27",
+      "value": "https://vtvlivevn.sg.larksuite.com/drive/folder/CyhKfld9OlV3iDdCZlklGkZJgAh\n",
+      "format": "General",
+      "link": "https://vtvlivevn.sg.larksuite.com/drive/folder/CyhKfld9OlV3iDdCZlklGkZJgAh",
+      "color": "FF000000"
+     }
+    ],
+    "28": [
+     {
+      "cell": "A28",
+      "value": "STT",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B28",
+      "value": "Tên mốc VIP",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C28",
+      "value": "Mốc nạp 1 game tương ứng (OnG)",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D28",
+      "value": "Tên quà",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E28",
+      "value": "Mô tả",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "F28",
+      "value": "SỐ LƯỢNG CODE",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "29": [
+     {
+      "cell": "A29",
+      "value": "1",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B29",
+      "value": "1",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C29",
+      "value": "1 < 199.999 OnG",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D29",
+      "value": "Quà mốc nạp 1",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E29",
+      "value": "KNB*200\nLệnh chiêu mộ cao cấp*2\nTiền xu*50000\nEXP tướng*50000",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "F29",
+      "value": "Gift code\nCode riêng\nThời gian: Từ 28/10/2026 đến hết 23h59' Ngày 30/12/2026\n\ncode vip: 5000 code mỗi loại\n",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "30": [
+     {
+      "cell": "A30",
+      "value": "2",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B30",
+      "value": "2",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C30",
+      "value": "200.000 - 499.999 OnG",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D30",
+      "value": "Quà mốc nạp 2",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E30",
+      "value": "KNB*500\nLệnh chiêu mộ cao cấp*5\nTiền xu*100000\nEXP tướng*100000",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "31": [
+     {
+      "cell": "A31",
+      "value": "3",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B31",
+      "value": "3",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C31",
+      "value": "500.000 - 999.999 OnG",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D31",
+      "value": "Quà mốc nạp 3",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E31",
+      "value": "KNB*1000\nLệnh chiêu mộ cao cấp*10\nTiền xu*100000\nEXP tướng*100000",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "32": [
+     {
+      "cell": "A32",
+      "value": "4",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B32",
+      "value": "4",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C32",
+      "value": "1.000.000 - 1.999.999 OnG",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D32",
+      "value": "Quà mốc nạp 4",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E32",
+      "value": "KNB*2000\nLệnh chiêu mộ cao cấp*10\nTiền xu*200000\nEXP tướng*200000",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "33": [
+     {
+      "cell": "A33",
+      "value": "5",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B33",
+      "value": "5",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C33",
+      "value": "2.000.000 - 4.999.999 OnG",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D33",
+      "value": "Quà mốc nạp 5",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E33",
+      "value": "KNB*3000\nLệnh chiêu hiền*5\nLệnh chiêu mộ cao cấp*10\nĐá tướng ấn*2000\n",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "34": [
+     {
+      "cell": "A34",
+      "value": "6",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B34",
+      "value": "6",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C34",
+      "value": "> 5.000.000 OnG",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D34",
+      "value": "Quà mốc nạp 6",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E34",
+      "value": "KNB*5000\nLệnh chiêu hiền*10\nLệnh chiêu mộ cao cấp*10\nTự chọn tăng sao ngụy thục ngô*1\n",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "36": [
+     {
+      "cell": "A36",
+      "value": "QUÀ NẠP ĐẦU",
+      "format": "General",
+      "color": "FFF54A45"
+     },
+     {
+      "cell": "E36",
+      "value": "KNB*500\nLệnh chiêu mộ cao*5\nĐá đột phá*500\nEXP tướng*100000\nTiền xu*100000\n",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "F36",
+      "value": "Gift code\nCode riêng\nThời gian: Từ 28/10/2026 đến hết 23h59' Ngày 30/12/2026\n\ncode nạp đầu: 3000 code",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "49": [
+     {
+      "cell": "D49",
+      "value": "  ",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ]
+   },
+   "merged": [
+    "B24:C24",
+    "B21:C21",
+    "A9:D9",
+    "A19:C19",
+    "B25:C25",
+    "D5:D7",
+    "A2:C2",
+    "B20:C20",
+    "B23:C23",
+    "B22:C22",
+    "A23:A25",
+    "A14:A16",
+    "A10:D10",
+    "A4:B7",
+    "F29:F34",
+    "A36:D36",
+    "F40:F48"
+   ],
+   "images": []
+  },
+  {
+   "name": "Ý tưởng",
+   "rows": {
+    "1": [
+     {
+      "cell": "A1",
+      "value": "1. Mở đầu khi vào landing hiện lên popup Tải game\n=> Click vào \"Tải ngay\" => chuyển sang trang tải game CH Play/Appstore",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B1",
+      "value": "*Popup tải game\n- Hình ảnh KOL Chi Pu trong trang phục nhân vật ingame\n- Bên tay trái sẽ có text \"Một thời Tam Quốc – Vạn thế lưu danh\"\n- Phía dưới sẽ là text \"Tải ngay\"\n- Dưới cùng là text \"tải trước ngay để nhận trọn bộ quà tặng\"\n\n*Background\n- Nhân vật (KOLs) trở thành background, background được thiết kế Chi Pu đứng trong bối cảnh cổng rạp chiếu phim như đại minh tinh đi dự lễ trao giải\n- Menu điều hướng sẽ nằm dọc bên tay trái bao gồm các phần: Trang chủ, mốc nạp, nạp đầu, quà tải trước, thể lệ, lịch sử\n- Header nằm trên cùng bên tay phải bao gồm: Tải game ngay và hai buttons của CH Play và Appstore, các trang social của game\n- Góc bên trái trên cùng là logo của game\n\n- Các mốc quà được thể hiện thông qua các vũ khí ingame, lơ lửng giữa màn hình (có chuyển động), background đằng sau là màu vàng ánh kim, hiển các môc hiển thị so le\n- Khi click vào từng nhân vật (tương đương với các mốc quà) sẽ hiện ra botton thể hiện chi tiết phần quà\n- Các thanh điều hướng giữ nguyên\n- Quà các mốc được làm nổi bật dần \n- Botton hiện ra sẽ bao gồm: kiểm tra, chi tiết và nạp\n\nTên mốc quà từ 1-6:\n1. Sơ Nhập Tam Quốc\n2. Chiêu Mộ Hào Kiệt\n3. Dựng Cờ Khởi Nghĩa\n4. Quần Hùng Tranh Bá\n5. Định Đoạt Thiên Hạ\n6. Đế Nghiệp Thiên Hạ\n\nCác item tượng trưng quà:\n\n",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C1",
+      "value": "3. Popup nhận quà\n-  Ấn nhận quà popup hiện lên\n- ấn link chuyển sang trang tải game chplay/appstore\n- Tắt popup khi ấn và icon X hoặc ấn ra ngoài",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D1",
+      "value": "4. Popup Lịch sử code\n- Chỉ tắt popup khi ấn và icon X \n- Ấn vào copy cho copy từng code",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E1",
+      "value": "5. Popup thể lệ",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "2": [
+     {
+      "cell": "B2",
+      "value": "Hình ảnh Map tham khảo",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ]
+   },
+   "merged": [],
+   "images": [
+    "B3",
+    "B4"
+   ]
+  },
+  {
+   "name": "Pop Up",
+   "rows": {},
+   "merged": [],
+   "images": []
+  },
+  {
+   "name": "Order thiết kế",
+   "rows": {
+    "1": [
+     {
+      "cell": "B1",
+      "value": "MÔ TẢ",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C1",
+      "value": "TEXT",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D1",
+      "value": "SOURCE",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E1",
+      "value": "Ảnh minh họa",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "G1",
+      "value": "Sửa",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "H1",
+      "value": "Người nhận",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "I1",
+      "value": "Tình Trạng",
+      "format": "General",
+      "color": "FF1F2329"
+     },
+     {
+      "cell": "J1",
+      "value": "Ưu Tiên",
+      "format": "General",
+      "color": "FF1F2329"
+     },
+     {
+      "cell": "K1",
+      "value": "Level",
+      "format": "General",
+      "color": "FF1F2329"
+     },
+     {
+      "cell": "L1",
+      "value": "Điểm feedback",
+      "format": "General",
+      "color": "FF1F2329"
+     },
+     {
+      "cell": "M1",
+      "value": "Điểm chất lượng",
+      "format": "General",
+      "color": "FF1F2329"
+     },
+     {
+      "cell": "N1",
+      "value": "Ghi chú",
+      "format": "General",
+      "color": "FF1F2329"
+     }
+    ],
+    "2": [
+     {
+      "cell": "A2",
+      "value": "MẪU: https://tuyetdinhchiengioi.vplay.vn/taingogiangho#sectionGift",
+      "format": "General",
+      "link": "https://tuyetdinhchiengioi.vplay.vn/taingogiangho#sectionGift",
+      "color": "FF000000"
+     },
+     {
+      "cell": "O2",
+      "value": "Ghi chú",
+      "format": "General",
+      "color": "FF1F2329"
+     }
+    ],
+    "3": [
+     {
+      "cell": "A3",
+      "value": "Popup Tải Game",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B3",
+      "value": "*Sự kiện Tải trước nhận quà\n- Hình ảnh KOL Chi Pu trong trang phục nhân vật ingame\n- Bên tay trai sẽ có text \"Một thời Tam Quốc – Vạn thế lưu danh\"\n- Phía dưới sẽ là text \"Tải ngay\"\n- Dưới cùng là text \"tải trước ngay để nhận trọn bộ quà tặng\"\n",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C3",
+      "value": "Một thời Tam Quốc – Vạn thế lưu danh\n\nTải trước ngay để nhận trọn bộ quà tặng",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D3",
+      "value": "",
+      "format": "General",
+      "comment": "[Threaded comment] Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924 Comment: Chuyển thành nhân vật nữ",
+      "color": "FF000000"
+     }
+    ],
+    "4": [
+     {
+      "cell": "A4",
+      "value": "Trang 1",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B4",
+      "value": "- Nhân vật (KOLs) trở thành background, background được thiết kế với Chi Pu đứng trên nền cổng rạp chiếu phim như 1 đại minh tinh\n- Menu điều hướng sẽ nằm dọc bên tay trái bao gồm các phần: Trang chủ, mốc nạp, nạp đầu, quà tải trước, thể lệ, lịch sử\n- Header nằm trên cùng bên tay phải bao gồm: Tải game ngay và hai buttons của CH Play và Appstore, các trang social của game\n- Góc bên trái trên cùng là logo của game",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C4",
+      "value": "AI SẼ LÀ ĐẠI MINH TINH CỦA TAM QUỐC?",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E4",
+      "value": "",
+      "format": "General",
+      "comment": "[Threaded comment] Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924 Comment: Note chi tiết bg ra",
+      "color": "FF000000"
+     }
+    ],
+    "5": [
+     {
+      "cell": "A5",
+      "value": "Trang 2",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B5",
+      "value": "- Background màu giống như ảnh minh họa, màu tối để làm nổi bật các nhân vật trong khung\n- Có 6 khung ảnh tất cả, các mốc quà sẽ được sắp sếp so le như ảnh\n\n\nTên mốc quà từ 1-6:\n1. Sơ Nhập Tam Quốc\n2. Chiêu Mộ Hào Kiệt\n3. Dựng Cờ Khởi Nghĩa\n4. Quần Hùng Tranh Bá\n5. Định Đoạt Thiên Hạ\n6. Đế Nghiệp Thiên Hạ",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C5",
+      "value": "Sơ Nhập Tam Quốc\nChiêu Mộ Hào Kiệt\nDựng Cờ Khởi Nghĩa\nQuần Hùng Tranh Bá\nĐịnh Đoạt Thiên Hạ\nĐế Nghiệp Thiên Hạ",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D5",
+      "value": "Ma Điêu Thuyền.png \n\nMa Lữ Bố.png \n\nĐại Kiều.png \n\nChân Cơ.png \n\nMa Hoa Đà.png ",
+      "format": "General",
+      "link": "https://vtvlivevn.sg.larksuite.com/file/N5rGbaMlQomNWcxNjGfl1mfVgxd",
+      "color": "FF000000"
+     }
+    ],
+    "6": [
+     {
+      "cell": "A6",
+      "value": "Trang 3",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B6",
+      "value": "* Sự kiện nạp đầu bên dưới map nhận quà\n- Ngay phía dưới của mốc quà cuối cùng\n- Hình ảnh KOL đứng chính giữa\n- Bên phải có text \"Ưu đãi độc quyền dành riêng cho nạp đầu\" ",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C6",
+      "value": "Ưu đãi độc quyền dành riêng cho nạp đầu",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "7": [
+     {
+      "cell": "A7",
+      "value": "Trang 4",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B7",
+      "value": "- Phần này bao gồm 5 thần binh, back ground màu đen rèm, thame đỏ\n\n\n\nCác mốc\n15.000 lượt tải\n50.000 lượt tải\n100.000 lượt tải\n150.000 lượt tải\n200.000 lượt tải\n\nKhi bấm vào nút nhận code sẽ có popup hiện ra cho khách hàng nhận code",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C7",
+      "value": "15.000 lượt tải (Tiêu Kiếm)\n50.000 lượt tải (thiên tinh kính)\n100.000 lượt tải (thiên kích)\n150.000 lượt tải (Hồn Thiên Nghi)\n200.000 lượt tải (Thiên Mệnh Sách)",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D7",
+      "value": "\nui_tyj.png \nui_klj.png \nui_fthj.png \nui_llt.png \nui_juanzhou.png \n",
+      "format": "General",
+      "link": "https://vtvlivevn.sg.larksuite.com/file/W96SbZJpwoLLpnxaTX1ltvpkghb",
+      "color": "FF000000"
+     }
+    ],
+    "8": [
+     {
+      "cell": "A8",
+      "value": "Cụm tải",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B8",
+      "value": "Phần bên trái màn hình là thanh điều hướng cố định, giống như bảng gỗ / bảng treo cổ trang, chức năng thuần điều hướng, không liên quan tới mốc quà.\n\nTrong thanh này có các mục:\nTrang Chủ\nĐăng Nhập\nThể Lệ\nLịch Sử Code\nTải Ngay\n \n \nKhi người chơi click vào đây thì:\nTrang Chủ: quay về trang mốc đầu tiên\n \nĐăng Nhập / Thể Lệ / Lịch Sử Code: mở popup hoặc chuyển trang tương ứng\nThanh này luôn giữ nguyên, dù người chơi đang ở mốc quà nào.",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C8",
+      "value": "Trang Chủ\nĐăng Nhập\nThể Lệ\nLịch Sử Code\nTải Ngay\n ",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "10": [
+     {
+      "cell": "A10",
+      "value": "Pop up chưa đăng nhập",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B10",
+      "value": "Chúa Công vui lòng đăng nhập để kiểm tra\n\nĐăng nhập",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "12": [
+     {
+      "cell": "A12",
+      "value": "Pop up chưa đủ điều kiện nhận quà",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B12",
+      "value": "Không đủ điều kiện nhận quà\nChúa Công cần nạp OnG để nhận quà\n\nNạp ngay",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "I12",
+      "value": " ",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "13": [
+     {
+      "cell": "A13",
+      "value": "Pop up nhận quà",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B13",
+      "value": "Chúc mừng Chúa Công nhận quà thành công\nQuà sẽ được gửi thẳng vào nhân vật game cho Chúa Công\nServer XX - Tên nhân vật",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "14": [
+     {
+      "cell": "A14",
+      "value": "Pop up lịch sử code",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B14",
+      "value": "Lịch sử code\n[Tên quà]: \n[Tên quà]: \n\nQuà nạp đầu:",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "15": [
+     {
+      "cell": "A15",
+      "value": "Pop up thể lệ",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "16": [
+     {
+      "cell": "A16",
+      "value": "Pop up thông báo ngày nhận quà",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B16",
+      "value": "Chúa công quay lại vào ngày... để nhận quà",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "17": [
+     {
+      "cell": "A17",
+      "value": "Pop up đếm ngược ra mắt",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B17",
+      "value": "Chào mừng Chúa Công đến với Đại Hội Minh Tinh\nChúa Công quay lại vào ngày ... để nhận thưởng",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "18": [
+     {
+      "cell": "A18",
+      "value": "Pop up hiển thị các phần quà nhận đươc",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B18",
+      "value": "lần lượt từ mốc 1->6 ở dưới\nmỗi 1 phần quà sẽ là 1 ô\nVD: KNB-> 1 ô\nlệnh chiêu mộ-> 1 ô\ntiền xu-> 1 ô\nExp tướng-> 1 ô",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E18",
+      "value": "link item: https://drive.vtvlive.vn/index.php/s/jnLeijWTn848Gdj",
+      "format": "General",
+      "link": "https://drive.vtvlive.vn/index.php/s/jnLeijWTn848Gdj",
+      "color": "FF000000"
+     }
+    ],
+    "22": [
+     {
+      "cell": "A22",
+      "value": "CÁC MỐC QUÀ VIP",
+      "format": "General",
+      "color": "FFF54A45"
+     }
+    ],
+    "23": [
+     {
+      "cell": "A23",
+      "value": "STT",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B23",
+      "value": "Tên mốc VIP",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C23",
+      "value": "Mốc nạp 1 game tương ứng (OnG)",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D23",
+      "value": "Tên quà",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E23",
+      "value": "Mô tả",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "24": [
+     {
+      "cell": "A24",
+      "value": "1",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B24",
+      "value": "1",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C24",
+      "value": "Từ 1 OnG nhận",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D24",
+      "value": "Sơ Nhập Tam Quốc",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E24",
+      "value": "KNB*200\nLệnh chiêu mộ cao cấp*2\nTiền xu*50000\nEXP tướng*50000",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "G24",
+      "value": "1",
+      "format": "$#,##0",
+      "color": "FF000000"
+     }
+    ],
+    "25": [
+     {
+      "cell": "A25",
+      "value": "2",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B25",
+      "value": "2",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C25",
+      "value": "Từ 200.000 OnG nhận",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D25",
+      "value": "Chiêu Mộ Hào Kiệt",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E25",
+      "value": "KNB*500\nLệnh chiêu mộ cao cấp*5\nTiền xu*100000\nEXP tướng*100000",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "G25",
+      "value": "20000000",
+      "format": "$#,##0",
+      "color": "FF000000"
+     }
+    ],
+    "26": [
+     {
+      "cell": "A26",
+      "value": "3",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B26",
+      "value": "3",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C26",
+      "value": "Từ 500.000 nhận",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D26",
+      "value": "Dựng Cờ Khởi Nghĩa",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E26",
+      "value": "KNB*1000\nLệnh chiêu mộ cao cấp*10\nTiền xu*100000\nEXP tướng*100000",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "G26",
+      "value": "50000000",
+      "format": "$#,##0",
+      "color": "FF000000"
+     }
+    ],
+    "27": [
+     {
+      "cell": "A27",
+      "value": "4",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B27",
+      "value": "4",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C27",
+      "value": "Từ 1.000.000 OnG nhận",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D27",
+      "value": "Quần Hùng Tranh Bá",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E27",
+      "value": "KNB*2000\nLệnh chiêu mộ cao cấp*10\nTiền xu*200000\nEXP tướng*200000",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "G27",
+      "value": "100000000",
+      "format": "$#,##0",
+      "color": "FF000000"
+     }
+    ],
+    "28": [
+     {
+      "cell": "A28",
+      "value": "5",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B28",
+      "value": "5",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C28",
+      "value": "Từ 2.000.000 OnG nhận",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D28",
+      "value": "Định Đoạt Thiên Hạ",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E28",
+      "value": "KNB*3000\nLệnh tụ hiền*5\nLệnh chiêu mộ cao cấp*10\nĐá tướng ấn*2000\n",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "G28",
+      "value": "200000000",
+      "format": "$#,##0",
+      "color": "FF000000"
+     }
+    ],
+    "29": [
+     {
+      "cell": "A29",
+      "value": "6",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B29",
+      "value": "6",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C29",
+      "value": "Từ 5.000.000 OnG nhận",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D29",
+      "value": "Đế Nghiệp Thiên Hạ",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E29",
+      "value": "KNB*5000\nLệnh tụ hiền*10\nLệnh chiêu mộ cao cấp*10\nTự chọn tăng sao ngụy thục ngô*1\n",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "G29",
+      "value": "500000000",
+      "format": "$#,##0",
+      "color": "FF000000"
+     }
+    ]
+   },
+   "merged": [
+    "D10:D11",
+    "E1:F1",
+    "A10:A11",
+    "C10:C11",
+    "B10:B11",
+    "E10:E11",
+    "A2:C2"
+   ],
+   "images": [
+    "D3",
+    "E3",
+    "D4",
+    "E4",
+    "F4",
+    "E5",
+    "E6",
+    "E7",
+    "F7",
+    "E8",
+    "D10",
+    "D12",
+    "D13",
+    "D14",
+    "D15",
+    "D16",
+    "D17",
+    "D18"
+   ]
+  }
+ ],
+ "features": [
+  {
+   "key": 1,
+   "name": "Xem Landing",
+   "source": "S1!A1:A1",
+   "mode": "Reuse",
+   "matches": [
+    "T031 · US_001_Xem thông tin Landing Page",
+    "T037 Server · US_001_Xem thông tin landing page",
+    "T037 Server · US_007: Theo dõi và nhận thưởng    điểm danh 7 ngày"
+   ],
+   "actor": "Người dùng",
+   "goal": "Xem Landing",
+   "benefit": "",
+   "ac": "",
+   "rules": "",
+   "config": "Tên Landing: HÀO QUANG TAM QUỐC",
+   "ui": "",
+   "reference": "",
+   "status": "EXTRACTED",
+   "uid": "a90ea561a5b54cf383936c2b7782559d",
+   "fields": [
+    {
+     "id": "scope",
+     "group": "Chức năng",
+     "label": "Phạm vi hiển thị",
+     "options": [
+      "Web PC",
+      "Mobile Web"
+     ],
+     "type": "multi",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "conditions",
+     "group": "Điều kiện",
+     "label": "Điều kiện tham gia",
+     "options": [
+      "Đã đăng nhập",
+      "Đã chọn máy chủ",
+      "Đã chọn nhân vật",
+      "Đạt cấp độ"
+     ],
+     "type": "multi",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "level",
+     "group": "Điều kiện",
+     "label": "Cấp độ tối thiểu",
+     "options": [],
+     "type": "number",
+     "when": [
+      "conditions",
+      "Đạt cấp độ"
+     ],
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "exception",
+     "group": "Ngoại lệ",
+     "label": "Khi không đủ điều kiện",
+     "options": [
+      "Khóa thao tác",
+      "Hiển thị thông báo",
+      "Hướng dẫn hoàn thành điều kiện"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "key": 2,
+   "name": "Đăng nhập",
+   "source": "S1!A13:C13, S1!B15:C15, S1!B17:C17, S1!B25:E25, S4!A8:C8, S4!A10:B10",
+   "mode": "Reuse",
+   "matches": [
+    "T031 · US_002_Đăng nhập / Đăng xuất",
+    "T037 Server · US_002: Đăng nhập",
+    "T037 Server · US_007: Theo dõi và nhận thưởng    điểm danh 7 ngày",
+    "T037 Server · US_001_Xem thông tin landing page",
+    "T031 · US_004_Điểm danh 7 ngày nhận lượt"
+   ],
+   "actor": "Người dùng",
+   "goal": "Đăng nhập",
+   "benefit": "",
+   "ac": "",
+   "rules": "",
+   "config": "Pop up chưa đăng nhập | Chúa Công vui lòng đăng nhập để kiểm tra\n\nĐăng nhập",
+   "ui": "",
+   "reference": "",
+   "status": "EXTRACTED",
+   "uid": "e2d8f99925ab4670845e76cc65512933",
+   "fields": [
+    {
+     "id": "account",
+     "group": "Chức năng",
+     "label": "Thông tin cần chọn",
+     "options": [
+      "Tài khoản",
+      "Máy chủ",
+      "Nhân vật"
+     ],
+     "type": "multi",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "conditions",
+     "group": "Điều kiện",
+     "label": "Điều kiện tham gia",
+     "options": [
+      "Đã đăng nhập",
+      "Đã chọn máy chủ",
+      "Đã chọn nhân vật",
+      "Đạt cấp độ"
+     ],
+     "type": "multi",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "level",
+     "group": "Điều kiện",
+     "label": "Cấp độ tối thiểu",
+     "options": [],
+     "type": "number",
+     "when": [
+      "conditions",
+      "Đạt cấp độ"
+     ],
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "exception",
+     "group": "Ngoại lệ",
+     "label": "Khi không đủ điều kiện",
+     "options": [
+      "Khóa thao tác",
+      "Hiển thị thông báo",
+      "Hướng dẫn hoàn thành điều kiện"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "key": 6,
+   "name": "Thể lệ",
+   "source": "S1!B16:C16, S1!B17:C17, S2!A1:E1, S4!A4:E4, S4!A8:C8, S4!A15:A15",
+   "mode": "New",
+   "matches": [
+    "T031 · US_001_Xem thông tin Landing Page",
+    "T037 Server · US_001_Xem thông tin landing page",
+    "T037 Server · US_006: Theo dõi và nhận thưởng nạp 7 ngày"
+   ],
+   "actor": "Người dùng",
+   "goal": "Thể lệ",
+   "benefit": "",
+   "ac": "",
+   "rules": "",
+   "config": "Pop up thể lệ",
+   "ui": "",
+   "reference": "",
+   "status": "EXTRACTED",
+   "uid": "09ae13ee4f504d7f954c128bb636b1e3",
+   "fields": [
+    {
+     "id": "scope",
+     "group": "Chức năng",
+     "label": "Phạm vi hiển thị",
+     "options": [
+      "Web PC",
+      "Mobile Web"
+     ],
+     "type": "multi",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "conditions",
+     "group": "Điều kiện",
+     "label": "Điều kiện tham gia",
+     "options": [
+      "Đã đăng nhập",
+      "Đã chọn máy chủ",
+      "Đã chọn nhân vật",
+      "Đạt cấp độ"
+     ],
+     "type": "multi",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "level",
+     "group": "Điều kiện",
+     "label": "Cấp độ tối thiểu",
+     "options": [],
+     "type": "number",
+     "when": [
+      "conditions",
+      "Đạt cấp độ"
+     ],
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "exception",
+     "group": "Ngoại lệ",
+     "label": "Khi không đủ điều kiện",
+     "options": [
+      "Khóa thao tác",
+      "Hiển thị thông báo",
+      "Hướng dẫn hoàn thành điều kiện"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "key": 7,
+   "name": "Tải game",
+   "source": "S2!A1:E1, S4!A3:D3, S4!A4:E4",
+   "mode": "New",
+   "matches": [
+    "T037 Server · US_007: Theo dõi và nhận thưởng    điểm danh 7 ngày",
+    "T037 Server · US_001_Xem thông tin landing page",
+    "T031 · US_001_Xem thông tin Landing Page"
+   ],
+   "actor": "Người dùng",
+   "goal": "Tải game",
+   "benefit": "",
+   "ac": "",
+   "rules": "",
+   "config": "Popup Tải Game | *Sự kiện Tải trước nhận quà\n- Hình ảnh KOL Chi Pu trong trang phục nhân vật ingame\n- Bên tay trai sẽ có text \"Một thời Tam Quốc – Vạn thế lưu danh\"\n- Phía dưới sẽ là text \"Tải ngay\"\n- Dưới cùng là text \"tải trước ngay để nhận trọn bộ quà tặng\" | Một thời Tam Quốc – Vạn thế lưu danh\n\nTải trước ngay để nhận trọn bộ quà tặng | ",
+   "ui": "",
+   "reference": "",
+   "status": "EXTRACTED",
+   "uid": "c33069373acd4c3388de5a7d5628cfdc",
+   "fields": [
+    {
+     "id": "scope",
+     "group": "Chức năng",
+     "label": "Phạm vi hiển thị",
+     "options": [
+      "Web PC",
+      "Mobile Web"
+     ],
+     "type": "multi",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "conditions",
+     "group": "Điều kiện",
+     "label": "Điều kiện tham gia",
+     "options": [
+      "Đã đăng nhập",
+      "Đã chọn máy chủ",
+      "Đã chọn nhân vật",
+      "Đạt cấp độ"
+     ],
+     "type": "multi",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "level",
+     "group": "Điều kiện",
+     "label": "Cấp độ tối thiểu",
+     "options": [],
+     "type": "number",
+     "when": [
+      "conditions",
+      "Đạt cấp độ"
+     ],
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "exception",
+     "group": "Ngoại lệ",
+     "label": "Khi không đủ điều kiện",
+     "options": [
+      "Khóa thao tác",
+      "Hiển thị thông báo",
+      "Hướng dẫn hoàn thành điều kiện"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "key": 15,
+   "name": "Nạp đầu",
+   "source": "S1!B15:C15, S1!A19:F19, S1!A21:E21, S1!A36:F36, S2!A1:E1, S4!A4:E4, S4!A6:C6, S4!A14:B14",
+   "mode": "New",
+   "matches": [
+    "T037 Server · US_002: Đăng nhập",
+    "T031 · US_002_Đăng nhập / Đăng xuất",
+    "T037 Server · US_005: Theo dõi và nhận thưởng nạp đúng gói"
+   ],
+   "actor": "Người dùng",
+   "goal": "Nạp đầu",
+   "benefit": "",
+   "ac": "",
+   "rules": "",
+   "config": "EVENT NẠP ĐẦU | Từ .. | Logic > hoặc =",
+   "ui": "",
+   "reference": "",
+   "status": "EXTRACTED",
+   "uid": "ef7e3cf1d93b4f30a097c1433347fd4b",
+   "fields": [
+    {
+     "id": "payment",
+     "group": "Chức năng",
+     "label": "Cách tính giao dịch",
+     "options": [
+      "Đúng mệnh giá",
+      "Từ mệnh giá trở lên",
+      "Nạp tích lũy"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "period",
+     "group": "Điều kiện",
+     "label": "Thời gian cộng dồn",
+     "options": [
+      "Theo ngày",
+      "Toàn sự kiện"
+     ],
+     "type": "radio",
+     "when": [
+      "payment",
+      "Nạp tích lũy"
+     ],
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "reset",
+     "group": "Điều kiện",
+     "label": "Đặt lại tiến độ",
+     "options": [
+      "Đầu ngày",
+      "Cuối sự kiện",
+      "Khi nhận quà"
+     ],
+     "type": "radio",
+     "when": [
+      "payment",
+      "Nạp tích lũy"
+     ],
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "multi",
+     "group": "Điều kiện",
+     "label": "Đạt nhiều mốc cùng lúc",
+     "options": [
+      "Nhận tất cả mốc đủ điều kiện",
+      "Chỉ nhận mốc cao nhất"
+     ],
+     "type": "radio",
+     "when": [
+      "payment",
+      "Nạp tích lũy"
+     ],
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "limit",
+     "group": "Điều kiện",
+     "label": "Giới hạn theo gói",
+     "options": [
+      "Một lần mỗi ngày",
+      "Một lần trong sự kiện",
+      "Không giới hạn",
+      "Theo bảng gói nạp"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "conditions",
+     "group": "Điều kiện",
+     "label": "Điều kiện tham gia",
+     "options": [
+      "Đã đăng nhập",
+      "Đã chọn máy chủ",
+      "Đã chọn nhân vật",
+      "Đạt cấp độ"
+     ],
+     "type": "multi",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "level",
+     "group": "Điều kiện",
+     "label": "Cấp độ tối thiểu",
+     "options": [],
+     "type": "number",
+     "when": [
+      "conditions",
+      "Đạt cấp độ"
+     ],
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "reward",
+     "group": "Phần thưởng",
+     "label": "Hình thức thưởng",
+     "options": [
+      "Lượt chơi",
+      "Điểm",
+      "Giftcode",
+      "Quà ingame"
+     ],
+     "type": "multi",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "claim",
+     "group": "Phần thưởng",
+     "label": "Cách nhận thưởng",
+     "options": [
+      "Tự động cộng",
+      "Người chơi bấm nhận"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "exception",
+     "group": "Ngoại lệ",
+     "label": "Khi không đủ điều kiện",
+     "options": [
+      "Khóa thao tác",
+      "Hiển thị thông báo",
+      "Hướng dẫn hoàn thành điều kiện"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "key": 17,
+   "name": "Điều kiện VIP",
+   "source": "S1!A9:A9",
+   "mode": "New",
+   "matches": [
+    "T031 · US_001_Xem thông tin Landing Page",
+    "T031 · US_008_Mở quà ngẫu nhiên",
+    "T037 Server · US_007: Theo dõi và nhận thưởng    điểm danh 7 ngày"
+   ],
+   "actor": "Người dùng",
+   "goal": "Điều kiện VIP",
+   "benefit": "",
+   "ac": "",
+   "rules": "",
+   "config": "EVENT VIP",
+   "ui": "",
+   "reference": "",
+   "status": "EXTRACTED",
+   "uid": "68f1507d8e0744dea44ab3baa80e2661",
+   "fields": [
+    {
+     "id": "vip",
+     "group": "Chức năng",
+     "label": "Căn cứ xét mốc",
+     "options": [
+      "Tổng nạp",
+      "Tổng tiêu",
+      "Cấp VIP"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "conditions",
+     "group": "Điều kiện",
+     "label": "Điều kiện tham gia",
+     "options": [
+      "Đã đăng nhập",
+      "Đã chọn máy chủ",
+      "Đã chọn nhân vật",
+      "Đạt cấp độ"
+     ],
+     "type": "multi",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "level",
+     "group": "Điều kiện",
+     "label": "Cấp độ tối thiểu",
+     "options": [],
+     "type": "number",
+     "when": [
+      "conditions",
+      "Đạt cấp độ"
+     ],
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "reward",
+     "group": "Phần thưởng",
+     "label": "Hình thức thưởng",
+     "options": [
+      "Lượt chơi",
+      "Điểm",
+      "Giftcode",
+      "Quà ingame"
+     ],
+     "type": "multi",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "claim",
+     "group": "Phần thưởng",
+     "label": "Cách nhận thưởng",
+     "options": [
+      "Tự động cộng",
+      "Người chơi bấm nhận"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "exception",
+     "group": "Ngoại lệ",
+     "label": "Khi không đủ điều kiện",
+     "options": [
+      "Khóa thao tác",
+      "Hiển thị thông báo",
+      "Hướng dẫn hoàn thành điều kiện"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "key": 18,
+   "name": "Mốc VIP",
+   "source": "S1!A23:E23, S1!A28:F28, S1!A29:F29, S1!A30:E30, S1!A31:E31, S1!A32:E32, S1!A33:E33, S1!A34:E34, S2!A1:E1, S4!A4:E4, S4!A23:E23",
+   "mode": "New",
+   "matches": [
+    "T037 Server · US_004 Theo dõi và nhận thưởng nạp tích lũy 7 ngày",
+    "T037 Server · US_006: Theo dõi và nhận thưởng nạp 7 ngày",
+    "T031 · US_004_Điểm danh 7 ngày nhận lượt"
+   ],
+   "actor": "Người dùng",
+   "goal": "Mốc VIP",
+   "benefit": "",
+   "ac": "",
+   "rules": "",
+   "config": "STT | Tên mốc VIP | Mốc nạp 1 game tương ứng (OnG) | Tên quà | Mô tả",
+   "ui": "",
+   "reference": "",
+   "status": "EXTRACTED",
+   "uid": "3e0fef7a1d004e20b2ca52fb78c2a96f",
+   "fields": [
+    {
+     "id": "vip",
+     "group": "Chức năng",
+     "label": "Căn cứ xét mốc",
+     "options": [
+      "Tổng nạp",
+      "Tổng tiêu",
+      "Cấp VIP"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "conditions",
+     "group": "Điều kiện",
+     "label": "Điều kiện tham gia",
+     "options": [
+      "Đã đăng nhập",
+      "Đã chọn máy chủ",
+      "Đã chọn nhân vật",
+      "Đạt cấp độ"
+     ],
+     "type": "multi",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "level",
+     "group": "Điều kiện",
+     "label": "Cấp độ tối thiểu",
+     "options": [],
+     "type": "number",
+     "when": [
+      "conditions",
+      "Đạt cấp độ"
+     ],
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "reward",
+     "group": "Phần thưởng",
+     "label": "Hình thức thưởng",
+     "options": [
+      "Lượt chơi",
+      "Điểm",
+      "Giftcode",
+      "Quà ingame"
+     ],
+     "type": "multi",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "claim",
+     "group": "Phần thưởng",
+     "label": "Cách nhận thưởng",
+     "options": [
+      "Tự động cộng",
+      "Người chơi bấm nhận"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "exception",
+     "group": "Ngoại lệ",
+     "label": "Khi không đủ điều kiện",
+     "options": [
+      "Khóa thao tác",
+      "Hiển thị thông báo",
+      "Hướng dẫn hoàn thành điều kiện"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "key": 22,
+   "name": "Nhận quà ingame",
+   "source": "S1!A22:E22",
+   "mode": "New",
+   "matches": [
+    "T037 Server · US_001_Xem thông tin landing page",
+    "T031 · US_008_Mở quà ngẫu nhiên",
+    "T037 Server · US_007: Theo dõi và nhận thưởng    điểm danh 7 ngày"
+   ],
+   "actor": "Người dùng",
+   "goal": "Nhận quà ingame",
+   "benefit": "",
+   "ac": "",
+   "rules": "",
+   "config": "Quà | Quà gửi ingame, khi khách hàng nhận, sẽ hiển thị text là nhận quà thành công, vui lòng kiểm tra lại mục Lịch sử nhận quà | > 500.000",
+   "ui": "",
+   "reference": "",
+   "status": "EXTRACTED",
+   "uid": "185596e664a44de8bdb659ed8790eff3",
+   "fields": [
+    {
+     "id": "scope",
+     "group": "Chức năng",
+     "label": "Phạm vi hiển thị",
+     "options": [
+      "Web PC",
+      "Mobile Web"
+     ],
+     "type": "multi",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "conditions",
+     "group": "Điều kiện",
+     "label": "Điều kiện tham gia",
+     "options": [
+      "Đã đăng nhập",
+      "Đã chọn máy chủ",
+      "Đã chọn nhân vật",
+      "Đạt cấp độ"
+     ],
+     "type": "multi",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "level",
+     "group": "Điều kiện",
+     "label": "Cấp độ tối thiểu",
+     "options": [],
+     "type": "number",
+     "when": [
+      "conditions",
+      "Đạt cấp độ"
+     ],
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "reward",
+     "group": "Phần thưởng",
+     "label": "Hình thức thưởng",
+     "options": [
+      "Lượt chơi",
+      "Điểm",
+      "Giftcode",
+      "Quà ingame"
+     ],
+     "type": "multi",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "claim",
+     "group": "Phần thưởng",
+     "label": "Cách nhận thưởng",
+     "options": [
+      "Tự động cộng",
+      "Người chơi bấm nhận"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "exception",
+     "group": "Ngoại lệ",
+     "label": "Khi không đủ điều kiện",
+     "options": [
+      "Khóa thao tác",
+      "Hiển thị thông báo",
+      "Hướng dẫn hoàn thành điều kiện"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "key": 27,
+   "name": "Lịch sử nhận quà",
+   "source": "S1!B17:C17, S1!A22:E22, S1!B25:E25",
+   "mode": "New",
+   "matches": [
+    "T037 Server · US_001_Xem thông tin landing page",
+    "T031 · US_001_Xem thông tin Landing Page",
+    "T037 Server · US_007: Theo dõi và nhận thưởng    điểm danh 7 ngày"
+   ],
+   "actor": "Người dùng",
+   "goal": "Lịch sử nhận quà",
+   "benefit": "",
+   "ac": "",
+   "rules": "",
+   "config": "../.. Public trang đăng nhập có thể nhận quà luôn, quà đã nhận lưu ở Lịch sử nhận quà | > 5.000.000 OnG",
+   "ui": "",
+   "reference": "",
+   "status": "EXTRACTED",
+   "uid": "441a822c20f146189df1b243baee3ebc",
+   "fields": [
+    {
+     "id": "history",
+     "group": "Chức năng",
+     "label": "Phạm vi lịch sử",
+     "options": [
+      "Theo tài khoản",
+      "Theo nhân vật",
+      "Theo máy chủ"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "empty",
+     "group": "Ngoại lệ",
+     "label": "Khi chưa có dữ liệu",
+     "options": [
+      "Hiện thông báo trống",
+      "Ẩn danh sách"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "conditions",
+     "group": "Điều kiện",
+     "label": "Điều kiện tham gia",
+     "options": [
+      "Đã đăng nhập",
+      "Đã chọn máy chủ",
+      "Đã chọn nhân vật",
+      "Đạt cấp độ"
+     ],
+     "type": "multi",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "level",
+     "group": "Điều kiện",
+     "label": "Cấp độ tối thiểu",
+     "options": [],
+     "type": "number",
+     "when": [
+      "conditions",
+      "Đạt cấp độ"
+     ],
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "exception",
+     "group": "Ngoại lệ",
+     "label": "Khi không đủ điều kiện",
+     "options": [
+      "Khóa thao tác",
+      "Hiển thị thông báo",
+      "Hướng dẫn hoàn thành điều kiện"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "key": 29,
+   "name": "Lịch sử code",
+   "source": "S2!A1:E1, S4!A8:C8, S4!A14:B14",
+   "mode": "New",
+   "matches": [
+    "T037 Server · US_007: Theo dõi và nhận thưởng    điểm danh 7 ngày",
+    "T037 Server · US_001_Xem thông tin landing page",
+    "T031 · US_001_Xem thông tin Landing Page"
+   ],
+   "actor": "Người dùng",
+   "goal": "Lịch sử code",
+   "benefit": "",
+   "ac": "",
+   "rules": "",
+   "config": "Pop up lịch sử code | Lịch sử code\n[Tên quà]: \n[Tên quà]: \n\nQuà nạp đầu:",
+   "ui": "",
+   "reference": "",
+   "status": "EXTRACTED",
+   "uid": "b650e8f747594fa7b035946a6a3fb337",
+   "fields": [
+    {
+     "id": "history",
+     "group": "Chức năng",
+     "label": "Phạm vi lịch sử",
+     "options": [
+      "Theo tài khoản",
+      "Theo nhân vật",
+      "Theo máy chủ"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "empty",
+     "group": "Ngoại lệ",
+     "label": "Khi chưa có dữ liệu",
+     "options": [
+      "Hiện thông báo trống",
+      "Ẩn danh sách"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "conditions",
+     "group": "Điều kiện",
+     "label": "Điều kiện tham gia",
+     "options": [
+      "Đã đăng nhập",
+      "Đã chọn máy chủ",
+      "Đã chọn nhân vật",
+      "Đạt cấp độ"
+     ],
+     "type": "multi",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "level",
+     "group": "Điều kiện",
+     "label": "Cấp độ tối thiểu",
+     "options": [],
+     "type": "number",
+     "when": [
+      "conditions",
+      "Đạt cấp độ"
+     ],
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "exception",
+     "group": "Ngoại lệ",
+     "label": "Khi không đủ điều kiện",
+     "options": [
+      "Khóa thao tác",
+      "Hiển thị thông báo",
+      "Hướng dẫn hoàn thành điều kiện"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    }
+   ]
+  }
+ ],
+ "issues": [
+  {
+   "question": "Xét tổng nạp hay tổng tiêu?",
+   "source": "S1!C5:D5, S1!A13:C13, S1!B17:C17",
+   "answer": ""
+  },
+  {
+   "question": "Xét một game hay toàn bộ game?",
+   "source": "S1!C5:D5, S1!A28:F28, S4!A23:E23",
+   "answer": ""
+  },
+  {
+   "question": "Trả ingame hay giftcode cho từng sự kiện?",
+   "source": "S1!A14:C14, S1!B17:C17, S1!A22:E22, S1!A29:F29, S1!A36:F36, S2!A1:E1, S4!A3:D3",
+   "answer": ""
+  },
+  {
+   "question": "Xác nhận Bắt đầu hoặc nêu lý do không áp dụng.",
+   "source": "S1!A11:A11, S1!A13:C13, S1!A14:C14, S1!B17:C17, S1!A21:E21, S1!A29:F29, S1!A36:F36",
+   "answer": ""
+  },
+  {
+   "question": "Xác nhận Kết thúc hoặc nêu lý do không áp dụng.",
+   "source": "S1!A11:A11, S1!A13:C13, S1!A14:C14, S1!B17:C17, S1!A21:E21, S1!A29:F29, S1!A36:F36",
+   "answer": ""
+  },
+  {
+   "question": "Xác nhận Nền tảng hoặc nêu lý do không áp dụng.",
+   "source": "S1!A11:A11, S1!A13:C13, S1!A14:C14, S1!B17:C17, S1!A21:E21, S1!A29:F29, S1!A36:F36",
+   "answer": ""
+  }
+ ],
+ "tables": [
+  {
+   "title": "Mốc VIP",
+   "rows": [
+    [
+     "S1!A29:F29",
+     "1",
+     "1 < 199.999 OnG",
+     "Quà mốc nạp 1",
+     "KNB*200\nLệnh chiêu mộ cao cấp*2\nTiền xu*50000\nEXP tướng*50000"
+    ],
+    [
+     "S1!A30:E30",
+     "2",
+     "200.000 - 499.999 OnG",
+     "Quà mốc nạp 2",
+     "KNB*500\nLệnh chiêu mộ cao cấp*5\nTiền xu*100000\nEXP tướng*100000"
+    ],
+    [
+     "S1!A31:E31",
+     "3",
+     "500.000 - 999.999 OnG",
+     "Quà mốc nạp 3",
+     "KNB*1000\nLệnh chiêu mộ cao cấp*10\nTiền xu*100000\nEXP tướng*100000"
+    ],
+    [
+     "S1!A32:E32",
+     "4",
+     "1.000.000 - 1.999.999 OnG",
+     "Quà mốc nạp 4",
+     "KNB*2000\nLệnh chiêu mộ cao cấp*10\nTiền xu*200000\nEXP tướng*200000"
+    ],
+    [
+     "S1!A33:E33",
+     "5",
+     "2.000.000 - 4.999.999 OnG",
+     "Quà mốc nạp 5",
+     "KNB*3000\nLệnh chiêu hiền*5\nLệnh chiêu mộ cao cấp*10\nĐá tướng ấn*2000"
+    ],
+    [
+     "S1!A34:E34",
+     "6",
+     "> 5.000.000 OnG",
+     "Quà mốc nạp 6",
+     "KNB*5000\nLệnh chiêu hiền*10\nLệnh chiêu mộ cao cấp*10\nTự chọn tăng sao ngụy thục ngô*1"
+    ]
+   ]
+  }
+ ],
+ "meta": {
+  "Tên": {
+   "value": "HÀO QUANG TAM QUỐC",
+   "source": "S1!A1:A1"
+  },
+  "Loại": {
+   "value": "Landing VIP",
+   "source": "S1!A9:A9"
+  },
+  "Bắt đầu": {
+   "value": "",
+   "source": "Chưa xác định"
+  },
+  "Kết thúc": {
+   "value": "",
+   "source": "Chưa xác định"
+  },
+  "Nền tảng": {
+   "value": "",
+   "source": "Chưa xác định"
+  }
+ },
+ "decisions": [],
+ "ai": "TF-IDF",
+ "formVersion": 2
+}

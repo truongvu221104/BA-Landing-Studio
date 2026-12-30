@@ -1,0 +1,9298 @@
+{
+ "schema": "1.0",
+ "file": "01-Phi-u-order-landing-S-ki-n-M-a-ng-Game-Ta-L-H-c-Ng-Kh-ng-T031-2-.xlsx",
+ "sheets": [
+  {
+   "name": "1. Thông tin chung về landing",
+   "rows": {
+    "1": [
+     {
+      "cell": "A1",
+      "value": "PHIẾU YÊU CẦU TRIỂN KHAI ĐĂNG KÝ SỚM",
+      "format": "General",
+      "color": "FFFFFFFF"
+     }
+    ],
+    "2": [
+     {
+      "cell": "A2",
+      "value": "Quy ước chung yêu cầu mọi người nhập thông tin trước khi order về TTPM:\n- Chữ đỏ = VH điền/ xác nhận lại cho đúng nội dung của game mình tiến hành order\n- Chữ xanh dương = VH/ Thiết kế giao diện triển khai cho game\nLưu ý:\n- Thông tin sẽ được BA confirm lại sau khi nhập phiếu yêu cầu và mọi yêu cầu làm cơ sở để BA viết tài liệu và DEV triển khai + QC làm tài liệu tham chiếu test",
+      "format": "General",
+      "color": "FFF54A45"
+     }
+    ],
+    "3": [
+     {
+      "cell": "A3",
+      "value": "A. THÔNG TIN CHUNG VỀ YÊU CẦU",
+      "format": "General",
+      "color": "FFFFFFFF"
+     }
+    ],
+    "4": [
+     {
+      "cell": "A4",
+      "value": "1",
+      "format": "General",
+      "color": "FF808080"
+     },
+     {
+      "cell": "C4",
+      "value": "Tên game - loại landing",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D4",
+      "value": "Ta Là Hắc Ngộ Không - Landing Sự kiện",
+      "format": "General",
+      "color": "FFF54A45"
+     }
+    ],
+    "5": [
+     {
+      "cell": "A5",
+      "value": "2",
+      "format": "General",
+      "color": "FF808080"
+     },
+     {
+      "cell": "C5",
+      "value": "Người yêu cầu ",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D5",
+      "value": "Bùi Nguyễn Quốc Tiến",
+      "format": "General",
+      "color": "FFF54A45"
+     }
+    ],
+    "6": [
+     {
+      "cell": "A6",
+      "value": "3",
+      "format": "General",
+      "color": "FF808080"
+     },
+     {
+      "cell": "C6",
+      "value": "Ngày gửi yêu cầu",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D6",
+      "value": "2026-01-12 00:00:00",
+      "format": "m/d/yyyy",
+      "color": "FFF54A45"
+     }
+    ],
+    "7": [
+     {
+      "cell": "A7",
+      "value": "4",
+      "format": "General",
+      "color": "FF808080"
+     },
+     {
+      "cell": "C7",
+      "value": "Deadline thiết kế",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D7",
+      "value": "2026-02-12 00:00:00",
+      "format": "m/d/yyyy",
+      "color": "FFF54A45"
+     }
+    ],
+    "8": [
+     {
+      "cell": "A8",
+      "value": "5",
+      "format": "General",
+      "color": "FF808080"
+     },
+     {
+      "cell": "C8",
+      "value": "Deadline tài liệu BA",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D8",
+      "value": "Thống nhất sau khi họp team",
+      "format": "General",
+      "color": "FF808080"
+     },
+     {
+      "cell": "I8",
+      "value": "Nhập link tài liệu BA sau khi hoàn thành",
+      "format": "General",
+      "color": "FF808080"
+     }
+    ],
+    "9": [
+     {
+      "cell": "A9",
+      "value": "6",
+      "format": "General",
+      "color": "FF808080"
+     },
+     {
+      "cell": "C9",
+      "value": "Deadline DEV",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D9",
+      "value": "Thống nhất sau khi họp team",
+      "format": "General",
+      "color": "FF808080"
+     }
+    ],
+    "10": [
+     {
+      "cell": "A10",
+      "value": "7",
+      "format": "General",
+      "color": "FF808080"
+     },
+     {
+      "cell": "C10",
+      "value": "Deadline QC",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D10",
+      "value": "Thống nhất sau khi họp team",
+      "format": "General",
+      "color": "FF808080"
+     },
+     {
+      "cell": "I10",
+      "value": "Nhập link TC",
+      "format": "General",
+      "color": "FF808080"
+     }
+    ],
+    "11": [
+     {
+      "cell": "A11",
+      "value": "8",
+      "format": "General",
+      "color": "FF808080"
+     },
+     {
+      "cell": "C11",
+      "value": "Deadline kiểm tra cấu hình CMS",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D11",
+      "value": "Thống nhất sau khi họp team",
+      "format": "General",
+      "color": "FF808080"
+     }
+    ],
+    "12": [
+     {
+      "cell": "A12",
+      "value": "9",
+      "format": "General",
+      "color": "FF808080"
+     },
+     {
+      "cell": "C12",
+      "value": "Deadline go-live",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D12",
+      "value": "18/12/2026",
+      "format": "General",
+      "color": "FFF54A45"
+     }
+    ],
+    "13": [
+     {
+      "cell": "A13",
+      "value": "10",
+      "format": "General",
+      "color": "FF808080"
+     },
+     {
+      "cell": "C13",
+      "value": "Nền tảng",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D13",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E13",
+      "value": "WEB/ Mobile web",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "F13",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "G13",
+      "value": "APP",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "14": [
+     {
+      "cell": "A14",
+      "value": "11",
+      "format": "General",
+      "color": "FF808080"
+     },
+     {
+      "cell": "C14",
+      "value": "Cách xưng hô",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D14",
+      "value": "Thiên Mệnh Nhân",
+      "format": "General",
+      "color": "FFF54A45"
+     }
+    ],
+    "15": [
+     {
+      "cell": "A15",
+      "value": "12",
+      "format": "General",
+      "color": "FF808080"
+     },
+     {
+      "cell": "C15",
+      "value": "Đơn vị tiền tệ",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D15",
+      "value": "OnG",
+      "format": "General",
+      "color": "FFF54A45"
+     }
+    ],
+    "16": [
+     {
+      "cell": "A16",
+      "value": "B. THÔNG TIN CHUNG VỀ NỘI DUNG",
+      "format": "General",
+      "color": "FFFFFFFF"
+     }
+    ],
+    "17": [
+     {
+      "cell": "A17",
+      "value": "B1. Thời gian & đối tượng",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "18": [
+     {
+      "cell": "A18",
+      "value": "0",
+      "format": "General",
+      "color": "FF808080"
+     },
+     {
+      "cell": "C18",
+      "value": "Hình thức trả quà",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D18",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E18",
+      "value": "Giftcode cho toàn bộ landing",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "F18",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "G18",
+      "value": "Bắn quà ingame",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "H18",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "I18",
+      "value": "Cả giftcode và ingame",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "L18",
+      "value": "VH nhập mô tả nếu là cả giftcode và ingame",
+      "format": "General",
+      "comment": "Nội dung mô tả:\n- Section nào áp dụng cho giftcode + section nào áp dụng cho ingame\n ",
+      "color": "FFF54A45"
+     }
+    ],
+    "19": [
+     {
+      "cell": "A19",
+      "value": "1",
+      "format": "General",
+      "color": "FF808080"
+     },
+     {
+      "cell": "C19",
+      "value": "Bắt đầu mở landing",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D19",
+      "value": "23/12/2026",
+      "format": "General",
+      "comment": "Thời gian bắt đầu sự kiện và thời gian mở landing có thể khác nhau vì nếu bắn quà ingame thì ngày đó chưa có server nhân vật\n",
+      "color": "FFF54A45"
+     }
+    ],
+    "20": [
+     {
+      "cell": "A20",
+      "value": "2",
+      "format": "General",
+      "color": "FF808080"
+     },
+     {
+      "cell": "C20",
+      "value": "Bắt đầu sự kiện (user có thể vào tương tác)",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D20",
+      "value": "23/12/2026",
+      "format": "General",
+      "comment": "Với landing giftcode thường = ngày OpenBeta \nVới landing bắn quà ingame: Khi vào sẽ xuất hiện countdown đếm ngược + Trước ngày này bấm nhận sẽ báo \"quay lại vào ngày…\" \n",
+      "color": "FFF54A45"
+     }
+    ],
+    "21": [
+     {
+      "cell": "A21",
+      "value": "3",
+      "format": "General",
+      "color": "FF808080"
+     },
+     {
+      "cell": "C21",
+      "value": "Landing khi CHƯA mở",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D21",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E21",
+      "value": "Chưa public domain",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "F21",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "G21",
+      "value": "Teaser + countdown",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "H21",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "I21",
+      "value": "Hiện landing, khóa nút",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "22": [
+     {
+      "cell": "A22",
+      "value": "4",
+      "format": "General",
+      "color": "FF808080"
+     },
+     {
+      "cell": "C22",
+      "value": "Landing khi ĐÃ kết thúc",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D22",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E22",
+      "value": "Giữ landing, cố định thông báo",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "F22",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "G22",
+      "value": "Gỡ landing/ xóa domain",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "H22",
+      "value": "1",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "I22",
+      "value": "Khác",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "L22",
+      "value": "Giữ đến ngày: không giới hạn ngày đóng. VH sẽ chủ động đóng trên eventmanager",
+      "format": "General",
+      "comment": "Lưu ý:\n- Có thể là ngày cố định hoặc không giới hạn ngày đóng.\n",
+      "color": "FFF54A45"
+     }
+    ],
+    "23": [
+     {
+      "cell": "A23",
+      "value": "B2. Thông tin web  (☐ = đã cung cấp) - có thể cung cấp sau nếu thiếu",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "24": [
+     {
+      "cell": "A24",
+      "value": "STT",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C24",
+      "value": "Hạng mục",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D24",
+      "value": "✓",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E24",
+      "value": "Giá trị / link file (Người yêu cầu điền)",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "L24",
+      "value": "Quy chuẩn",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "25": [
+     {
+      "cell": "A25",
+      "value": "1",
+      "format": "General",
+      "color": "FF808080"
+     },
+     {
+      "cell": "C25",
+      "value": "Domain",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D25",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "L25",
+      "value": "Ghi rõ đã trỏ DNS hay cần Dev tạo",
+      "format": "General",
+      "color": "FFF54A45"
+     }
+    ],
+    "26": [
+     {
+      "cell": "A26",
+      "value": "2",
+      "format": "General",
+      "color": "FF808080"
+     },
+     {
+      "cell": "C26",
+      "value": "Favicon",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D26",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "L26",
+      "value": "PNG/ICO nền trong suốt, 32×32 và 180×180 px",
+      "format": "General",
+      "color": "FFF54A45"
+     }
+    ],
+    "27": [
+     {
+      "cell": "A27",
+      "value": "3",
+      "format": "General",
+      "color": "FF808080"
+     },
+     {
+      "cell": "C27",
+      "value": "Tiêu đề web",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D27",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "L27",
+      "value": "≤ 60 ký tự, có tên game",
+      "format": "General",
+      "color": "FFF54A45"
+     }
+    ],
+    "28": [
+     {
+      "cell": "A28",
+      "value": "4",
+      "format": "General",
+      "color": "FF808080"
+     },
+     {
+      "cell": "C28",
+      "value": "Mô tả ngắn",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D28",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "L28",
+      "value": "120–160 ký tự",
+      "format": "General",
+      "color": "FFF54A45"
+     }
+    ],
+    "29": [
+     {
+      "cell": "A29",
+      "value": "5",
+      "format": "General",
+      "color": "FF808080"
+     },
+     {
+      "cell": "C29",
+      "value": "Hình ảnh thumbnail khi chia sẻ link",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D29",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "L29",
+      "value": "1200×630 px, JPG/PNG, ≤ 1 MB",
+      "format": "General",
+      "color": "FFF54A45"
+     }
+    ],
+    "30": [
+     {
+      "cell": "A30",
+      "value": "6",
+      "format": "General",
+      "color": "FF808080"
+     },
+     {
+      "cell": "C30",
+      "value": "Logo game",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D30",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "L30",
+      "value": "PNG nền trong suốt, file gốc",
+      "format": "General",
+      "color": "FFF54A45"
+     }
+    ],
+    "31": [
+     {
+      "cell": "A31",
+      "value": "7",
+      "format": "General",
+      "color": "FF808080"
+     },
+     {
+      "cell": "C31",
+      "value": "Domain homepage",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D31",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "L31",
+      "value": "Link khi bấm logo",
+      "format": "General",
+      "color": "FFF54A45"
+     }
+    ],
+    "32": [
+     {
+      "cell": "A32",
+      "value": "8",
+      "format": "General",
+      "color": "FF808080"
+     },
+     {
+      "cell": "C32",
+      "value": "Link TikTok",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D32",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "33": [
+     {
+      "cell": "A33",
+      "value": "9",
+      "format": "General",
+      "color": "FF808080"
+     },
+     {
+      "cell": "C33",
+      "value": "Link Facebook",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D33",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "34": [
+     {
+      "cell": "A34",
+      "value": "10",
+      "format": "General",
+      "color": "FF808080"
+     },
+     {
+      "cell": "C34",
+      "value": "Link Group",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D34",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "35": [
+     {
+      "cell": "A35",
+      "value": "11",
+      "format": "General",
+      "color": "FF808080"
+     },
+     {
+      "cell": "C35",
+      "value": "Link YouTube",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D35",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "36": [
+     {
+      "cell": "A36",
+      "value": "12",
+      "format": "General",
+      "color": "FF808080"
+     },
+     {
+      "cell": "C36",
+      "value": "Link tải game – iOS",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D36",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "L36",
+      "value": "App Store",
+      "format": "General",
+      "color": "FFF54A45"
+     }
+    ],
+    "37": [
+     {
+      "cell": "A37",
+      "value": "13",
+      "format": "General",
+      "color": "FF808080"
+     },
+     {
+      "cell": "C37",
+      "value": "Link tải game – Android",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D37",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "L37",
+      "value": "Google Play",
+      "format": "General",
+      "color": "FFF54A45"
+     }
+    ],
+    "38": [
+     {
+      "cell": "A38",
+      "value": "14",
+      "format": "General",
+      "color": "FF808080"
+     },
+     {
+      "cell": "C38",
+      "value": "File APK",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D38",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "L38",
+      "value": "File .apk hoặc link tải trực tiếp, ghi version",
+      "format": "General",
+      "color": "FFF54A45"
+     }
+    ],
+    "39": [
+     {
+      "cell": "A39",
+      "value": "C. YÊU CẦU CHO TỪNG SECTION",
+      "format": "General",
+      "color": "FFFFFFFF"
+     }
+    ],
+    "40": [
+     {
+      "cell": "A40",
+      "value": "1",
+      "format": "General",
+      "color": "FF808080"
+     },
+     {
+      "cell": "C40",
+      "value": "Header + Trang chủ + Những thông báo chung",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "41": [
+     {
+      "cell": "A41",
+      "value": "2",
+      "format": "General",
+      "color": "FF808080"
+     },
+     {
+      "cell": "C41",
+      "value": "Section 2. Thông tin sự kiện",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "42": [
+     {
+      "cell": "A42",
+      "value": "3",
+      "format": "General",
+      "color": "FF808080"
+     },
+     {
+      "cell": "C42",
+      "value": "Section 3. Đạt mốc nhận quà",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "43": [
+     {
+      "cell": "A43",
+      "value": "4",
+      "format": "General",
+      "color": "FF808080"
+     },
+     {
+      "cell": "C43",
+      "value": "Section 4. Làm nhiệm vụ + Vòng quay may mắn",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "44": [
+     {
+      "cell": "A44",
+      "value": "5",
+      "format": "General",
+      "color": "FF808080"
+     },
+     {
+      "cell": "C44",
+      "value": "Section 5. Đổi điểm nhận quà",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "45": [
+     {
+      "cell": "A45",
+      "value": "6",
+      "format": "General",
+      "color": "FF808080"
+     },
+     {
+      "cell": "C45",
+      "value": "Section 6. Danh tưởng minh tinh",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "46": [
+     {
+      "cell": "A46",
+      "value": "7",
+      "format": "General",
+      "color": "FF808080"
+     },
+     {
+      "cell": "C46",
+      "value": "Section 7. Tính năng đặc sắc",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "47": [
+     {
+      "cell": "A47",
+      "value": "8",
+      "format": "General",
+      "color": "FF808080"
+     },
+     {
+      "cell": "C47",
+      "value": "Footer",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "48": [
+     {
+      "cell": "A48",
+      "value": "9",
+      "format": "General",
+      "color": "FF808080"
+     },
+     {
+      "cell": "C48",
+      "value": "TH thêm 1 section không liên quan",
+      "format": "General",
+      "color": "FFF54A45"
+     },
+     {
+      "cell": "D48",
+      "value": "VH nhập tên section\n- Tham khảo xem loại landing nào có chưa để copy template tương tự\n- Nếu không có thì dùng template mới\n10. Order thêm section mới (Nếu có nhu cầu)",
+      "format": "General",
+      "color": "FFF54A45"
+     }
+    ],
+    "49": [
+     {
+      "cell": "A49",
+      "value": "D. XÁC NHẬN",
+      "format": "General",
+      "color": "FFFFFFFF"
+     }
+    ],
+    "50": [
+     {
+      "cell": "A50",
+      "value": "Vai trò",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D50",
+      "value": "Họ tên – ngày xác nhận",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "L50",
+      "value": "Ghi chú",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "51": [
+     {
+      "cell": "A51",
+      "value": "VPlay (người yêu cầu)",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "52": [
+     {
+      "cell": "A52",
+      "value": "BA",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "53": [
+     {
+      "cell": "A53",
+      "value": "Design",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "54": [
+     {
+      "cell": "A54",
+      "value": "Dev",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ]
+   },
+   "merged": [
+    "E36:K36",
+    "A15:B15",
+    "D10:H10",
+    "D48:L48",
+    "D7:L7",
+    "A7:B7",
+    "A41:B41",
+    "A23:L23",
+    "D4:L4",
+    "A27:B27",
+    "A52:C52",
+    "D47:H47",
+    "D42:L42",
+    "A33:B33",
+    "A42:B42",
+    "E29:K29",
+    "E38:K38",
+    "A22:B22",
+    "A35:B35",
+    "E31:K31",
+    "D19:L19",
+    "A49:L49",
+    "A19:B19",
+    "A28:B28",
+    "A9:B9",
+    "A48:B48",
+    "A30:B30",
+    "D11:L11",
+    "E26:K26",
+    "I44:L44",
+    "A11:B11",
+    "A45:B45",
+    "E25:K25",
+    "A3:L3",
+    "A37:B37",
+    "A46:B46",
+    "D9:L9",
+    "I46:L46",
+    "A26:B26",
+    "D15:L15",
+    "A8:B8",
+    "A51:C51",
+    "E30:K30",
+    "A10:B10",
+    "D51:K51",
+    "A34:B34",
+    "D50:K50",
+    "A16:L16",
+    "A36:B36",
+    "I10:L10",
+    "E32:K32",
+    "D46:H46",
+    "A50:C50",
+    "A2:L2",
+    "E24:K24",
+    "D12:L12",
+    "E33:K33",
+    "I45:L45",
+    "A12:B12",
+    "A21:B21",
+    "D5:L5",
+    "D14:L14",
+    "A5:B5",
+    "E35:K35",
+    "A32:B32",
+    "I47:L47",
+    "A14:B14",
+    "H13:L13",
+    "E28:K28",
+    "A4:B4",
+    "A38:B38",
+    "D8:H8",
+    "A43:B43",
+    "D40:L40",
+    "A40:B40",
+    "A54:C54",
+    "D44:H44",
+    "A24:B24",
+    "I8:L8",
+    "D41:L41",
+    "A6:B6",
+    "D45:H45",
+    "E37:K37",
+    "D43:L43",
+    "D52:K52",
+    "A25:B25",
+    "A17:L17",
+    "A53:C53",
+    "A18:B18",
+    "D53:K53",
+    "A47:B47",
+    "A39:L39",
+    "D20:L20",
+    "A20:B20",
+    "A29:B29",
+    "A1:L1",
+    "E34:K34",
+    "A13:B13",
+    "A44:B44",
+    "D54:K54",
+    "A31:B31",
+    "D6:L6",
+    "E27:K27"
+   ],
+   "images": []
+  },
+  {
+   "name": "2. Header + Trang chủ + Những thông báo chung",
+   "rows": {
+    "1": [
+     {
+      "cell": "A1",
+      "value": "Copy hình ảnh header / màn đầu landing vào đây (trạng thái chưa đăng nhập & đã đăng nhập)\nHình ảnh của web",
+      "format": "General",
+      "color": "FF006185"
+     }
+    ],
+    "2": [
+     {
+      "cell": "A2",
+      "value": "Copy hình ảnh header / màn đầu landing vào đây (trạng thái chưa đăng nhập & đã đăng nhập)\nHình ảnh của mobile web",
+      "format": "General",
+      "color": "FF006185"
+     }
+    ],
+    "3": [
+     {
+      "cell": "A3",
+      "value": "1",
+      "format": "General",
+      "color": "FF808080"
+     },
+     {
+      "cell": "B3",
+      "value": "Thành phần \n(VH check lại so với giao diện)",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C3",
+      "value": "1",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D3",
+      "value": "Logo game",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E3",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "F3",
+      "value": "Nhãn 18+ / cảnh báo giờ chơi",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "G3",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "H3",
+      "value": "Nút đăng ký ngay",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "I3",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "J3",
+      "value": "Cố định khi cuộn",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "K3",
+      "value": "Thành phần khác: note nếu ảnh ở đầu trang là video \nLưu ý: Mobile web không thể là video",
+      "format": "General",
+      "color": "FFF54A45"
+     },
+     {
+      "cell": "L3",
+      "value": "Ảnh ở đầu trang là video",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "4": [
+     {
+      "cell": "C4",
+      "value": "1",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D4",
+      "value": "Nút Lịch sử",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E4",
+      "value": "1",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "F4",
+      "value": "Nút Đăng nhập",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "G4",
+      "value": "1",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "H4",
+      "value": "Tên TK + Đăng xuất",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "I4",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "J4",
+      "value": "Nút Nạp thẻ",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "L4",
+      "value": "Nút Chơi Ngay H5",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "5": [
+     {
+      "cell": "C5",
+      "value": "1",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D5",
+      "value": "Menu nhanh theo section (1…n)",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E5",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "F5",
+      "value": "Widget tải game (QR)",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "G5",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "H5",
+      "value": "Nút App Store",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "I5",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "J5",
+      "value": "Nút Google Play",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "L5",
+      "value": "Nút Thể Lệ",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "6": [
+     {
+      "cell": "C6",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D6",
+      "value": "Nút tải APK",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E6",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "F6",
+      "value": "Icon Facebook",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "G6",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "H6",
+      "value": "Icon Group",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "I6",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "J6",
+      "value": "Icon TikTok",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "7": [
+     {
+      "cell": "A7",
+      "value": "3",
+      "format": "General",
+      "color": "FF808080"
+     },
+     {
+      "cell": "B7",
+      "value": "Hiệu ứng",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C7",
+      "value": "1",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D7",
+      "value": "Phát sáng",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E7",
+      "value": "1",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "F7",
+      "value": "Nhấp nháy",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "G7",
+      "value": "1",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "H7",
+      "value": "Phóng to khi hover",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "I7",
+      "value": "1",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "J7",
+      "value": "Hiệu ứng nền / hạt",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "K7",
+      "value": "Mô tả chi tiết hiệu ứng nếu có ở màn đầu nếu có",
+      "format": "General",
+      "comment": "Cần chi tiết các thành phần\n",
+      "color": "FFF54A45"
+     }
+    ],
+    "8": [
+     {
+      "cell": "C8",
+      "value": "1",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D8",
+      "value": "Chuyển cảnh khi cuộn",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E8",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "F8",
+      "value": "Không",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "9": [
+     {
+      "cell": "A9",
+      "value": "4",
+      "format": "General",
+      "color": "FF808080"
+     },
+     {
+      "cell": "B9",
+      "value": "Loại hiển thị",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C9",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D9",
+      "value": "Hình ảnh cố định",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E9",
+      "value": "1",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "F9",
+      "value": "Video",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "G9",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "10": [
+     {
+      "cell": "A10",
+      "value": "4",
+      "format": "General",
+      "color": "FF808080"
+     },
+     {
+      "cell": "B10",
+      "value": "Các nội dung có trên menu",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C10",
+      "value": "1",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D10",
+      "value": "Trang chủ",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E10",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "F10",
+      "value": "Sự kiện ",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "G10",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "H10",
+      "value": "Đăng ký sớm nhận quà VIP\nĐạt lượng tải nhận quà",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "I10",
+      "value": "1",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "J10",
+      "value": "Làm nhiệm vụ + Vòng quay may mắn",
+      "format": "General",
+      "comment": "Lưu ý: \n- Vòng quay may mắn là tên gọi chung của các sự kiện làm nhiệm vụ để lấy lượt quay\n",
+      "color": "FF000000"
+     },
+     {
+      "cell": "K10",
+      "value": "Mô tả nếu có section khác",
+      "format": "General",
+      "color": "FFF54A45"
+     },
+     {
+      "cell": "L10",
+      "value": "Thể Lệ + Lịch Sử + Chơi ngay H5",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "11": [
+     {
+      "cell": "C11",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D11",
+      "value": "Giới thiệu tướng",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E11",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "F11",
+      "value": "Tính năng đặc sắc",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "G11",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "H11",
+      "value": "Đổi điểm lấy giftcode",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "12": [
+     {
+      "cell": "A12",
+      "value": "5",
+      "format": "General",
+      "color": "FF808080"
+     },
+     {
+      "cell": "B12",
+      "value": "Hành vi",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C12",
+      "value": "Ảnh nút trên menu làm rõ \n- khi chưa active\n- khi đã active ",
+      "format": "General",
+      "color": "FF006185"
+     }
+    ],
+    "13": [
+     {
+      "cell": "B13",
+      "value": "Popup (điều kiện)",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C13",
+      "value": "✓",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D13",
+      "value": "Nội dung",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "K13",
+      "value": "Ghi chú\n(Điền vào đây nếu có thay đổi)",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "L13",
+      "value": "Cap ảnh của landing sau khi thiết kế\n(Tham khảo giao diện cũ bên phải)",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "14": [
+     {
+      "cell": "A14",
+      "value": "1",
+      "format": "General",
+      "color": "FF808080"
+     },
+     {
+      "cell": "B14",
+      "value": "Popup yêu cầu đăng nhập",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C14",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D14",
+      "value": "Nội dung: Thiên Mệnh Nhân vui lòng đăng nhập để kiểm tra\nButton: \n- Đăng nhập: Điều hướng đến màn đăng nhập\n- Dấu x: Tắt popup\nHiển thị khi thao tác vào các nút kiểm tra/ lịch sử/ nhận quà khi chưa đăng nhập",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "L14",
+      "value": "VH cung cấp hình ảnh popup",
+      "format": "General",
+      "color": "FF006185"
+     },
+     {
+      "cell": "M14",
+      "value": "",
+      "format": "General",
+      "comment": "Tham khảo",
+      "color": "FF000000"
+     }
+    ],
+    "15": [
+     {
+      "cell": "A15",
+      "value": "2",
+      "format": "General",
+      "color": "FF808080"
+     },
+     {
+      "cell": "B15",
+      "value": "Popup yêu cầu chọn server/ nhân vật\nLưu ý: TH nhận quà giftcode thì bỏ qua popup này",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C15",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D15",
+      "value": "TH đã có nhân vật\nNội dung \"Chào mừng ...\nQuà sẽ được gửi thẳng vào nhân vật game cho Thiên Mệnh Nhân Cần chọn nhân vật để nhận quà\"\nChọn: Server → Nhân vật\nLưu ý: Chỉ có thể chọn 1 lần cho toàn bộ sự kiện trên landing\"\nTần suất hiển thị: Hiển thị mỗi khi reload lại trang mà người dùng chưa chọn nhân vật",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "L15",
+      "value": "VH cung cấp hình ảnh popup",
+      "format": "General",
+      "color": "FF006185"
+     },
+     {
+      "cell": "M15",
+      "value": "",
+      "format": "General",
+      "comment": "Tham khảo",
+      "color": "FF000000"
+     }
+    ],
+    "16": [
+     {
+      "cell": "C16",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D16",
+      "value": "TH chưa có nhân vật, có 2 PA:\n1. Hiển thị hết nhưng click không sổ ra gì - tương tự popup trên\n2. Thông báo không có nhân vật\n\"Nhận quà không thành công\nDo Thiên Mệnh Nhân chưa chọn nhân vật nên không thể nhận phần quà này! Vui lòng chọn nhân vật để nhận phần quà.\n\nLưu ý: Chỉ có thể chọn 1 lần cho toàn bộ sự kiện trên landing\"\nTần suất hiển thị: Hiển thị mỗi khi reload lại trang mà người dùng chưa chọn nhân vật",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "L16",
+      "value": "VH cung cấp hình ảnh popup",
+      "format": "General",
+      "color": "FF006185"
+     },
+     {
+      "cell": "M16",
+      "value": "",
+      "format": "General",
+      "comment": "Tham khảo",
+      "color": "FF000000"
+     }
+    ],
+    "17": [
+     {
+      "cell": "A17",
+      "value": "3",
+      "format": "General",
+      "color": "FF808080"
+     },
+     {
+      "cell": "B17",
+      "value": "Màn hình popup xác nhận",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C17",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D17",
+      "value": "Chào mừng ...\nQuà sẽ được gửi thẳng vào hòm thư nhân vật game cho Thiên Mệnh Nhân\nServer xxx - Nhân vật yyy\nButton: Xác nhân và Chọn lại\nLưu ý: Chỉ có thể chọn 1 lần cho toàn bộ sự kiện trên landing\nTần suất hiển thị: Hiển thị khi chọn server, nhân vật và cần xác nhận",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "L17",
+      "value": "VH cung cấp hình ảnh popup",
+      "format": "General",
+      "color": "FF006185"
+     },
+     {
+      "cell": "M17",
+      "value": "",
+      "format": "General",
+      "comment": "Tham khảo",
+      "color": "FF000000"
+     }
+    ],
+    "18": [
+     {
+      "cell": "A18",
+      "value": "4",
+      "format": "General",
+      "color": "FF808080"
+     },
+     {
+      "cell": "B18",
+      "value": "Popup đã chọn server/ nhân vật",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C18",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D18",
+      "value": "Hiển thị thông tin đã đăng kí",
+      "format": "General",
+      "comment": "Với landing VIP không có nút xem lại server nhân vật đã đăng ký - VH có thể order thêm\n",
+      "color": "FFF54A45"
+     },
+     {
+      "cell": "L18",
+      "value": "VH cung cấp hình ảnh popup (nếu có)",
+      "format": "General",
+      "color": "FF006185"
+     },
+     {
+      "cell": "M18",
+      "value": "",
+      "format": "General",
+      "comment": "Tham khảo",
+      "color": "FF000000"
+     }
+    ],
+    "19": [
+     {
+      "cell": "A19",
+      "value": "5",
+      "format": "General",
+      "color": "FF808080"
+     },
+     {
+      "cell": "B19",
+      "value": "Sự kiện kết thúc \n(Tức quá thời hạn mở sự kiện)",
+      "format": "General",
+      "comment": "Thường sẽ chỉ mở trong 14 ngày\n\n",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C19",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D19",
+      "value": "Mặc định sẽ hiển thị popup thông báo kết thúc\nTiêu đề: Thông báo\nNội dung: \"Sự kiện đã kết thúc. Cảm ơn Thiên Mệnh Nhân đã tham gia!\"\nHiện tại đang theo rule: Không thể tắt popup này",
+      "format": "General",
+      "comment": "Lưu ý: \n- VH confirm một trong hai phương án\n1. Sẽ hiển thị popup cố định toàn bộ landing. Không đóng được popup\n2. Sẽ hiển thị popup thông báo kết thúc vẫn đóng được. Chặn các thao tác nhận quà\n",
+      "color": "FF000000"
+     },
+     {
+      "cell": "L19",
+      "value": "VH cung cấp hình ảnh popup",
+      "format": "General",
+      "color": "FF006185"
+     }
+    ],
+    "20": [
+     {
+      "cell": "A20",
+      "value": "6",
+      "format": "General",
+      "color": "FF808080"
+     },
+     {
+      "cell": "B20",
+      "value": "Lỗi hệ thống\n(lỗi mạng / hệ thống)",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C20",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D20",
+      "value": "\"Hệ thống đang bận, ... vui lòng thử lại sau.\"",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "L20",
+      "value": "VH cung cấp hình ảnh",
+      "format": "General",
+      "color": "FF006185"
+     }
+    ],
+    "21": [
+     {
+      "cell": "A21",
+      "value": "7",
+      "format": "General",
+      "color": "FF808080"
+     },
+     {
+      "cell": "B21",
+      "value": "Popup khi hết phiên đăng nhập",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C21",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D21",
+      "value": "Popup khi hết phiên đăng nhập\nTiêu đề: Thông báo\nText: Rất tiếc phiên đăng nhập đã hết\nButton: Quay lại, đăng nhập",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "L21",
+      "value": "VH cung cấp hình ảnh",
+      "format": "General",
+      "color": "FF006185"
+     }
+    ],
+    "22": [
+     {
+      "cell": "A22",
+      "value": "8",
+      "format": "General",
+      "color": "FF808080"
+     },
+     {
+      "cell": "B22",
+      "value": "Popup yêu cầu xác thực sđt",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C22",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D22",
+      "value": "Popup yêu cầu xác thực sđt\nLưu ý: Popup này không phải landing nào cũng bắt buộc - VH confirm không có thì không cần thiết kế - không khuyến khích có vì hiện tại 1 sđt có thể xác thực 5 tài khoản vplay\nTiêu đề: Thông báo\nNội dung: Bạn vui lòng xác thực số điện thoại để truy cập landing.",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "L22",
+      "value": "VH cung cấp hình ảnh",
+      "format": "General",
+      "color": "FF006185"
+     }
+    ]
+   },
+   "merged": [
+    "D18:J18",
+    "D15:J15",
+    "A1:K1",
+    "C12:K12",
+    "D14:J14",
+    "D20:J20",
+    "D19:J19",
+    "B15:B16",
+    "D22:J22",
+    "D21:J21",
+    "A2:K2",
+    "K7:K8",
+    "D13:J13",
+    "K10:K11",
+    "D17:J17",
+    "K3:K6",
+    "A15:A16",
+    "D16:J16",
+    "G9:K9"
+   ],
+   "images": [
+    "M1",
+    "N2",
+    "N2",
+    "M12",
+    "L1",
+    "M1",
+    "L2",
+    "M2",
+    "L12",
+    "M14",
+    "N14",
+    "M15",
+    "N15",
+    "M16",
+    "M17",
+    "M18",
+    "M19",
+    "M21"
+   ]
+  },
+  {
+   "name": "3. Section 2. thông tin sự kiện",
+   "rows": {
+    "1": [
+     {
+      "cell": "A1",
+      "value": "Copy hình ảnh section 2 - web",
+      "format": "General",
+      "color": "FF006185"
+     }
+    ],
+    "2": [
+     {
+      "cell": "A2",
+      "value": "Copy hình ảnh section 2 - mb web",
+      "format": "General",
+      "color": "FF006185"
+     }
+    ],
+    "3": [
+     {
+      "cell": "A3",
+      "value": "1",
+      "format": "General",
+      "color": "FF808080"
+     },
+     {
+      "cell": "B3",
+      "value": "Thành phần \n(VH check lại so với giao diện)",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C3",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D3",
+      "value": "Tiêu đề",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E3",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "F3",
+      "value": "Join Group",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "G3",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "H3",
+      "value": "Like page",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "I3",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "J3",
+      "value": "Loan tin",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "K3",
+      "value": "Thành phần khác:\n- Đã nhận\n- Chia sẻ ngay\n- Mời bạn ngay\n- Nạp OnG Ngay",
+      "format": "General",
+      "color": "FFF54A45"
+     }
+    ],
+    "4": [
+     {
+      "cell": "C4",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D4",
+      "value": "Vote app",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E4",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "F4",
+      "value": "Nút đăng ký sớm",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "G4",
+      "value": "1",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "H4",
+      "value": "Mở 1 lượt (còn lại ...)",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "I4",
+      "value": "1",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "J4",
+      "value": "Mở 5 lượt (còn lại ...)",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "5": [
+     {
+      "cell": "A5",
+      "value": "2",
+      "format": "General",
+      "color": "FF808080"
+     },
+     {
+      "cell": "B5",
+      "value": "Hiệu ứng chữ/ ảnh",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C5",
+      "value": "1",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D5",
+      "value": "Phát sáng",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E5",
+      "value": "1",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "F5",
+      "value": "Nhấp nháy",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "G5",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "H5",
+      "value": "Phóng to khi hover",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "I5",
+      "value": "1",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "J5",
+      "value": "Hiệu ứng nền / hạt",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "K5",
+      "value": "Mô tả hiệu ứng nếu có ở phần này",
+      "format": "General",
+      "color": "FFF54A45"
+     }
+    ],
+    "6": [
+     {
+      "cell": "C6",
+      "value": "1",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D6",
+      "value": "Chuyển cảnh khi cuộn",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E6",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "F6",
+      "value": "Không",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "7": [
+     {
+      "cell": "A7",
+      "value": "3",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B7",
+      "value": "Mô tả rule:\n- Nếu chưa có link click sẽ có log: Thông tin sẽ được sớm cung cấp\n- Nếu có link blank tab mới với link tương ứng: Cấu hình trong hub\nLưu ý: Với link không cấu hình được trên hub thì VH cần cung cấp lại link sớm nhất có thể\nHiện tại\njoin group --> nhóm group facebook của game\nlike page --> chuyển đến fanpage của game\nLoan tin --> điều hướng đến đâu??\nVote app --> link??",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "K7",
+      "value": "VH confirm thông tin rule ở đây\nNếu có thông tin thay đổi mô tả ở đây và in đậm:\n- Trang chủ -> https://talahacngokhong.vplay.vn/\n- Chơi Ngay H5 -> https://talahacngokhong.vplay.vn/play-game",
+      "format": "General",
+      "link": "https://talahacngokhong.vplay.vn/",
+      "color": "FFF54A45"
+     }
+    ]
+   },
+   "merged": [
+    "A5:A6",
+    "B7:J7",
+    "K3:K4",
+    "B5:B6",
+    "B3:B4",
+    "A3:A4",
+    "A2:K2",
+    "A1:K1",
+    "K5:K6"
+   ],
+   "images": [
+    "L1",
+    "M1",
+    "N1",
+    "O1",
+    "L2",
+    "M2",
+    "N2",
+    "O2"
+   ]
+  },
+  {
+   "name": "4. Section 3. Đạt mốc nhận quà",
+   "rows": {
+    "1": [
+     {
+      "cell": "A1",
+      "value": "Copy hình ảnh Section 3 web",
+      "format": "General",
+      "color": "FF006185"
+     }
+    ],
+    "2": [
+     {
+      "cell": "A2",
+      "value": "Copy hình ảnh Section 3 mobile web",
+      "format": "General",
+      "color": "FF006185"
+     }
+    ],
+    "3": [
+     {
+      "cell": "A3",
+      "value": "1",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B3",
+      "value": "Thành phần\n (VH check lại so với giao diện)",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C3",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D3",
+      "value": "Tiêu đề",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E3",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "F3",
+      "value": "Số lượng người tham gia\nLưu ý: mốc này không lấy realtime - VH được cấu hình trong CMS",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "G3",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "H3",
+      "value": "Danh sách mốc",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "I3",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "J3",
+      "value": "Hình ảnh quà thể hiện",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "K3",
+      "value": "Số mốc tối đa: …\nSố vật phẩm / mốc: …\nVD R015: 8 mốc × 4 vật phẩm\nPhần này làm rõ nhằm mục đích hiển thị",
+      "format": "General",
+      "color": "FFC00000"
+     }
+    ],
+    "4": [
+     {
+      "cell": "C4",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D4",
+      "value": "Nút Nhận quà từng mốc",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E4",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "F4",
+      "value": "Đoạn thể lệ ngắn",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "G4",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "H4",
+      "value": "Hình ảnh quà vật phẩm theo mốc",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "5": [
+     {
+      "cell": "A5",
+      "value": "2",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B5",
+      "value": "Điều kiện nhận",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C5",
+      "value": "Mặc định với phần này đang là nhận giftcode. \nMốc sẽ được cấu hình trong cms để hiển thị\nCó 2 cách hiển thị\nCách 1: Hiển thị luôn nút nhận quà --> đạt điều kiện thì nhận mốc tải\nCách 2: Cứ đạt mốc thì sẽ show luôn giftcode\nLưu ý:\n- Mỗi mốc chỉ nhận quà được 1 lần",
+      "format": "General",
+      "color": "FFF54A45"
+     },
+     {
+      "cell": "K5",
+      "value": "VH confirm lại",
+      "format": "General",
+      "color": "FFF54A45"
+     }
+    ],
+    "6": [
+     {
+      "cell": "A6",
+      "value": "5",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B6",
+      "value": "Hiệu ứng",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C6",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D6",
+      "value": "Phát sáng",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E6",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "F6",
+      "value": "Nhấp nháy",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "G6",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "H6",
+      "value": "Phóng to khi hover",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "I6",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "J6",
+      "value": "Không",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "K6",
+      "value": "Mô tả chi thiết thành phần có hiệu ứng nếu có",
+      "format": "General",
+      "color": "FFF54A45"
+     }
+    ],
+    "7": [
+     {
+      "cell": "A7",
+      "value": "6",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B7",
+      "value": "Qùa",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C7",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D7",
+      "value": "Ingame (chung/ hay riêng??)",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E7",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "F7",
+      "value": "Giftcode",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "G7",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "H7",
+      "value": "Vật phẩm",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "8": [
+     {
+      "cell": "A8",
+      "value": "7",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B8",
+      "value": "Thể lệ section",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "K8",
+      "value": "VH yêu cầu rule mới confirm ở đây và mô tả",
+      "format": "General",
+      "color": "FFC00000"
+     }
+    ],
+    "9": [
+     {
+      "cell": "A9",
+      "value": "STT",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B9",
+      "value": "Tên mốc",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C9",
+      "value": "Loại",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E9",
+      "value": "Chi tiết quà\nVật phẩm × số lượng (Mỗi dòng 1 vật phẩm: Tên x SL)",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "G9",
+      "value": "Giới hạn số lượng",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "I9",
+      "value": "Link hình ảnh",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "K9",
+      "value": "Ghi chú",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "10": [
+     {
+      "cell": "A10",
+      "value": "1",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B10",
+      "value": "50000",
+      "format": "General",
+      "color": "FFF54A45"
+     },
+     {
+      "cell": "C10",
+      "value": "1 lần",
+      "format": "General",
+      "color": "FFF54A45"
+     }
+    ],
+    "11": [
+     {
+      "cell": "A11",
+      "value": "2",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B11",
+      "value": "200000",
+      "format": "General",
+      "color": "FFF54A45"
+     },
+     {
+      "cell": "C11",
+      "value": "1 lần",
+      "format": "General",
+      "color": "FFF54A45"
+     }
+    ],
+    "12": [
+     {
+      "cell": "A12",
+      "value": "3",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B12",
+      "value": "500000",
+      "format": "General",
+      "color": "FFF54A45"
+     },
+     {
+      "cell": "C12",
+      "value": "1 lần",
+      "format": "General",
+      "color": "FFF54A45"
+     }
+    ],
+    "13": [
+     {
+      "cell": "A13",
+      "value": "4",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B13",
+      "value": "1000000",
+      "format": "General",
+      "color": "FFF54A45"
+     },
+     {
+      "cell": "C13",
+      "value": "1 lần",
+      "format": "General",
+      "color": "FFF54A45"
+     }
+    ],
+    "14": [
+     {
+      "cell": "A14",
+      "value": "Popup riêng của section (trạng thái nút theo S1–S6 mục C2)",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "15": [
+     {
+      "cell": "A15",
+      "value": "Mã",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B15",
+      "value": "Popup / Trạng thái (điều kiện)",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C15",
+      "value": "✓",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D15",
+      "value": "Nội dung",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "K15",
+      "value": "Ghi chú (điền nếu có thay đổi)",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "L15",
+      "value": "Hình ảnh đã design",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "16": [
+     {
+      "cell": "A16",
+      "value": "8",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B16",
+      "value": "Nhận thành công",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C16",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D16",
+      "value": "Tiêu đề: Thông báo\nNội dung: Nhận thưởng thành công, vui lòng tải lại trang để cập nhật thông tin.",
+      "format": "General",
+      "color": "FFF54A45"
+     },
+     {
+      "cell": "L16",
+      "value": "VH cung cấp ảnh design",
+      "format": "General",
+      "comment": "Sẽ làm khi làm nút nhận quà\n\n",
+      "color": "FF006185"
+     }
+    ],
+    "17": [
+     {
+      "cell": "A17",
+      "value": "9",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B17",
+      "value": "Đã nhận",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C17",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D17",
+      "value": "Giao diện trạng thái đã nhận/ chưa nhận khác nhau\nGiao diện nút khi hover\nChưa đạt mốc disable nút",
+      "format": "General",
+      "color": "FFF54A45"
+     },
+     {
+      "cell": "L17",
+      "value": "VH cung cấp ảnh design",
+      "format": "General",
+      "color": "FF006185"
+     }
+    ]
+   },
+   "merged": [
+    "E12:F12",
+    "G12:H12",
+    "B3:B4",
+    "G11:H11",
+    "K9:L9",
+    "I11:J11",
+    "K5:L5",
+    "C5:J5",
+    "D15:J15",
+    "A2:L2",
+    "K11:L11",
+    "G9:H9",
+    "C10:D10",
+    "E10:F10",
+    "G10:H10",
+    "A3:A4",
+    "A14:L14",
+    "E13:F13",
+    "G13:H13",
+    "C9:D9",
+    "E9:F9",
+    "K3:L4",
+    "C12:D12",
+    "I12:J12",
+    "K12:L12",
+    "K8:L8",
+    "C11:D11",
+    "E11:F11",
+    "C8:J8",
+    "K7:L7",
+    "D17:J17",
+    "I10:J10",
+    "A1:L1",
+    "K10:L10",
+    "D16:J16",
+    "C13:D13",
+    "I13:J13",
+    "K6:L6",
+    "K13:L13",
+    "I9:J9"
+   ],
+   "images": [
+    "M1",
+    "N1",
+    "M2",
+    "N2"
+   ]
+  },
+  {
+   "name": "5. Section 4. Làm nhiệm vụ + Vòng quay may mắn",
+   "rows": {
+    "1": [
+     {
+      "cell": "A1",
+      "value": "Copy hình ảnh Section 4 web",
+      "format": "General",
+      "color": "FF006185"
+     }
+    ],
+    "2": [
+     {
+      "cell": "A2",
+      "value": "Copy hình ảnh Section 4 mobile web",
+      "format": "General",
+      "color": "FF006185"
+     }
+    ],
+    "3": [
+     {
+      "cell": "A3",
+      "value": "1",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B3",
+      "value": "Thành phần\n (VH check lại so với giao diện)",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C3",
+      "value": "1",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D3",
+      "value": "Tiêu đề",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E3",
+      "value": "1",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "F3",
+      "value": "Số lượt",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "G3",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "H3",
+      "value": "Danh sách các mốc trên vòng quay",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "I3",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "J3",
+      "value": "Nút lật thẻ",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "K3",
+      "value": "VH confirm lại:\n- Số lượng nhiệm vụ: 5 nhiệm vụ.\n- Số lượng phần quà trên vòng quay may mắn: 20 phần quà",
+      "format": "General",
+      "color": "FFC00000"
+     }
+    ],
+    "4": [
+     {
+      "cell": "C4",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D4",
+      "value": "Nút đổi code",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E4",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "F4",
+      "value": "Nút lịch sử",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "G4",
+      "value": "1",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "H4",
+      "value": "Danh sách các nhiệm vụ hằng ngày",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "5": [
+     {
+      "cell": "C5",
+      "value": "1",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D5",
+      "value": "Thể lệ",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E5",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "G5",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "6": [
+     {
+      "cell": "A6",
+      "value": "2",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B6",
+      "value": "Điều kiện nhận",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C6",
+      "value": "VH sẽ cấu hình các nhiệm vụ hằng ngày trên cms - giới hạn số lượt và mỗi lượt hoàn thành nhật bao nhiêu lượt cho vòng quay\nMặc định khi chưa đăng nhập sẽ hiển thị số lượt quay là ???. Sau khi đăng nhập thành công hiển thị số lượt quay tương ứng với acc vừa đăng nhập\n",
+      "format": "General",
+      "color": "FFF54A45"
+     },
+     {
+      "cell": "K6",
+      "value": "VH confirm lại",
+      "format": "General",
+      "color": "FFF54A45"
+     }
+    ],
+    "7": [
+     {
+      "cell": "A7",
+      "value": "5",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B7",
+      "value": "Hiệu ứng",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C7",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D7",
+      "value": "Phát sáng",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E7",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "F7",
+      "value": "Nhấp nháy",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "G7",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "H7",
+      "value": "Phóng to khi hover",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "I7",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "J7",
+      "value": "Không",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "K7",
+      "value": "Mô tả chi thiết thành phần có hiệu ứng nếu có",
+      "format": "General",
+      "color": "FFF54A45"
+     }
+    ],
+    "8": [
+     {
+      "cell": "A8",
+      "value": "6",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B8",
+      "value": "Quà",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C8",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D8",
+      "value": "Ingame (giftcode chung/ hay riêng)",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E8",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "F8",
+      "value": "Giftcode",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "G8",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "H8",
+      "value": "Vật phẩm",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "K8",
+      "value": "VH làm rõ mô tả ở đây",
+      "format": "General",
+      "color": "FFF54A45"
+     }
+    ],
+    "9": [
+     {
+      "cell": "A9",
+      "value": "7",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B9",
+      "value": "Thể lệ section",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "K9",
+      "value": "VH yêu cầu rule mới confirm ở đây và mô tả",
+      "format": "General",
+      "color": "FFC00000"
+     }
+    ],
+    "10": [
+     {
+      "cell": "A10",
+      "value": "Danh sách nhiệm vụ hàng ngày (VH điền số lượng NVTT giới hạn = x)",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "11": [
+     {
+      "cell": "A11",
+      "value": "STT",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B11",
+      "value": "Tên nhiệm vụ\n(Cách nhận lượt)",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C11",
+      "value": "Số lượt được làm",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E11",
+      "value": "Số lượng vòng quay được cộng",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "G11",
+      "value": "Nhập tên quà",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "I11",
+      "value": "Link hình ảnh",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "K11",
+      "value": "Ghi chú",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "12": [
+     {
+      "cell": "A12",
+      "value": "1",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B12",
+      "value": "Chia sẻ sự kiện",
+      "format": "General",
+      "color": "FFF54A45"
+     },
+     {
+      "cell": "C12",
+      "value": "1 lần / 1 ngày",
+      "format": "General",
+      "color": "FFF54A45"
+     },
+     {
+      "cell": "E12",
+      "value": "3",
+      "format": "General",
+      "color": "FFF54A45"
+     }
+    ],
+    "13": [
+     {
+      "cell": "A13",
+      "value": "2",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B13",
+      "value": "Mời bạn tham gia",
+      "format": "General",
+      "color": "FFF54A45"
+     },
+     {
+      "cell": "C13",
+      "value": "1 lần / 1 ngày",
+      "format": "General",
+      "color": "FFF54A45"
+     },
+     {
+      "cell": "E13",
+      "value": "3",
+      "format": "General",
+      "color": "FFF54A45"
+     }
+    ],
+    "14": [
+     {
+      "cell": "A14",
+      "value": "3",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B14",
+      "value": "Nhập tên nhiệm vụ",
+      "format": "General",
+      "color": "FFF54A45"
+     },
+     {
+      "cell": "C14",
+      "value": "1 lần / 1 ngày",
+      "format": "General",
+      "color": "FFF54A45"
+     },
+     {
+      "cell": "E14",
+      "value": "1",
+      "format": "General",
+      "color": "FFF54A45"
+     }
+    ],
+    "15": [
+     {
+      "cell": "A15",
+      "value": "4",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B15",
+      "value": "Nhập tên nhiệm vụ",
+      "format": "General",
+      "color": "FFF54A45"
+     },
+     {
+      "cell": "C15",
+      "value": "1 lần / 1 ngày",
+      "format": "General",
+      "color": "FFF54A45"
+     },
+     {
+      "cell": "E15",
+      "value": "10",
+      "format": "General",
+      "color": "FFF54A45"
+     }
+    ],
+    "16": [
+     {
+      "cell": "A16",
+      "value": "5",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B16",
+      "value": "Nhập tên nhiệm vụ",
+      "format": "General",
+      "color": "FFF54A45"
+     },
+     {
+      "cell": "C16",
+      "value": "1 lần / 1 ngày",
+      "format": "General",
+      "color": "FFF54A45"
+     },
+     {
+      "cell": "E16",
+      "value": "100",
+      "format": "General",
+      "color": "FFF54A45"
+     }
+    ],
+    "17": [
+     {
+      "cell": "A17",
+      "value": "6",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B17",
+      "value": "Nhập tên nhiệm vụ",
+      "format": "General",
+      "color": "FFF54A45"
+     },
+     {
+      "cell": "C17",
+      "value": "Ví dụ: 1 lần/ 1 landing\n1 lần / 1 ngày",
+      "format": "General",
+      "color": "FFF54A45"
+     },
+     {
+      "cell": "E17",
+      "value": "Nhập số lượng vòng quay",
+      "format": "General",
+      "color": "FFF54A45"
+     }
+    ],
+    "18": [
+     {
+      "cell": "A18",
+      "value": "7",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B18",
+      "value": "Nhập tên nhiệm vụ",
+      "format": "General",
+      "color": "FFF54A45"
+     },
+     {
+      "cell": "C18",
+      "value": "Ví dụ: 1 lần/ 1 landing\n1 lần / 1 ngày",
+      "format": "General",
+      "color": "FFF54A45"
+     },
+     {
+      "cell": "E18",
+      "value": "Nhập số lượng vòng quay",
+      "format": "General",
+      "color": "FFF54A45"
+     }
+    ],
+    "19": [
+     {
+      "cell": "A19",
+      "value": "Danh sách số lượt được cộng theo gói nạp (Mô tả nếu có)",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "20": [
+     {
+      "cell": "A20",
+      "value": "STT",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B20",
+      "value": "Tên gói",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C20",
+      "value": "Số lượt được làm",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E20",
+      "value": "Số lượng vòng quay được cộng",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "G20",
+      "value": "Ghi chú",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "21": [
+     {
+      "cell": "A21",
+      "value": "1",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B21",
+      "value": "Nạp 425 OnG",
+      "format": "General",
+      "color": "FFF54A45"
+     },
+     {
+      "cell": "C21",
+      "value": "1 lần / 1 ngày",
+      "format": "General",
+      "color": "FFF54A45"
+     },
+     {
+      "cell": "E21",
+      "value": "1",
+      "format": "General",
+      "color": "FFF54A45"
+     }
+    ],
+    "22": [
+     {
+      "cell": "A22",
+      "value": "2",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B22",
+      "value": "Nạp 4.250 OnG",
+      "format": "General",
+      "color": "FFF54A45"
+     },
+     {
+      "cell": "C22",
+      "value": "1 lần / 1 ngày",
+      "format": "General",
+      "color": "FFF54A45"
+     },
+     {
+      "cell": "E22",
+      "value": "10",
+      "format": "General",
+      "color": "FFF54A45"
+     }
+    ],
+    "23": [
+     {
+      "cell": "A23",
+      "value": "3",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B23",
+      "value": "Nạp 42.500 OnG",
+      "format": "General",
+      "color": "FFF54A45"
+     },
+     {
+      "cell": "C23",
+      "value": "1 lần / 1 ngày",
+      "format": "General",
+      "color": "FFF54A45"
+     },
+     {
+      "cell": "E23",
+      "value": "100",
+      "format": "General",
+      "color": "FFF54A45"
+     }
+    ],
+    "24": [
+     {
+      "cell": "A24",
+      "value": "4",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B24",
+      "value": "Tên gói",
+      "format": "General",
+      "color": "FFF54A45"
+     },
+     {
+      "cell": "C24",
+      "value": "Ví dụ: 1 lần/ 1 landing\n1 lần / 1 ngày",
+      "format": "General",
+      "color": "FFF54A45"
+     },
+     {
+      "cell": "E24",
+      "value": "Nhập số lượng vòng quay",
+      "format": "General",
+      "color": "FFF54A45"
+     }
+    ],
+    "25": [
+     {
+      "cell": "A25",
+      "value": "Danh sách quà trên vòng quay",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "26": [
+     {
+      "cell": "A26",
+      "value": "STT",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B26",
+      "value": "Tên quà",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C26",
+      "value": "Giới hạn số lượng",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D26",
+      "value": "Loại quà",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E26",
+      "value": "Tỷ lệ",
+      "format": "General",
+      "comment": "Nhập để tổng = 100\n",
+      "color": "FF000000"
+     },
+     {
+      "cell": "F26",
+      "value": "Hình ảnh",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "G26",
+      "value": "Ghi chú",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "27": [
+     {
+      "cell": "A27",
+      "value": "1",
+      "format": "General",
+      "color": "FFF54A45"
+     },
+     {
+      "cell": "B27",
+      "value": "Chỉ Túy Kim Mê Y",
+      "format": "General",
+      "color": "FF373C43"
+     },
+     {
+      "cell": "C27",
+      "value": "1",
+      "format": "General",
+      "color": "FFC00000"
+     },
+     {
+      "cell": "D27",
+      "value": "Hiếm",
+      "format": "General",
+      "color": "FFC00000"
+     },
+     {
+      "cell": "E27",
+      "value": "0.5%",
+      "format": "0.00%",
+      "color": "FF373C43"
+     }
+    ],
+    "28": [
+     {
+      "cell": "A28",
+      "value": "2",
+      "format": "General",
+      "color": "FFF54A45"
+     },
+     {
+      "cell": "B28",
+      "value": "Đại Lục Vương Kinh",
+      "format": "General",
+      "color": "FF373C43"
+     },
+     {
+      "cell": "C28",
+      "value": "1",
+      "format": "General",
+      "color": "FFC00000"
+     },
+     {
+      "cell": "D28",
+      "value": "Hiếm",
+      "format": "General",
+      "color": "FFC00000"
+     },
+     {
+      "cell": "E28",
+      "value": "0.5%",
+      "format": "0.00%",
+      "color": "FF373C43"
+     }
+    ],
+    "29": [
+     {
+      "cell": "A29",
+      "value": "3",
+      "format": "General",
+      "color": "FFF54A45"
+     },
+     {
+      "cell": "B29",
+      "value": "Thanh Minh Đồng Thần Binh",
+      "format": "General",
+      "color": "FF373C43"
+     },
+     {
+      "cell": "C29",
+      "value": "1",
+      "format": "General",
+      "color": "FFC00000"
+     },
+     {
+      "cell": "D29",
+      "value": "Hiếm",
+      "format": "General",
+      "color": "FFC00000"
+     },
+     {
+      "cell": "E29",
+      "value": "0.8%",
+      "format": "0.00%",
+      "color": "FF373C43"
+     }
+    ],
+    "30": [
+     {
+      "cell": "A30",
+      "value": "4",
+      "format": "General",
+      "color": "FFF54A45"
+     },
+     {
+      "cell": "B30",
+      "value": "Thần Quân Vô Thượng (Chọn)·4",
+      "format": "General",
+      "color": "FF373C43"
+     },
+     {
+      "cell": "C30",
+      "value": "1",
+      "format": "General",
+      "color": "FFC00000"
+     },
+     {
+      "cell": "D30",
+      "value": "Quý",
+      "format": "General",
+      "color": "FFC00000"
+     },
+     {
+      "cell": "E30",
+      "value": "1%",
+      "format": "0%",
+      "color": "FF373C43"
+     }
+    ],
+    "31": [
+     {
+      "cell": "A31",
+      "value": "5",
+      "format": "General",
+      "color": "FFF54A45"
+     },
+     {
+      "cell": "B31",
+      "value": "Thần Khí Hào Hoa (Chọn)·4",
+      "format": "General",
+      "color": "FF373C43"
+     },
+     {
+      "cell": "C31",
+      "value": "1",
+      "format": "General",
+      "color": "FFC00000"
+     },
+     {
+      "cell": "D31",
+      "value": "Quý",
+      "format": "General",
+      "color": "FFC00000"
+     },
+     {
+      "cell": "E31",
+      "value": "1%",
+      "format": "0%",
+      "color": "FF373C43"
+     }
+    ],
+    "32": [
+     {
+      "cell": "A32",
+      "value": "6",
+      "format": "General",
+      "color": "FFF54A45"
+     },
+     {
+      "cell": "B32",
+      "value": "Mảnh Dương Quá",
+      "format": "General",
+      "color": "FF373C43"
+     },
+     {
+      "cell": "C32",
+      "value": "100",
+      "format": "General",
+      "color": "FFC00000"
+     },
+     {
+      "cell": "D32",
+      "value": "Quý",
+      "format": "General",
+      "color": "FFC00000"
+     },
+     {
+      "cell": "E32",
+      "value": "1%",
+      "format": "0%",
+      "color": "FF373C43"
+     }
+    ],
+    "33": [
+     {
+      "cell": "A33",
+      "value": "7",
+      "format": "General",
+      "color": "FFF54A45"
+     },
+     {
+      "cell": "B33",
+      "value": "Đạo Hồn Trường Minh - Thần Binh",
+      "format": "General",
+      "color": "FF373C43"
+     },
+     {
+      "cell": "C33",
+      "value": "1",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D33",
+      "value": "Hồng",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E33",
+      "value": "1.5%",
+      "format": "0.00%",
+      "color": "FF373C43"
+     }
+    ],
+    "34": [
+     {
+      "cell": "A34",
+      "value": "8",
+      "format": "General",
+      "color": "FFF54A45"
+     },
+     {
+      "cell": "B34",
+      "value": "Long Đằng Vân Tiêu - Bối Sức",
+      "format": "General",
+      "color": "FF373C43"
+     },
+     {
+      "cell": "C34",
+      "value": "1",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D34",
+      "value": "Hồng",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E34",
+      "value": "1.8%",
+      "format": "0.00%",
+      "color": "FF373C43"
+     }
+    ],
+    "35": [
+     {
+      "cell": "A35",
+      "value": "9",
+      "format": "General",
+      "color": "FFF54A45"
+     },
+     {
+      "cell": "B35",
+      "value": "Băng Lăng Tuyết Hoa - Hào Quang",
+      "format": "General",
+      "color": "FF373C43"
+     },
+     {
+      "cell": "C35",
+      "value": "1",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D35",
+      "value": "Hồng",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E35",
+      "value": "2.1%",
+      "format": "0.00%",
+      "color": "FF373C43"
+     }
+    ],
+    "36": [
+     {
+      "cell": "A36",
+      "value": "10",
+      "format": "General",
+      "color": "FFF54A45"
+     },
+     {
+      "cell": "B36",
+      "value": "Bộ Lạc Thanh Vân - Y",
+      "format": "General",
+      "color": "FF373C43"
+     },
+     {
+      "cell": "C36",
+      "value": "1",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D36",
+      "value": "Hồng",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E36",
+      "value": "2.4%",
+      "format": "0.00%",
+      "color": "FF373C43"
+     }
+    ],
+    "37": [
+     {
+      "cell": "A37",
+      "value": "11",
+      "format": "General",
+      "color": "FFF54A45"
+     },
+     {
+      "cell": "B37",
+      "value": "Hắc Miêu Cảnh Trường",
+      "format": "General",
+      "color": "FF373C43"
+     },
+     {
+      "cell": "C37",
+      "value": "1",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D37",
+      "value": "Hồng",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E37",
+      "value": "2.7%",
+      "format": "0.00%",
+      "color": "FF373C43"
+     }
+    ],
+    "38": [
+     {
+      "cell": "A38",
+      "value": "12",
+      "format": "General",
+      "color": "FFF54A45"
+     },
+     {
+      "cell": "B38",
+      "value": "Ban Điểm Trư Yêu - Thú Cưỡi",
+      "format": "General",
+      "color": "FF373C43"
+     },
+     {
+      "cell": "C38",
+      "value": "1",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D38",
+      "value": "Hồng",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E38",
+      "value": "3%",
+      "format": "0%",
+      "color": "FF373C43"
+     }
+    ],
+    "39": [
+     {
+      "cell": "A39",
+      "value": "13",
+      "format": "General",
+      "color": "FFF54A45"
+     },
+     {
+      "cell": "B39",
+      "value": "Cực Địa Tuyết Thương",
+      "format": "General",
+      "color": "FF373C43"
+     },
+     {
+      "cell": "C39",
+      "value": "1",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D39",
+      "value": "Hồng",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E39",
+      "value": "3.3%",
+      "format": "0.00%",
+      "color": "FF373C43"
+     }
+    ],
+    "40": [
+     {
+      "cell": "A40",
+      "value": "14",
+      "format": "General",
+      "color": "FFF54A45"
+     },
+     {
+      "cell": "B40",
+      "value": "Tinh Ti Hồng",
+      "format": "General",
+      "color": "FF373C43"
+     },
+     {
+      "cell": "C40",
+      "value": "1",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D40",
+      "value": "Hồng",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E40",
+      "value": "3.6%",
+      "format": "0.00%",
+      "color": "FF373C43"
+     }
+    ],
+    "41": [
+     {
+      "cell": "A41",
+      "value": "15",
+      "format": "General",
+      "color": "FFF54A45"
+     },
+     {
+      "cell": "B41",
+      "value": "Linh Đang Lộc",
+      "format": "General",
+      "color": "FF373C43"
+     },
+     {
+      "cell": "C41",
+      "value": "1",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D41",
+      "value": "Đỏ",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E41",
+      "value": "5.5%",
+      "format": "0.00%",
+      "color": "FF373C43"
+     }
+    ],
+    "42": [
+     {
+      "cell": "A42",
+      "value": "16",
+      "format": "General",
+      "color": "FFF54A45"
+     },
+     {
+      "cell": "B42",
+      "value": "Luyện Hồn Ngọc",
+      "format": "General",
+      "color": "FF373C43"
+     },
+     {
+      "cell": "C42",
+      "value": "10",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D42",
+      "value": "Thường",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E42",
+      "value": "13.86%",
+      "format": "0.00%",
+      "color": "FF373C43"
+     }
+    ],
+    "43": [
+     {
+      "cell": "A43",
+      "value": "17",
+      "format": "General",
+      "color": "FFF54A45"
+     },
+     {
+      "cell": "B43",
+      "value": "Yêu Tinh",
+      "format": "General",
+      "color": "FF373C43"
+     },
+     {
+      "cell": "C43",
+      "value": "10",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D43",
+      "value": "Thường",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E43",
+      "value": "13.86%",
+      "format": "0.00%",
+      "color": "FF373C43"
+     }
+    ],
+    "44": [
+     {
+      "cell": "A44",
+      "value": "18",
+      "format": "General",
+      "color": "FFF54A45"
+     },
+     {
+      "cell": "B44",
+      "value": "Đá Công 4",
+      "format": "General",
+      "color": "FF373C43"
+     },
+     {
+      "cell": "C44",
+      "value": "1",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D44",
+      "value": "Thường",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E44",
+      "value": "13.86%",
+      "format": "0.00%",
+      "color": "FF373C43"
+     }
+    ],
+    "45": [
+     {
+      "cell": "A45",
+      "value": "19",
+      "format": "General",
+      "color": "FFF54A45"
+     },
+     {
+      "cell": "B45",
+      "value": "Thẻ Chúc Phúc Thú Cưỡi",
+      "format": "General",
+      "color": "FF373C43"
+     },
+     {
+      "cell": "C45",
+      "value": "2",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D45",
+      "value": "Thường",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E45",
+      "value": "13.86%",
+      "format": "0.00%",
+      "color": "FF373C43"
+     }
+    ],
+    "46": [
+     {
+      "cell": "A46",
+      "value": "20",
+      "format": "General",
+      "color": "FFF54A45"
+     },
+     {
+      "cell": "B46",
+      "value": "Thẻ Chúc Phúc Trân Thú",
+      "format": "General",
+      "color": "FF373C43"
+     },
+     {
+      "cell": "C46",
+      "value": "2",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D46",
+      "value": "Thường",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E46",
+      "value": "13.86%",
+      "format": "0.00%",
+      "color": "FF373C43"
+     }
+    ],
+    "47": [
+     {
+      "cell": "A47",
+      "value": "Mã",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B47",
+      "value": "Popup / Trạng thái (điều kiện)",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C47",
+      "value": "✓",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D47",
+      "value": "Nội dung",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "K47",
+      "value": "Ghi chú (điền nếu có thay đổi)",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "L47",
+      "value": "Hình ảnh đã design",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "48": [
+     {
+      "cell": "A48",
+      "value": "1",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B48",
+      "value": "Popup lịch sử nhận quà từ vòng quay may mắn",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C48",
+      "value": "1",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D48",
+      "value": "Tiêu đề: Lịch sử nhận quà\nTab: Lịch sử nhận quà/ Lịch sử làm nhiệm vụ\nSTT\nQuà\nSố lượng\nTrạng thái (đã đăng ký nhận quà/ chưa đăng ký)",
+      "format": "General",
+      "color": "FFF54A45"
+     },
+     {
+      "cell": "L48",
+      "value": "VH cung cấp ảnh design",
+      "format": "General",
+      "comment": "\n\n",
+      "color": "FF006185"
+     }
+    ],
+    "49": [
+     {
+      "cell": "A49",
+      "value": "2",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B49",
+      "value": "Popup lịch sử nhận lượt quay khi làm nhiệm vụ hàng ngày",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C49",
+      "value": "1",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D49",
+      "value": "Tiêu đề:  Lịch sử làm nhiệm vụ\nTab: Lịch sử nhận quà/ Lịch sử làm nhiệm vụ\nSTT\nNhiệm vụ\nThời gian\nĐiểm",
+      "format": "General",
+      "color": "FFF54A45"
+     },
+     {
+      "cell": "L49",
+      "value": "VH cung cấp ảnh design",
+      "format": "General",
+      "comment": "\n\n",
+      "color": "FF006185"
+     }
+    ],
+    "50": [
+     {
+      "cell": "A50",
+      "value": "3",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B50",
+      "value": "Popup lịch sử khi chưa có dữ liệu",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C50",
+      "value": "1",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D50",
+      "value": "Tiêu đề: Lịch sử nhận quà\nTab: Lịch sử nhận quà/ Lịch sử làm nhiệm vụ\nKhông có dữ liệu",
+      "format": "General",
+      "color": "FFF54A45"
+     },
+     {
+      "cell": "L50",
+      "value": "VH cung cấp ảnh design",
+      "format": "General",
+      "comment": "\n\n",
+      "color": "FF006185"
+     }
+    ],
+    "51": [
+     {
+      "cell": "A51",
+      "value": "4",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B51",
+      "value": "Popup đăng ký thông tin nhận quà",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C51",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D51",
+      "value": "Tiêu đề: Đăng ký nhận quà\nMô tả: Bạn vui lòng nhập họ tên, địa chỉ và số điện thoại để nhận quà\nInput: Họ tên, địa chỉ, sđt\nButton đăng ký\nText: Chúng tôi cam kết bảo mật thông tin của bạn\nTần suất hiển thị: Hiển thị khi quay được quà là hiện vật hoặc click chưa đăng ký ở lịch sử nhận quà",
+      "format": "General",
+      "color": "FFF54A45"
+     },
+     {
+      "cell": "L51",
+      "value": "VH cung cấp ảnh design",
+      "format": "General",
+      "comment": "\n\n",
+      "color": "FF006185"
+     }
+    ],
+    "52": [
+     {
+      "cell": "A52",
+      "value": "5",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B52",
+      "value": "Thể lệ",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C52",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D52",
+      "value": "Tiêu đề: Thể lệ\nNội dung: cấu hình trong cms",
+      "format": "General",
+      "color": "FFF54A45"
+     },
+     {
+      "cell": "L52",
+      "value": "VH cung cấp ảnh design",
+      "format": "General",
+      "comment": "\n\n",
+      "color": "FF006185"
+     }
+    ],
+    "53": [
+     {
+      "cell": "A53",
+      "value": "6",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B53",
+      "value": "Trạng thái nút",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C53",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D53",
+      "value": "Giao diện trạng thái đã nhận/ chưa nhận khác nhau\nGiao diện nút khi hover\nChưa đạt mốc disable nút",
+      "format": "General",
+      "color": "FFF54A45"
+     },
+     {
+      "cell": "L53",
+      "value": "VH cung cấp ảnh design",
+      "format": "General",
+      "comment": "\n\n",
+      "color": "FF006185"
+     }
+    ],
+    "54": [
+     {
+      "cell": "A54",
+      "value": "7",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B54",
+      "value": "Thông báo khi hết lượt quay",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C54",
+      "value": "1",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D54",
+      "value": "Tiêu đề: Thông báo\nNội dung: Bạn đã hết lượt quay... Vui lòng nạp hoặc làm nhiệm vụ để kiếm thêm lượt!\nButton: Nạp ngay",
+      "format": "General",
+      "color": "FFF54A45"
+     },
+     {
+      "cell": "L54",
+      "value": "VH cung cấp ảnh design",
+      "format": "General",
+      "comment": "\n\n",
+      "color": "FF006185"
+     }
+    ],
+    "55": [
+     {
+      "cell": "A55",
+      "value": "8",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B55",
+      "value": "Thông báo khi nhận 1 quà",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C55",
+      "value": "1",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D55",
+      "value": "Khi quay 1 lần",
+      "format": "General",
+      "color": "FFF54A45"
+     },
+     {
+      "cell": "L55",
+      "value": "VH cung cấp ảnh design",
+      "format": "General",
+      "comment": "\n\n",
+      "color": "FF006185"
+     }
+    ],
+    "56": [
+     {
+      "cell": "A56",
+      "value": "9",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B56",
+      "value": "Thông báo khi nhận nhiều quà",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C56",
+      "value": "1",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D56",
+      "value": "Khi quay nhiều lần có > = 2 quà trở lên",
+      "format": "General",
+      "color": "FFF54A45"
+     },
+     {
+      "cell": "L56",
+      "value": "VH cung cấp ảnh design",
+      "format": "General",
+      "comment": "\n\n",
+      "color": "FF006185"
+     }
+    ],
+    "57": [
+     {
+      "cell": "A57",
+      "value": "10",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B57",
+      "value": "Giao diện trạng thái nút làm nhiệm vụ ",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C57",
+      "value": "1",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D57",
+      "value": "Trạng thái nút làm rõ khi đã nhận/ chưa nhận",
+      "format": "General",
+      "color": "FFF54A45"
+     },
+     {
+      "cell": "L57",
+      "value": "VH cung cấp ảnh design",
+      "format": "General",
+      "comment": "\n\n",
+      "color": "FF006185"
+     }
+    ]
+   },
+   "merged": [
+    "D56:J56",
+    "C15:D15",
+    "E23:F23",
+    "D51:J51",
+    "I16:J16",
+    "G28:N28",
+    "G18:H18",
+    "I18:J18",
+    "K3:L4",
+    "G30:N30",
+    "D52:J52",
+    "C17:D17",
+    "D53:J53",
+    "D47:J47",
+    "G32:N32",
+    "E22:F22",
+    "I13:J13",
+    "H5:L5",
+    "K13:L13",
+    "E12:F12",
+    "G12:H12",
+    "I15:J15",
+    "B3:B4",
+    "K15:L15",
+    "C14:D14",
+    "E14:F14",
+    "G27:N27",
+    "C9:J9",
+    "G34:N34",
+    "D57:J57",
+    "D49:J49",
+    "I17:J17",
+    "K17:L17",
+    "G20:N20",
+    "E16:F16",
+    "G29:N29",
+    "G16:H16",
+    "C18:D18",
+    "G22:N22",
+    "K6:L6",
+    "E18:F18",
+    "G31:N31",
+    "K16:L16",
+    "G21:N21",
+    "C6:J6",
+    "G11:H11",
+    "K9:L9",
+    "I11:J11",
+    "D55:J55",
+    "G23:N23",
+    "C20:D20",
+    "A2:L2",
+    "K11:L11",
+    "E20:F20",
+    "D54:J54",
+    "A25:N25",
+    "E13:F13",
+    "C22:D22",
+    "G13:H13",
+    "C12:D12",
+    "C21:D21",
+    "E15:F15",
+    "K8:L8",
+    "G15:H15",
+    "G33:N33",
+    "C23:D23",
+    "K7:L7",
+    "K18:L18",
+    "C24:D24",
+    "E24:F24",
+    "E17:F17",
+    "G17:H17",
+    "C16:D16",
+    "D50:J50",
+    "A3:A4",
+    "I12:J12",
+    "A10:L10",
+    "K12:L12",
+    "C11:D11",
+    "E11:F11",
+    "G24:N24",
+    "G14:H14",
+    "I14:J14",
+    "K14:L14",
+    "G26:N26",
+    "D48:J48",
+    "A1:L1",
+    "A19:N19",
+    "C13:D13",
+    "E21:F21"
+   ],
+   "images": [
+    "M1",
+    "N1",
+    "O1",
+    "P1",
+    "M2",
+    "N2",
+    "O2",
+    "P2",
+    "M10",
+    "O10",
+    "F27",
+    "F28",
+    "F29",
+    "F30",
+    "F31",
+    "F32",
+    "F33",
+    "F34",
+    "F35",
+    "F36",
+    "F37",
+    "F38",
+    "F39",
+    "F40",
+    "F41",
+    "F42",
+    "F43",
+    "F44",
+    "F45",
+    "F46",
+    "M48",
+    "N48",
+    "M49",
+    "M51",
+    "M55",
+    "N55",
+    "M56",
+    "N56",
+    "M57",
+    "N57"
+   ]
+  },
+  {
+   "name": "6. Section 5. Đổi điểm nhận quà",
+   "rows": {
+    "1": [
+     {
+      "cell": "A1",
+      "value": "Copy hình ảnh Section 5 web/ hoặc tính năng trên section 4",
+      "format": "General",
+      "color": "FF006185"
+     }
+    ],
+    "2": [
+     {
+      "cell": "A2",
+      "value": "Copy hình ảnh Section 5 mobile web/ hoặc tính năng trên section 4",
+      "format": "General",
+      "color": "FF006185"
+     }
+    ],
+    "3": [
+     {
+      "cell": "A3",
+      "value": "1",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B3",
+      "value": "Thành phần\n (VH check lại so với giao diện)",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C3",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D3",
+      "value": "Tiêu đề",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E3",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "F3",
+      "value": "Số lượt hiện có",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "G3",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "H3",
+      "value": "Danh sách các mốc quà",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "I3",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "J3",
+      "value": "Nút đổi quà",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "K3",
+      "value": "VH confirm lại\nSố lượng nhiệm vụ\nSố lượng phần quà trên vòng quay may mắn",
+      "format": "General",
+      "color": "FFC00000"
+     }
+    ],
+    "4": [
+     {
+      "cell": "C4",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D4",
+      "value": "Nút lịch sử",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "5": [
+     {
+      "cell": "A5",
+      "value": "2",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B5",
+      "value": "Điều kiện nhận",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C5",
+      "value": "VH sẽ cấu hình các nhiệm vụ hằng ngày trên cms - giới hạn số lượt và mỗi lượt hoàn thành nhật bao nhiêu lượt cho vòng quay\nMặc định khi chưa đăng nhập sẽ hiển thị số lượt quay là ???. Sau khi đăng nhập thành công hiển thị số điểm với acc vừa đăng nhập\nMỗi mốc chỉ được đổi 1 lần\nLưu ý:\n- Nếu chỉ có 1 mốc thì cũng chỉ được đổi 1 lần\n- Điểm sẽ bị trừ đi tương ứng với mốc được đổi\n",
+      "format": "General",
+      "color": "FFF54A45"
+     },
+     {
+      "cell": "K5",
+      "value": "VH confirm lại",
+      "format": "General",
+      "color": "FFF54A45"
+     }
+    ],
+    "6": [
+     {
+      "cell": "A6",
+      "value": "5",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B6",
+      "value": "Hiệu ứng",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C6",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D6",
+      "value": "Phát sáng",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E6",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "F6",
+      "value": "Nhấp nháy",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "G6",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "H6",
+      "value": "Phóng to khi hover",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "I6",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "J6",
+      "value": "Không",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "K6",
+      "value": "Mô tả chi thiết thành phần có hiệu ứng nếu có",
+      "format": "General",
+      "color": "FFF54A45"
+     }
+    ],
+    "7": [
+     {
+      "cell": "A7",
+      "value": "6",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B7",
+      "value": "Quà",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C7",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D7",
+      "value": "Ingame (giftcode chung/ hay riêng)",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E7",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "F7",
+      "value": "Giftcode",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "G7",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "H7",
+      "value": "Vật phẩm",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "K7",
+      "value": "VH làm rõ mô tả ở đây",
+      "format": "General",
+      "color": "FFF54A45"
+     }
+    ],
+    "8": [
+     {
+      "cell": "A8",
+      "value": "7",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B8",
+      "value": "Thể lệ section",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "K8",
+      "value": "VH yêu cầu rule mới confirm ở đây và mô tả",
+      "format": "General",
+      "color": "FFC00000"
+     }
+    ],
+    "9": [
+     {
+      "cell": "A9",
+      "value": "Danh sách mốc quà",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "10": [
+     {
+      "cell": "A10",
+      "value": "STT",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B10",
+      "value": "Tên mốc",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C10",
+      "value": "Vật phẩm × số lượng (Mỗi dòng 1 vật phẩm: Tên x SL)",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E10",
+      "value": "Ghi chú",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "F10",
+      "value": "Link ảnh quà",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "G10",
+      "value": "Giới hạn",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "11": [
+     {
+      "cell": "A11",
+      "value": "1",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "12": [
+     {
+      "cell": "A12",
+      "value": "2",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "13": [
+     {
+      "cell": "A13",
+      "value": "3",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "14": [
+     {
+      "cell": "A14",
+      "value": "4",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "15": [
+     {
+      "cell": "A15",
+      "value": "5",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "16": [
+     {
+      "cell": "A16",
+      "value": "6",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "17": [
+     {
+      "cell": "A17",
+      "value": "7",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "18": [
+     {
+      "cell": "A18",
+      "value": "Mã",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B18",
+      "value": "Popup / Trạng thái (điều kiện)",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C18",
+      "value": "✓",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D18",
+      "value": "Nội dung",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "K18",
+      "value": "Ghi chú (điền nếu có thay đổi)",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "L18",
+      "value": "Hình ảnh đã design",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "19": [
+     {
+      "cell": "A19",
+      "value": "1",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B19",
+      "value": "Popup lịch sử nhận quà từ đổi điểm nhận quà",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C19",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D19",
+      "value": "Tiêu đề: Lịch sử nhận quà\nTab: Lịch sử nhận quà/ Lịch sử làm nhiệm vụ\nSTT\nTên quà\nGiftcode\nNút copy",
+      "format": "General",
+      "color": "FFF54A45"
+     },
+     {
+      "cell": "L19",
+      "value": "VH cung cấp ảnh design",
+      "format": "General",
+      "comment": "\n\n",
+      "color": "FF006185"
+     }
+    ],
+    "20": [
+     {
+      "cell": "A20",
+      "value": "3",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B20",
+      "value": "Popup lịch sử khi chưa có dữ liệu",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C20",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D20",
+      "value": "Tiêu đề: Lịch sử nhận quà\nTab: Lịch sử nhận quà/ Lịch sử làm nhiệm vụ\nKhông có dữ liệu",
+      "format": "General",
+      "color": "FFF54A45"
+     },
+     {
+      "cell": "L20",
+      "value": "VH cung cấp ảnh design",
+      "format": "General",
+      "comment": "\n\n",
+      "color": "FF006185"
+     }
+    ],
+    "21": [
+     {
+      "cell": "A21",
+      "value": "6",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B21",
+      "value": "Trạng thái nút",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C21",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D21",
+      "value": "Giao diện trạng thái đã nhận/ chưa nhận khác nhau\nGiao diện nút khi hover\nChưa đạt mốc disable nút",
+      "format": "General",
+      "color": "FFF54A45"
+     },
+     {
+      "cell": "L21",
+      "value": "VH cung cấp ảnh design",
+      "format": "General",
+      "comment": "\n\n",
+      "color": "FF006185"
+     }
+    ],
+    "22": [
+     {
+      "cell": "A22",
+      "value": "7",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B22",
+      "value": "Thông báo khi hết lượt quay",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C22",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D22",
+      "value": "Tiêu đề: Thông báo\nNội dung: Bạn không đủ điểm để đổi quà.",
+      "format": "General",
+      "color": "FFF54A45"
+     },
+     {
+      "cell": "L22",
+      "value": "VH cung cấp ảnh design",
+      "format": "General",
+      "comment": "\n\n",
+      "color": "FF006185"
+     }
+    ]
+   },
+   "merged": [
+    "K16:L16",
+    "G12:H12",
+    "D18:J18",
+    "C15:D15",
+    "I15:J15",
+    "B3:B4",
+    "K15:L15",
+    "G11:H11",
+    "I11:J11",
+    "K5:L5",
+    "C14:D14",
+    "C5:J5",
+    "G17:H17",
+    "A2:L2",
+    "K11:L11",
+    "C10:D10",
+    "C16:D16",
+    "I16:J16",
+    "G10:H10",
+    "A3:A4",
+    "D20:J20",
+    "G13:H13",
+    "D19:J19",
+    "K3:L4",
+    "C12:D12",
+    "I12:J12",
+    "D22:J22",
+    "K12:L12",
+    "K8:L8",
+    "G15:H15",
+    "C11:D11",
+    "D21:J21",
+    "G14:H14",
+    "A9:L9",
+    "I14:J14",
+    "K14:L14",
+    "I17:J17",
+    "C17:D17",
+    "K17:L17",
+    "C8:J8",
+    "K7:L7",
+    "G16:H16",
+    "I10:J10",
+    "A1:L1",
+    "K10:L10",
+    "C13:D13",
+    "I13:J13",
+    "K6:L6",
+    "K13:L13"
+   ],
+   "images": [
+    "M1",
+    "N1",
+    "M2",
+    "M9"
+   ]
+  },
+  {
+   "name": "7. Section 6. Danh tưởng minh tinh",
+   "rows": {
+    "1": [
+     {
+      "cell": "A1",
+      "value": "Copy hình ảnh section 6 - web",
+      "format": "General",
+      "color": "FF006185"
+     }
+    ],
+    "2": [
+     {
+      "cell": "A2",
+      "value": "Copy hình ảnh section 6 - mb web",
+      "format": "General",
+      "color": "FF006185"
+     }
+    ],
+    "3": [
+     {
+      "cell": "A3",
+      "value": "1",
+      "format": "General",
+      "color": "FF808080"
+     },
+     {
+      "cell": "B3",
+      "value": "Thành phần \n(VH check lại so với giao diện)",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C3",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D3",
+      "value": "Tiêu đề",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E3",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "F3",
+      "value": "Tên tướng",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "G3",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "H3",
+      "value": "Hình ảnh tưởng",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "I3",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "J3",
+      "value": "Tag",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "K3",
+      "value": "Thành phần khác:",
+      "format": "General",
+      "color": "FFF54A45"
+     }
+    ],
+    "4": [
+     {
+      "cell": "C4",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D4",
+      "value": "Mô tả tướng",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E4",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "F4",
+      "value": "AVT tướng",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "5": [
+     {
+      "cell": "A5",
+      "value": "2",
+      "format": "General",
+      "color": "FF808080"
+     },
+     {
+      "cell": "B5",
+      "value": "Hiệu ứng chữ/ ảnh",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C5",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D5",
+      "value": "Phát sáng",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E5",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "F5",
+      "value": "Nhấp nháy",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "G5",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "H5",
+      "value": "Phóng to khi hover",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "I5",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "J5",
+      "value": "Hiệu ứng nền / hạt",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "K5",
+      "value": "Mô tả hiệu ứng nếu có ở phần này\nVí dụ: nhảy 5 giây chuyển 1 tướng",
+      "format": "General",
+      "color": "FFF54A45"
+     }
+    ],
+    "6": [
+     {
+      "cell": "C6",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D6",
+      "value": "Chuyển cảnh khi cuộn",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E6",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "F6",
+      "value": "Không",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "7": [
+     {
+      "cell": "A7",
+      "value": "3",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B7",
+      "value": "Mô tả rule:\n- Nếu chưa có: Thông tin sẽ được sớm cung cấp\n- Mỗi tướng nhảy 5s/1 lần",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "8": [
+     {
+      "cell": "A8",
+      "value": "Danh sách tướng",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "9": [
+     {
+      "cell": "A9",
+      "value": "STT",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B9",
+      "value": "Tên tướng",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C9",
+      "value": "Tag",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E9",
+      "value": "Mô tả",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "G9",
+      "value": "Hình ảnh chính",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "I9",
+      "value": "Avt button",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "K9",
+      "value": "Ghi chú",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "10": [
+     {
+      "cell": "A10",
+      "value": "1",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "11": [
+     {
+      "cell": "A11",
+      "value": "2",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "12": [
+     {
+      "cell": "A12",
+      "value": "3",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "13": [
+     {
+      "cell": "A13",
+      "value": "4",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ]
+   },
+   "merged": [
+    "E12:F12",
+    "G12:H12",
+    "B3:B4",
+    "G11:H11",
+    "K9:L9",
+    "I11:J11",
+    "A1:K1",
+    "K11:L11",
+    "G9:H9",
+    "C10:D10",
+    "E10:F10",
+    "G10:H10",
+    "A3:A4",
+    "A8:L8",
+    "E13:F13",
+    "C9:D9",
+    "G13:H13",
+    "E9:F9",
+    "A5:A6",
+    "C12:D12",
+    "I12:J12",
+    "K12:L12",
+    "C11:D11",
+    "E11:F11",
+    "A2:K2",
+    "B5:B6",
+    "B7:J7",
+    "K3:K4",
+    "I10:J10",
+    "K10:L10",
+    "I9:J9",
+    "C13:D13",
+    "I13:J13",
+    "K13:L13",
+    "K5:K6"
+   ],
+   "images": []
+  },
+  {
+   "name": "8. Section 7. Tính năng đặc sắc",
+   "rows": {
+    "1": [
+     {
+      "cell": "A1",
+      "value": "Copy hình ảnh section 6 - web",
+      "format": "General",
+      "color": "FF006185"
+     }
+    ],
+    "2": [
+     {
+      "cell": "A2",
+      "value": "Copy hình ảnh section 6 - mb web",
+      "format": "General",
+      "color": "FF006185"
+     }
+    ],
+    "3": [
+     {
+      "cell": "A3",
+      "value": "1",
+      "format": "General",
+      "color": "FF808080"
+     },
+     {
+      "cell": "B3",
+      "value": "Thành phần \n(VH check lại so với giao diện)",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C3",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D3",
+      "value": "Tiêu đề",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E3",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "F3",
+      "value": "Hình ảnh tính năng",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "G3",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "H3",
+      "value": "Button",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "I3",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "J3",
+      "value": "Icon right/ left",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "K3",
+      "value": "Thành phần khác:",
+      "format": "General",
+      "color": "FFF54A45"
+     }
+    ],
+    "4": [
+     {
+      "cell": "A4",
+      "value": "2",
+      "format": "General",
+      "color": "FF808080"
+     },
+     {
+      "cell": "B4",
+      "value": "Hiệu ứng chữ/ ảnh",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C4",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D4",
+      "value": "Phát sáng",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E4",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "F4",
+      "value": "Nhấp nháy",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "G4",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "H4",
+      "value": "Phóng to khi hover",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "I4",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "J4",
+      "value": "Hiệu ứng nền / hạt",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "K4",
+      "value": "Mô tả hiệu ứng nếu có ở phần này\nVí dụ: nhảy 5 giây chuyển 1 ảnh",
+      "format": "General",
+      "color": "FFF54A45"
+     }
+    ],
+    "5": [
+     {
+      "cell": "C5",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D5",
+      "value": "Chuyển cảnh khi cuộn",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E5",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "F5",
+      "value": "Không",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "6": [
+     {
+      "cell": "A6",
+      "value": "3",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B6",
+      "value": "Mô tả rule:\n- Nếu chưa có: Thông tin sẽ được sớm cung cấp\n- Mỗi tướng nhảy 5s/1 lần",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "7": [
+     {
+      "cell": "A7",
+      "value": "Danh sách tướng",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "8": [
+     {
+      "cell": "A8",
+      "value": "STT",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B8",
+      "value": "Hình ảnh chính",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C8",
+      "value": "Link",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "9": [
+     {
+      "cell": "A9",
+      "value": "1",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "10": [
+     {
+      "cell": "A10",
+      "value": "2",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "11": [
+     {
+      "cell": "A11",
+      "value": "3",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "12": [
+     {
+      "cell": "A12",
+      "value": "4",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ]
+   },
+   "merged": [
+    "A7:L7",
+    "B4:B5",
+    "C8:L8",
+    "C9:L9",
+    "A4:A5",
+    "A2:K2",
+    "K4:K5",
+    "C12:L12",
+    "C10:L10",
+    "A1:K1",
+    "B6:J6",
+    "C11:L11"
+   ],
+   "images": []
+  },
+  {
+   "name": "9. Footer",
+   "rows": {
+    "1": [
+     {
+      "cell": "A1",
+      "value": "Copy hình ảnh footer",
+      "format": "General",
+      "color": "FF133C9A"
+     }
+    ],
+    "2": [
+     {
+      "cell": "A2",
+      "value": "1",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B2",
+      "value": "Thành phần",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C2",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D2",
+      "value": "Logo hệ sinh thái (Vplay, Vlive, ON Live…)",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E2",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "F2",
+      "value": "Tên công ty",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "G2",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "H2",
+      "value": "Địa chỉ HN / HCM",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "I2",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "J2",
+      "value": "Hotline / Email",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "3": [
+     {
+      "cell": "C3",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D3",
+      "value": "Số QĐ giấy phép + ngày cấp",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E3",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "F3",
+      "value": "Link giấy phép",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "G3",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "H3",
+      "value": "Link điều khoản / chính sách",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "I3",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "J3",
+      "value": "Cảnh báo chơi quá 180 phút",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "4": [
+     {
+      "cell": "A4",
+      "value": "2",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B4",
+      "value": "Thông tin giấy phép",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C4",
+      "value": "Nội dung + Link",
+      "format": "General",
+      "color": "FFC00000"
+     },
+     {
+      "cell": "K4",
+      "value": "VD R015: https://giayphep.abei.gov.vn/g1/132316\n VH check lại số giấy phép & ngày cấp – KHÔNG copy từ landing cũ",
+      "format": "General",
+      "link": "https://giayphep.abei.gov.vn/g1/132316",
+      "color": "FFF54A45"
+     }
+    ],
+    "5": [
+     {
+      "cell": "A5",
+      "value": "3",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B5",
+      "value": "Lưu ý cuối trang",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C5",
+      "value": "VD: \"Lưu ý: Mỗi tài khoản [Tên game] chỉ được tham gia sự kiện 1 lần duy nhất.\"",
+      "format": "General",
+      "color": "FFC00000"
+     }
+    ]
+   },
+   "merged": [
+    "C4:J4",
+    "B2:B3",
+    "A2:A3",
+    "C5:J5",
+    "A1:K1",
+    "K2:K3"
+   ],
+   "images": []
+  },
+  {
+   "name": "10. Order thêm section mới (Nếu có nhu cầu)",
+   "rows": {
+    "1": [
+     {
+      "cell": "A1",
+      "value": "Copy hình ảnh section mới ",
+      "format": "General",
+      "color": "FF133C9A"
+     }
+    ],
+    "2": [
+     {
+      "cell": "A2",
+      "value": "1",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B2",
+      "value": "Thành phần\n (VH check lại so với giao diện)",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C2",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E2",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "G2",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "I2",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "K2",
+      "value": "VH mô tả các thành phần có trên landing",
+      "format": "General",
+      "color": "FFC00000"
+     }
+    ],
+    "3": [
+     {
+      "cell": "A3",
+      "value": "2",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B3",
+      "value": "Điều kiện nhận",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C3",
+      "value": "Điều kiện tham gia:???\nRule nhận quà:???\n",
+      "format": "General",
+      "color": "FFF54A45"
+     }
+    ],
+    "4": [
+     {
+      "cell": "A4",
+      "value": "3",
+      "format": "General",
+      "color": "FF808080"
+     },
+     {
+      "cell": "B4",
+      "value": "Hiệu ứng",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C4",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D4",
+      "value": "Phát sáng",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E4",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "F4",
+      "value": "Nhấp nháy",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "G4",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "H4",
+      "value": "Phóng to khi hover",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "I4",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "J4",
+      "value": "Hiệu ứng nền / hạt",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "K4",
+      "value": "Mô tả hiệu ứng nếu có ở màn này chi tiết",
+      "format": "General",
+      "color": "FFF54A45"
+     }
+    ],
+    "5": [
+     {
+      "cell": "C5",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D5",
+      "value": "Chuyển cảnh khi cuộn",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "E5",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "F5",
+      "value": "Không",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "6": [
+     {
+      "cell": "A6",
+      "value": "Danh sách mốc quà với section (VD T027)",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "7": [
+     {
+      "cell": "A7",
+      "value": "STT",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B7",
+      "value": "Tên mốc sẽ là số lực triển tối thiểu đề nhận mốc",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C7",
+      "value": "Vật phẩm × số lượng (Mỗi dòng 1 vật phẩm: Tên x SL)",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "K7",
+      "value": "Ghi chú",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "L7",
+      "value": "Link ảnh quà",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "8": [
+     {
+      "cell": "A8",
+      "value": "Nhập thông tin",
+      "format": "General",
+      "color": "FFC00000"
+     },
+     {
+      "cell": "B8",
+      "value": "Nhập thông tin",
+      "format": "General",
+      "color": "FFC00000"
+     },
+     {
+      "cell": "C8",
+      "value": "Nhập thông tin",
+      "format": "General",
+      "color": "FFC00000"
+     },
+     {
+      "cell": "K8",
+      "value": "Nhập thông tin",
+      "format": "General",
+      "color": "FFC00000"
+     },
+     {
+      "cell": "L8",
+      "value": "Nhập thông tin",
+      "format": "General",
+      "color": "FFC00000"
+     }
+    ],
+    "13": [
+     {
+      "cell": "A13",
+      "value": "Giao diện đặc thù các popup liên quan",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "14": [
+     {
+      "cell": "A14",
+      "value": "Mã",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "B14",
+      "value": "Trạng thái (điều kiện)",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "C14",
+      "value": "✓",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "D14",
+      "value": "Nội dung",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "K14",
+      "value": "Ghi chú (điền nếu có thay đổi)",
+      "format": "General",
+      "color": "FF000000"
+     },
+     {
+      "cell": "L14",
+      "value": "Hình ảnh đã design",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "15": [
+     {
+      "cell": "C15",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ],
+    "16": [
+     {
+      "cell": "C16",
+      "value": "0",
+      "format": "General",
+      "color": "FF000000"
+     }
+    ]
+   },
+   "merged": [
+    "D14:J14",
+    "C3:J3",
+    "C12:J12",
+    "C7:J7",
+    "K4:L5",
+    "K2:L2",
+    "C11:J11",
+    "A1:L1",
+    "C10:J10",
+    "K3:L3",
+    "A13:L13",
+    "D16:J16",
+    "A6:L6",
+    "D15:J15",
+    "C8:J8",
+    "C9:J9"
+   ],
+   "images": []
+  }
+ ],
+ "features": [
+  {
+   "key": 8,
+   "name": "Điểm danh",
+   "source": "T031 Word · cần xác minh",
+   "mode": "Configure",
+   "matches": [
+    "T031 · US_004_Điểm danh 7 ngày nhận lượt",
+    "T037 Server · US_007: Theo dõi và nhận thưởng    điểm danh 7 ngày",
+    "T037 Server · US_001_Xem thông tin landing page"
+   ],
+   "actor": "Người dùng",
+   "goal": "Điểm danh",
+   "benefit": "",
+   "ac": "",
+   "rules": "",
+   "config": "",
+   "ui": "",
+   "reference": "",
+   "status": "SUGGESTED",
+   "uid": "1a9eb41cc94f4021b0c7788d5d230c4a",
+   "fields": [
+    {
+     "id": "channel",
+     "group": "Chức năng",
+     "label": "Ghi nhận hoạt động ở đâu?",
+     "options": [
+      "Trên Landing",
+      "Trong game"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "days",
+     "group": "Chức năng",
+     "label": "Số ngày cần đạt",
+     "options": [],
+     "type": "number",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "progress",
+     "group": "Điều kiện",
+     "label": "Cách tính tiến độ",
+     "options": [
+      "Tích lũy",
+      "Liên tiếp"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "miss",
+     "group": "Ngoại lệ",
+     "label": "Khi bỏ lỡ một ngày",
+     "options": [
+      "Tính lại từ đầu",
+      "Cho nhận bù"
+     ],
+     "type": "radio",
+     "when": [
+      "progress",
+      "Liên tiếp"
+     ],
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "conditions",
+     "group": "Điều kiện",
+     "label": "Điều kiện tham gia",
+     "options": [
+      "Đã đăng nhập",
+      "Đã chọn máy chủ",
+      "Đã chọn nhân vật",
+      "Đạt cấp độ"
+     ],
+     "type": "multi",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "level",
+     "group": "Điều kiện",
+     "label": "Cấp độ tối thiểu",
+     "options": [],
+     "type": "number",
+     "when": [
+      "conditions",
+      "Đạt cấp độ"
+     ],
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "reward",
+     "group": "Phần thưởng",
+     "label": "Hình thức thưởng",
+     "options": [
+      "Lượt chơi",
+      "Điểm",
+      "Giftcode",
+      "Quà ingame"
+     ],
+     "type": "multi",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "claim",
+     "group": "Phần thưởng",
+     "label": "Cách nhận thưởng",
+     "options": [
+      "Tự động cộng",
+      "Người chơi bấm nhận"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "deadline",
+     "group": "Phần thưởng",
+     "label": "Hạn nhận quà của từng mốc",
+     "options": [
+      "Trong ngày đạt điều kiện",
+      "Nhận bù trong thời hạn tham gia"
+     ],
+     "type": "radio",
+     "when": [
+      "claim",
+      "Người chơi bấm nhận"
+     ],
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "window",
+     "group": "Phần thưởng",
+     "label": "Thời hạn tham gia (ngày)",
+     "options": [],
+     "type": "number",
+     "when": [
+      "deadline",
+      "Nhận bù trong thời hạn tham gia"
+     ],
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "exception",
+     "group": "Ngoại lệ",
+     "label": "Khi không đủ điều kiện",
+     "options": [
+      "Khóa thao tác",
+      "Hiển thị thông báo",
+      "Hướng dẫn hoàn thành điều kiện"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "key": 9,
+   "name": "Đăng nhập hằng ngày",
+   "source": "T031 Word · cần xác minh",
+   "mode": "Configure",
+   "matches": [
+    "T031 · US_006_Nhận lượt khi Đăng nhập mỗi ngày",
+    "T037 Server · US_007: Theo dõi và nhận thưởng    điểm danh 7 ngày",
+    "T037 Server · US_006: Theo dõi và nhận thưởng nạp 7 ngày"
+   ],
+   "actor": "Người dùng",
+   "goal": "Đăng nhập hằng ngày",
+   "benefit": "",
+   "ac": "",
+   "rules": "",
+   "config": "",
+   "ui": "",
+   "reference": "",
+   "status": "SUGGESTED",
+   "uid": "42855cb8563b4f828ec76c4652f611b8",
+   "fields": [
+    {
+     "id": "channel",
+     "group": "Chức năng",
+     "label": "Ghi nhận hoạt động ở đâu?",
+     "options": [
+      "Trên Landing",
+      "Trong game"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "days",
+     "group": "Chức năng",
+     "label": "Số ngày cần đạt",
+     "options": [],
+     "type": "number",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "progress",
+     "group": "Điều kiện",
+     "label": "Cách tính tiến độ",
+     "options": [
+      "Tích lũy",
+      "Liên tiếp"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "miss",
+     "group": "Ngoại lệ",
+     "label": "Khi bỏ lỡ một ngày",
+     "options": [
+      "Tính lại từ đầu",
+      "Cho nhận bù"
+     ],
+     "type": "radio",
+     "when": [
+      "progress",
+      "Liên tiếp"
+     ],
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "conditions",
+     "group": "Điều kiện",
+     "label": "Điều kiện tham gia",
+     "options": [
+      "Đã đăng nhập",
+      "Đã chọn máy chủ",
+      "Đã chọn nhân vật",
+      "Đạt cấp độ"
+     ],
+     "type": "multi",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "level",
+     "group": "Điều kiện",
+     "label": "Cấp độ tối thiểu",
+     "options": [],
+     "type": "number",
+     "when": [
+      "conditions",
+      "Đạt cấp độ"
+     ],
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "reward",
+     "group": "Phần thưởng",
+     "label": "Hình thức thưởng",
+     "options": [
+      "Lượt chơi",
+      "Điểm",
+      "Giftcode",
+      "Quà ingame"
+     ],
+     "type": "multi",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "claim",
+     "group": "Phần thưởng",
+     "label": "Cách nhận thưởng",
+     "options": [
+      "Tự động cộng",
+      "Người chơi bấm nhận"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "deadline",
+     "group": "Phần thưởng",
+     "label": "Hạn nhận quà của từng mốc",
+     "options": [
+      "Trong ngày đạt điều kiện",
+      "Nhận bù trong thời hạn tham gia"
+     ],
+     "type": "radio",
+     "when": [
+      "claim",
+      "Người chơi bấm nhận"
+     ],
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "window",
+     "group": "Phần thưởng",
+     "label": "Thời hạn tham gia (ngày)",
+     "options": [],
+     "type": "number",
+     "when": [
+      "deadline",
+      "Nhận bù trong thời hạn tham gia"
+     ],
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "exception",
+     "group": "Ngoại lệ",
+     "label": "Khi không đủ điều kiện",
+     "options": [
+      "Khóa thao tác",
+      "Hiển thị thông báo",
+      "Hướng dẫn hoàn thành điều kiện"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "key": 1,
+   "name": "Xem Landing",
+   "source": "S1!A4:D4, S9!A5:C5",
+   "mode": "Reuse",
+   "matches": [
+    "T031 · US_001_Xem thông tin Landing Page",
+    "T037 Server · US_001_Xem thông tin landing page",
+    "T037 Server · US_007: Theo dõi và nhận thưởng    điểm danh 7 ngày"
+   ],
+   "actor": "Người dùng",
+   "goal": "Xem Landing",
+   "benefit": "",
+   "ac": "",
+   "rules": "",
+   "config": "1 | Tên game - loại landing | Ta Là Hắc Ngộ Không - Landing Sự kiện",
+   "ui": "",
+   "reference": "",
+   "status": "EXTRACTED",
+   "uid": "4e035deb34a04381936b8c5b725ad54a",
+   "fields": [
+    {
+     "id": "scope",
+     "group": "Chức năng",
+     "label": "Phạm vi hiển thị",
+     "options": [
+      "Web PC",
+      "Mobile Web"
+     ],
+     "type": "multi",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "conditions",
+     "group": "Điều kiện",
+     "label": "Điều kiện tham gia",
+     "options": [
+      "Đã đăng nhập",
+      "Đã chọn máy chủ",
+      "Đã chọn nhân vật",
+      "Đạt cấp độ"
+     ],
+     "type": "multi",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "level",
+     "group": "Điều kiện",
+     "label": "Cấp độ tối thiểu",
+     "options": [],
+     "type": "number",
+     "when": [
+      "conditions",
+      "Đạt cấp độ"
+     ],
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "exception",
+     "group": "Ngoại lệ",
+     "label": "Khi không đủ điều kiện",
+     "options": [
+      "Khóa thao tác",
+      "Hiển thị thông báo",
+      "Hướng dẫn hoàn thành điều kiện"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "key": 2,
+   "name": "Đăng nhập",
+   "source": "S2!C4:L4, S2!A14:M14, S2!A21:L21, S5!A6:K6, S6!A5:K5",
+   "mode": "Reuse",
+   "matches": [
+    "T031 · US_002_Đăng nhập / Đăng xuất",
+    "T037 Server · US_002: Đăng nhập",
+    "T031 · US_006_Nhận lượt khi Đăng nhập mỗi ngày"
+   ],
+   "actor": "Người dùng",
+   "goal": "Đăng nhập",
+   "benefit": "",
+   "ac": "",
+   "rules": "",
+   "config": "1 | Nút Lịch sử | 1 | Nút Đăng nhập | 1 | Tên TK + Đăng xuất | 0 | Nút Nạp thẻ | Nút Chơi Ngay H5",
+   "ui": "",
+   "reference": "",
+   "status": "EXTRACTED",
+   "uid": "a846feff2f4a41dd80d72c83f1a8f8aa",
+   "fields": [
+    {
+     "id": "account",
+     "group": "Chức năng",
+     "label": "Thông tin cần chọn",
+     "options": [
+      "Tài khoản",
+      "Máy chủ",
+      "Nhân vật"
+     ],
+     "type": "multi",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "conditions",
+     "group": "Điều kiện",
+     "label": "Điều kiện tham gia",
+     "options": [
+      "Đã đăng nhập",
+      "Đã chọn máy chủ",
+      "Đã chọn nhân vật",
+      "Đạt cấp độ"
+     ],
+     "type": "multi",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "level",
+     "group": "Điều kiện",
+     "label": "Cấp độ tối thiểu",
+     "options": [],
+     "type": "number",
+     "when": [
+      "conditions",
+      "Đạt cấp độ"
+     ],
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "exception",
+     "group": "Ngoại lệ",
+     "label": "Khi không đủ điều kiện",
+     "options": [
+      "Khóa thao tác",
+      "Hiển thị thông báo",
+      "Hướng dẫn hoàn thành điều kiện"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "key": 3,
+   "name": "Đăng xuất",
+   "source": "S2!C4:L4",
+   "mode": "New",
+   "matches": [
+    "T031 · US_002_Đăng nhập / Đăng xuất",
+    "T037 Server · US_001_Xem thông tin landing page",
+    "T037 Server · US_002: Đăng nhập"
+   ],
+   "actor": "Người dùng",
+   "goal": "Đăng xuất",
+   "benefit": "",
+   "ac": "",
+   "rules": "",
+   "config": "1 | Nút Lịch sử | 1 | Nút Đăng nhập | 1 | Tên TK + Đăng xuất | 0 | Nút Nạp thẻ | Nút Chơi Ngay H5",
+   "ui": "",
+   "reference": "",
+   "status": "EXTRACTED",
+   "uid": "f831ad39d0f24c0aaa138f1b18ae807d",
+   "fields": [
+    {
+     "id": "scope",
+     "group": "Chức năng",
+     "label": "Phạm vi hiển thị",
+     "options": [
+      "Web PC",
+      "Mobile Web"
+     ],
+     "type": "multi",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "conditions",
+     "group": "Điều kiện",
+     "label": "Điều kiện tham gia",
+     "options": [
+      "Đã đăng nhập",
+      "Đã chọn máy chủ",
+      "Đã chọn nhân vật",
+      "Đạt cấp độ"
+     ],
+     "type": "multi",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "level",
+     "group": "Điều kiện",
+     "label": "Cấp độ tối thiểu",
+     "options": [],
+     "type": "number",
+     "when": [
+      "conditions",
+      "Đạt cấp độ"
+     ],
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "exception",
+     "group": "Ngoại lệ",
+     "label": "Khi không đủ điều kiện",
+     "options": [
+      "Khóa thao tác",
+      "Hiển thị thông báo",
+      "Hướng dẫn hoàn thành điều kiện"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "key": 4,
+   "name": "Đăng ký nhân vật",
+   "source": "S2!A15:M15, S2!A18:M18",
+   "mode": "Reuse",
+   "matches": [
+    "T031 · US_003_Đăng ký nhân vật nhận quà",
+    "T037 Server · US_003: Đăng ký nhân vật tham gia",
+    "T037 Server · US_001_Xem thông tin landing page"
+   ],
+   "actor": "Người dùng",
+   "goal": "Đăng ký nhân vật",
+   "benefit": "",
+   "ac": "",
+   "rules": "",
+   "config": "4 | Popup đã chọn server/ nhân vật | 0 | Hiển thị thông tin đã đăng kí | VH cung cấp hình ảnh popup (nếu có) | ",
+   "ui": "",
+   "reference": "",
+   "status": "EXTRACTED",
+   "uid": "faa49989944f4dee9992f542a6b0511b",
+   "fields": [
+    {
+     "id": "account",
+     "group": "Chức năng",
+     "label": "Thông tin cần chọn",
+     "options": [
+      "Tài khoản",
+      "Máy chủ",
+      "Nhân vật"
+     ],
+     "type": "multi",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "conditions",
+     "group": "Điều kiện",
+     "label": "Điều kiện tham gia",
+     "options": [
+      "Đã đăng nhập",
+      "Đã chọn máy chủ",
+      "Đã chọn nhân vật",
+      "Đạt cấp độ"
+     ],
+     "type": "multi",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "level",
+     "group": "Điều kiện",
+     "label": "Cấp độ tối thiểu",
+     "options": [],
+     "type": "number",
+     "when": [
+      "conditions",
+      "Đạt cấp độ"
+     ],
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "exception",
+     "group": "Ngoại lệ",
+     "label": "Khi không đủ điều kiện",
+     "options": [
+      "Khóa thao tác",
+      "Hiển thị thông báo",
+      "Hướng dẫn hoàn thành điều kiện"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "key": 6,
+   "name": "Thể lệ",
+   "source": "S2!C5:L5, S2!A10:L10, S4!A8:K8, S5!C5:G5, S5!A9:K9, S5!A52:L52, S6!A8:K8",
+   "mode": "New",
+   "matches": [
+    "T031 · US_001_Xem thông tin Landing Page",
+    "T037 Server · US_007: Theo dõi và nhận thưởng    điểm danh 7 ngày",
+    "T037 Server · US_001_Xem thông tin landing page"
+   ],
+   "actor": "Người dùng",
+   "goal": "Thể lệ",
+   "benefit": "",
+   "ac": "",
+   "rules": "",
+   "config": "1 | Thể lệ | 0 | 0",
+   "ui": "",
+   "reference": "",
+   "status": "EXTRACTED",
+   "uid": "655f21ad666e4ebdab1f091fb0af6e7f",
+   "fields": [
+    {
+     "id": "scope",
+     "group": "Chức năng",
+     "label": "Phạm vi hiển thị",
+     "options": [
+      "Web PC",
+      "Mobile Web"
+     ],
+     "type": "multi",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "conditions",
+     "group": "Điều kiện",
+     "label": "Điều kiện tham gia",
+     "options": [
+      "Đã đăng nhập",
+      "Đã chọn máy chủ",
+      "Đã chọn nhân vật",
+      "Đạt cấp độ"
+     ],
+     "type": "multi",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "level",
+     "group": "Điều kiện",
+     "label": "Cấp độ tối thiểu",
+     "options": [],
+     "type": "number",
+     "when": [
+      "conditions",
+      "Đạt cấp độ"
+     ],
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "exception",
+     "group": "Ngoại lệ",
+     "label": "Khi không đủ điều kiện",
+     "options": [
+      "Khóa thao tác",
+      "Hiển thị thông báo",
+      "Hướng dẫn hoàn thành điều kiện"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "key": 7,
+   "name": "Tải game",
+   "source": "S1!A36:L36, S1!A37:L37",
+   "mode": "New",
+   "matches": [
+    "T037 Server · US_007: Theo dõi và nhận thưởng    điểm danh 7 ngày",
+    "T031 · US_006_Nhận lượt khi Đăng nhập mỗi ngày"
+   ],
+   "actor": "Người dùng",
+   "goal": "Tải game",
+   "benefit": "",
+   "ac": "",
+   "rules": "",
+   "config": "12 | Link tải game – iOS | 0 | App Store",
+   "ui": "",
+   "reference": "",
+   "status": "EXTRACTED",
+   "uid": "78a4c8007ce24e2eb82023bbd7106ba7",
+   "fields": [
+    {
+     "id": "scope",
+     "group": "Chức năng",
+     "label": "Phạm vi hiển thị",
+     "options": [
+      "Web PC",
+      "Mobile Web"
+     ],
+     "type": "multi",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "conditions",
+     "group": "Điều kiện",
+     "label": "Điều kiện tham gia",
+     "options": [
+      "Đã đăng nhập",
+      "Đã chọn máy chủ",
+      "Đã chọn nhân vật",
+      "Đạt cấp độ"
+     ],
+     "type": "multi",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "level",
+     "group": "Điều kiện",
+     "label": "Cấp độ tối thiểu",
+     "options": [],
+     "type": "number",
+     "when": [
+      "conditions",
+      "Đạt cấp độ"
+     ],
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "exception",
+     "group": "Ngoại lệ",
+     "label": "Khi không đủ điều kiện",
+     "options": [
+      "Khóa thao tác",
+      "Hiển thị thông báo",
+      "Hướng dẫn hoàn thành điều kiện"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "key": 10,
+   "name": "Chia sẻ sự kiện",
+   "source": "S3!A3:K3, S3!A7:K7, S5!A12:E12",
+   "mode": "Configure",
+   "matches": [
+    "T031 · US_005_Nhận lượt khi Chia sẻ sự kiện",
+    "T031 · US_008_Mở quà ngẫu nhiên",
+    "T037 Server · US_001_Xem thông tin landing page"
+   ],
+   "actor": "Người dùng",
+   "goal": "Chia sẻ sự kiện",
+   "benefit": "",
+   "ac": "",
+   "rules": "",
+   "config": "1 | Chia sẻ sự kiện | 1 lần / 1 ngày | 3",
+   "ui": "",
+   "reference": "",
+   "status": "EXTRACTED",
+   "uid": "390f90f8168c4e558bc6ffd656395802",
+   "fields": [
+    {
+     "id": "social",
+     "group": "Chức năng",
+     "label": "Thời điểm ghi nhận",
+     "options": [
+      "Khi bấm nút",
+      "Sau khi xác minh thành công"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "frequency",
+     "group": "Điều kiện",
+     "label": "Giới hạn ghi nhận",
+     "options": [
+      "Một lần mỗi ngày",
+      "Một lần trong sự kiện",
+      "Không giới hạn"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "conditions",
+     "group": "Điều kiện",
+     "label": "Điều kiện tham gia",
+     "options": [
+      "Đã đăng nhập",
+      "Đã chọn máy chủ",
+      "Đã chọn nhân vật",
+      "Đạt cấp độ"
+     ],
+     "type": "multi",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "level",
+     "group": "Điều kiện",
+     "label": "Cấp độ tối thiểu",
+     "options": [],
+     "type": "number",
+     "when": [
+      "conditions",
+      "Đạt cấp độ"
+     ],
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "reward",
+     "group": "Phần thưởng",
+     "label": "Hình thức thưởng",
+     "options": [
+      "Lượt chơi",
+      "Điểm",
+      "Giftcode",
+      "Quà ingame"
+     ],
+     "type": "multi",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "claim",
+     "group": "Phần thưởng",
+     "label": "Cách nhận thưởng",
+     "options": [
+      "Tự động cộng",
+      "Người chơi bấm nhận"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "exception",
+     "group": "Ngoại lệ",
+     "label": "Khi không đủ điều kiện",
+     "options": [
+      "Khóa thao tác",
+      "Hiển thị thông báo",
+      "Hướng dẫn hoàn thành điều kiện"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "key": 11,
+   "name": "Mời bạn",
+   "source": "S3!A3:K3, S5!A13:E13",
+   "mode": "New",
+   "matches": [
+    "T031 · US_005_Nhận lượt khi Chia sẻ sự kiện",
+    "T031 · US_008_Mở quà ngẫu nhiên",
+    "T037 Server · US_001_Xem thông tin landing page"
+   ],
+   "actor": "Người dùng",
+   "goal": "Mời bạn",
+   "benefit": "",
+   "ac": "",
+   "rules": "",
+   "config": "2 | Mời bạn tham gia | 1 lần / 1 ngày | 3",
+   "ui": "",
+   "reference": "",
+   "status": "EXTRACTED",
+   "uid": "46957a9e52d0469e9c2856d0f7c7d859",
+   "fields": [
+    {
+     "id": "social",
+     "group": "Chức năng",
+     "label": "Thời điểm ghi nhận",
+     "options": [
+      "Khi bấm nút",
+      "Sau khi xác minh thành công"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "frequency",
+     "group": "Điều kiện",
+     "label": "Giới hạn ghi nhận",
+     "options": [
+      "Một lần mỗi ngày",
+      "Một lần trong sự kiện",
+      "Không giới hạn"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "conditions",
+     "group": "Điều kiện",
+     "label": "Điều kiện tham gia",
+     "options": [
+      "Đã đăng nhập",
+      "Đã chọn máy chủ",
+      "Đã chọn nhân vật",
+      "Đạt cấp độ"
+     ],
+     "type": "multi",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "level",
+     "group": "Điều kiện",
+     "label": "Cấp độ tối thiểu",
+     "options": [],
+     "type": "number",
+     "when": [
+      "conditions",
+      "Đạt cấp độ"
+     ],
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "reward",
+     "group": "Phần thưởng",
+     "label": "Hình thức thưởng",
+     "options": [
+      "Lượt chơi",
+      "Điểm",
+      "Giftcode",
+      "Quà ingame"
+     ],
+     "type": "multi",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "claim",
+     "group": "Phần thưởng",
+     "label": "Cách nhận thưởng",
+     "options": [
+      "Tự động cộng",
+      "Người chơi bấm nhận"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "exception",
+     "group": "Ngoại lệ",
+     "label": "Khi không đủ điều kiện",
+     "options": [
+      "Khóa thao tác",
+      "Hiển thị thông báo",
+      "Hướng dẫn hoàn thành điều kiện"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "key": 12,
+   "name": "Tham gia nhóm",
+   "source": "S3!A7:K7",
+   "mode": "New",
+   "matches": [
+    "T031 · US_001_Xem thông tin Landing Page",
+    "T037 Server · US_001_Xem thông tin landing page",
+    "T031 · US_006_Nhận lượt khi Đăng nhập mỗi ngày"
+   ],
+   "actor": "Người dùng",
+   "goal": "Tham gia nhóm",
+   "benefit": "",
+   "ac": "",
+   "rules": "",
+   "config": "3 | Mô tả rule:\n- Nếu chưa có link click sẽ có log: Thông tin sẽ được sớm cung cấp\n- Nếu có link blank tab mới với link tương ứng: Cấu hình trong hub\nLưu ý: Với link không cấu hình được trên hub thì VH cần cung cấp lại link sớm nhất có thể\nHiện tại\njoin group --> nhóm group facebook của game\nlike page --> chuyển đến fanpage của game\nLoan tin --> điều hướng đến đâu??\nVote app --> link?? | VH confirm thông tin rule ở đây\nNếu có thông tin thay đổi mô tả ở đây và in đậm:\n- Trang chủ -> https://talah",
+   "ui": "",
+   "reference": "",
+   "status": "EXTRACTED",
+   "uid": "e5f12631796143eba411790aab5e4774",
+   "fields": [
+    {
+     "id": "social",
+     "group": "Chức năng",
+     "label": "Thời điểm ghi nhận",
+     "options": [
+      "Khi bấm nút",
+      "Sau khi xác minh thành công"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "frequency",
+     "group": "Điều kiện",
+     "label": "Giới hạn ghi nhận",
+     "options": [
+      "Một lần mỗi ngày",
+      "Một lần trong sự kiện",
+      "Không giới hạn"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "conditions",
+     "group": "Điều kiện",
+     "label": "Điều kiện tham gia",
+     "options": [
+      "Đã đăng nhập",
+      "Đã chọn máy chủ",
+      "Đã chọn nhân vật",
+      "Đạt cấp độ"
+     ],
+     "type": "multi",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "level",
+     "group": "Điều kiện",
+     "label": "Cấp độ tối thiểu",
+     "options": [],
+     "type": "number",
+     "when": [
+      "conditions",
+      "Đạt cấp độ"
+     ],
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "reward",
+     "group": "Phần thưởng",
+     "label": "Hình thức thưởng",
+     "options": [
+      "Lượt chơi",
+      "Điểm",
+      "Giftcode",
+      "Quà ingame"
+     ],
+     "type": "multi",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "claim",
+     "group": "Phần thưởng",
+     "label": "Cách nhận thưởng",
+     "options": [
+      "Tự động cộng",
+      "Người chơi bấm nhận"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "exception",
+     "group": "Ngoại lệ",
+     "label": "Khi không đủ điều kiện",
+     "options": [
+      "Khóa thao tác",
+      "Hiển thị thông báo",
+      "Hướng dẫn hoàn thành điều kiện"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "key": 13,
+   "name": "Nạp đúng gói",
+   "source": "S5!A21:E21, S5!A22:E22, S5!A23:E23",
+   "mode": "Configure",
+   "matches": [
+    "T031 · US_007_Nhận lượt khi Nạp đúng gói",
+    "T037 Server · US_005: Theo dõi và nhận thưởng nạp đúng gói",
+    "T037 Server · US_006: Theo dõi và nhận thưởng nạp 7 ngày"
+   ],
+   "actor": "Người dùng",
+   "goal": "Nạp đúng gói",
+   "benefit": "",
+   "ac": "",
+   "rules": "",
+   "config": "1 | Nạp 425 OnG | 1 lần / 1 ngày | 1",
+   "ui": "",
+   "reference": "",
+   "status": "EXTRACTED",
+   "uid": "d91c7ba9ba124757a9b827eebf28e8f0",
+   "fields": [
+    {
+     "id": "payment",
+     "group": "Chức năng",
+     "label": "Cách tính giao dịch",
+     "options": [
+      "Đúng mệnh giá",
+      "Từ mệnh giá trở lên",
+      "Nạp tích lũy"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "period",
+     "group": "Điều kiện",
+     "label": "Thời gian cộng dồn",
+     "options": [
+      "Theo ngày",
+      "Toàn sự kiện"
+     ],
+     "type": "radio",
+     "when": [
+      "payment",
+      "Nạp tích lũy"
+     ],
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "reset",
+     "group": "Điều kiện",
+     "label": "Đặt lại tiến độ",
+     "options": [
+      "Đầu ngày",
+      "Cuối sự kiện",
+      "Khi nhận quà"
+     ],
+     "type": "radio",
+     "when": [
+      "payment",
+      "Nạp tích lũy"
+     ],
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "multi",
+     "group": "Điều kiện",
+     "label": "Đạt nhiều mốc cùng lúc",
+     "options": [
+      "Nhận tất cả mốc đủ điều kiện",
+      "Chỉ nhận mốc cao nhất"
+     ],
+     "type": "radio",
+     "when": [
+      "payment",
+      "Nạp tích lũy"
+     ],
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "limit",
+     "group": "Điều kiện",
+     "label": "Giới hạn theo gói",
+     "options": [
+      "Một lần mỗi ngày",
+      "Một lần trong sự kiện",
+      "Không giới hạn",
+      "Theo bảng gói nạp"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "S5!A21:E21, S5!A22:E22, S5!A23:E23",
+     "value": "Một lần mỗi ngày",
+     "other": "",
+     "state": "order",
+     "note": "",
+     "original": "1 lần / 1 ngày"
+    },
+    {
+     "id": "conditions",
+     "group": "Điều kiện",
+     "label": "Điều kiện tham gia",
+     "options": [
+      "Đã đăng nhập",
+      "Đã chọn máy chủ",
+      "Đã chọn nhân vật",
+      "Đạt cấp độ"
+     ],
+     "type": "multi",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "level",
+     "group": "Điều kiện",
+     "label": "Cấp độ tối thiểu",
+     "options": [],
+     "type": "number",
+     "when": [
+      "conditions",
+      "Đạt cấp độ"
+     ],
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "reward",
+     "group": "Phần thưởng",
+     "label": "Hình thức thưởng",
+     "options": [
+      "Lượt chơi",
+      "Điểm",
+      "Giftcode",
+      "Quà ingame"
+     ],
+     "type": "multi",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "claim",
+     "group": "Phần thưởng",
+     "label": "Cách nhận thưởng",
+     "options": [
+      "Tự động cộng",
+      "Người chơi bấm nhận"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "exception",
+     "group": "Ngoại lệ",
+     "label": "Khi không đủ điều kiện",
+     "options": [
+      "Khóa thao tác",
+      "Hiển thị thông báo",
+      "Hướng dẫn hoàn thành điều kiện"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "pkg_S5!A21:E21",
+     "group": "Phần thưởng",
+     "label": "Nạp 425 OnG · số lượt",
+     "options": [],
+     "type": "number",
+     "when": null,
+     "source": "S5!A21:E21",
+     "value": "1",
+     "other": "",
+     "state": "order",
+     "note": "",
+     "original": "1",
+     "package": "S5!A21:E21"
+    },
+    {
+     "id": "pkg_S5!A22:E22",
+     "group": "Phần thưởng",
+     "label": "Nạp 4.250 OnG · số lượt",
+     "options": [
+      "10",
+      "3"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "S5!A22:E22",
+     "value": "",
+     "other": "",
+     "state": "conflict",
+     "note": "",
+     "original": "10",
+     "package": "S5!A22:E22",
+     "detail": "Nạp 4.250 OnG nhận 10 lượt theo Excel hay 3 lượt theo US_007 T031?"
+    },
+    {
+     "id": "pkg_S5!A23:E23",
+     "group": "Phần thưởng",
+     "label": "Nạp 42.500 OnG · số lượt",
+     "options": [
+      "100",
+      "10"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "S5!A23:E23",
+     "value": "",
+     "other": "",
+     "state": "conflict",
+     "note": "",
+     "original": "100",
+     "package": "S5!A23:E23",
+     "detail": "Nạp 42.500 OnG nhận 100 lượt theo Excel hay 10 lượt theo US_007 T031?"
+    }
+   ]
+  },
+  {
+   "key": 21,
+   "name": "Nhận Giftcode",
+   "source": "S4!A5:K5",
+   "mode": "New",
+   "matches": [
+    "T037 Server · US_007: Theo dõi và nhận thưởng    điểm danh 7 ngày",
+    "T037 Server · US_004 Theo dõi và nhận thưởng nạp tích lũy 7 ngày",
+    "T037 Server · US_006: Theo dõi và nhận thưởng nạp 7 ngày"
+   ],
+   "actor": "Người dùng",
+   "goal": "Nhận Giftcode",
+   "benefit": "",
+   "ac": "",
+   "rules": "",
+   "config": "2 | Điều kiện nhận | Mặc định với phần này đang là nhận giftcode. \nMốc sẽ được cấu hình trong cms để hiển thị\nCó 2 cách hiển thị\nCách 1: Hiển thị luôn nút nhận quà --> đạt điều kiện thì nhận mốc tải\nCách 2: Cứ đạt mốc thì sẽ show luôn giftcode\nLưu ý:\n- Mỗi mốc chỉ nhận quà được 1 lần | VH confirm lại",
+   "ui": "",
+   "reference": "",
+   "status": "EXTRACTED",
+   "uid": "75493b60ba294eeebecfeb55fa0b41f1",
+   "fields": [
+    {
+     "id": "scope",
+     "group": "Chức năng",
+     "label": "Phạm vi hiển thị",
+     "options": [
+      "Web PC",
+      "Mobile Web"
+     ],
+     "type": "multi",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "conditions",
+     "group": "Điều kiện",
+     "label": "Điều kiện tham gia",
+     "options": [
+      "Đã đăng nhập",
+      "Đã chọn máy chủ",
+      "Đã chọn nhân vật",
+      "Đạt cấp độ"
+     ],
+     "type": "multi",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "level",
+     "group": "Điều kiện",
+     "label": "Cấp độ tối thiểu",
+     "options": [],
+     "type": "number",
+     "when": [
+      "conditions",
+      "Đạt cấp độ"
+     ],
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "reward",
+     "group": "Phần thưởng",
+     "label": "Hình thức thưởng",
+     "options": [
+      "Lượt chơi",
+      "Điểm",
+      "Giftcode",
+      "Quà ingame"
+     ],
+     "type": "multi",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "claim",
+     "group": "Phần thưởng",
+     "label": "Cách nhận thưởng",
+     "options": [
+      "Tự động cộng",
+      "Người chơi bấm nhận"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "exception",
+     "group": "Ngoại lệ",
+     "label": "Khi không đủ điều kiện",
+     "options": [
+      "Khóa thao tác",
+      "Hiển thị thông báo",
+      "Hướng dẫn hoàn thành điều kiện"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "key": 23,
+   "name": "Đổi điểm",
+   "source": "S6!A19:L19",
+   "mode": "New",
+   "matches": [
+    "T037 Server · US_001_Xem thông tin landing page",
+    "T037 Server · US_007: Theo dõi và nhận thưởng    điểm danh 7 ngày",
+    "T031 · US_001_Xem thông tin Landing Page"
+   ],
+   "actor": "Người dùng",
+   "goal": "Đổi điểm",
+   "benefit": "",
+   "ac": "",
+   "rules": "",
+   "config": "1 | Popup lịch sử nhận quà từ đổi điểm nhận quà | 0 | Tiêu đề: Lịch sử nhận quà\nTab: Lịch sử nhận quà/ Lịch sử làm nhiệm vụ\nSTT\nTên quà\nGiftcode\nNút copy | VH cung cấp ảnh design",
+   "ui": "",
+   "reference": "",
+   "status": "EXTRACTED",
+   "uid": "7132d607d5d6492797f4df53800cd117",
+   "fields": [
+    {
+     "id": "exchange",
+     "group": "Chức năng",
+     "label": "Tài nguyên sử dụng",
+     "options": [
+      "Điểm sự kiện",
+      "Vật phẩm"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "stock",
+     "group": "Ngoại lệ",
+     "label": "Khi hết quà",
+     "options": [
+      "Ẩn quà",
+      "Khóa nút đổi"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "conditions",
+     "group": "Điều kiện",
+     "label": "Điều kiện tham gia",
+     "options": [
+      "Đã đăng nhập",
+      "Đã chọn máy chủ",
+      "Đã chọn nhân vật",
+      "Đạt cấp độ"
+     ],
+     "type": "multi",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "level",
+     "group": "Điều kiện",
+     "label": "Cấp độ tối thiểu",
+     "options": [],
+     "type": "number",
+     "when": [
+      "conditions",
+      "Đạt cấp độ"
+     ],
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "reward",
+     "group": "Phần thưởng",
+     "label": "Hình thức thưởng",
+     "options": [
+      "Lượt chơi",
+      "Điểm",
+      "Giftcode",
+      "Quà ingame"
+     ],
+     "type": "multi",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "claim",
+     "group": "Phần thưởng",
+     "label": "Cách nhận thưởng",
+     "options": [
+      "Tự động cộng",
+      "Người chơi bấm nhận"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "exception",
+     "group": "Ngoại lệ",
+     "label": "Khi không đủ điều kiện",
+     "options": [
+      "Khóa thao tác",
+      "Hiển thị thông báo",
+      "Hướng dẫn hoàn thành điều kiện"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "key": 24,
+   "name": "Quay thưởng",
+   "source": "S2!A10:L10, S5!A3:K3, S5!A48:L48, S6!A3:K3",
+   "mode": "New",
+   "matches": [
+    "T031 · US_001_Xem thông tin Landing Page",
+    "T031 · US_006_Nhận lượt khi Đăng nhập mỗi ngày",
+    "T037 Server · US_001_Xem thông tin landing page"
+   ],
+   "actor": "Người dùng",
+   "goal": "Quay thưởng",
+   "benefit": "",
+   "ac": "",
+   "rules": "",
+   "config": "1 | Thành phần\n (VH check lại so với giao diện) | 0 | Tiêu đề | 0 | Số lượt hiện có | 0 | Danh sách các mốc quà | 0 | Nút đổi quà | VH confirm lại\nSố lượng nhiệm vụ\nSố lượng phần quà trên vòng quay may mắn",
+   "ui": "",
+   "reference": "",
+   "status": "EXTRACTED",
+   "uid": "06adfb2c49c44e60b56185932fde628a",
+   "fields": [
+    {
+     "id": "turn",
+     "group": "Chức năng",
+     "label": "Số lượt mỗi lần thực hiện",
+     "options": [
+      "Một lượt",
+      "Nhiều lượt",
+      "Cho chọn số lượt"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "short",
+     "group": "Ngoại lệ",
+     "label": "Khi thiếu lượt",
+     "options": [
+      "Chặn thao tác",
+      "Dùng số lượt còn lại"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "stock",
+     "group": "Ngoại lệ",
+     "label": "Khi hết quà",
+     "options": [
+      "Tạm dừng",
+      "Loại quà hết khỏi danh sách"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "conditions",
+     "group": "Điều kiện",
+     "label": "Điều kiện tham gia",
+     "options": [
+      "Đã đăng nhập",
+      "Đã chọn máy chủ",
+      "Đã chọn nhân vật",
+      "Đạt cấp độ"
+     ],
+     "type": "multi",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "level",
+     "group": "Điều kiện",
+     "label": "Cấp độ tối thiểu",
+     "options": [],
+     "type": "number",
+     "when": [
+      "conditions",
+      "Đạt cấp độ"
+     ],
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "reward",
+     "group": "Phần thưởng",
+     "label": "Hình thức thưởng",
+     "options": [
+      "Lượt chơi",
+      "Điểm",
+      "Giftcode",
+      "Quà ingame"
+     ],
+     "type": "multi",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "claim",
+     "group": "Phần thưởng",
+     "label": "Cách nhận thưởng",
+     "options": [
+      "Tự động cộng",
+      "Người chơi bấm nhận"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "exception",
+     "group": "Ngoại lệ",
+     "label": "Khi không đủ điều kiện",
+     "options": [
+      "Khóa thao tác",
+      "Hiển thị thông báo",
+      "Hướng dẫn hoàn thành điều kiện"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "key": 25,
+   "name": "Mở quà ngẫu nhiên",
+   "source": "S3!C4:J4",
+   "mode": "Modify",
+   "matches": [
+    "T031 · US_008_Mở quà ngẫu nhiên",
+    "T031 · US_003_Đăng ký nhân vật nhận quà",
+    "T031 · US_007_Nhận lượt khi Nạp đúng gói"
+   ],
+   "actor": "Người dùng",
+   "goal": "Mở quà ngẫu nhiên",
+   "benefit": "",
+   "ac": "",
+   "rules": "",
+   "config": "0 | Vote app | 0 | Nút đăng ký sớm | 1 | Mở 1 lượt (còn lại ...) | 1 | Mở 5 lượt (còn lại ...)",
+   "ui": "",
+   "reference": "",
+   "status": "EXTRACTED",
+   "uid": "4b48ea1542ff45e084115648c34ffde3",
+   "fields": [
+    {
+     "id": "turn",
+     "group": "Chức năng",
+     "label": "Số lượt mỗi lần thực hiện",
+     "options": [
+      "Một lượt",
+      "Nhiều lượt",
+      "Cho chọn số lượt"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "short",
+     "group": "Ngoại lệ",
+     "label": "Khi thiếu lượt",
+     "options": [
+      "Chặn thao tác",
+      "Dùng số lượt còn lại"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "stock",
+     "group": "Ngoại lệ",
+     "label": "Khi hết quà",
+     "options": [
+      "Tạm dừng",
+      "Loại quà hết khỏi danh sách"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "conditions",
+     "group": "Điều kiện",
+     "label": "Điều kiện tham gia",
+     "options": [
+      "Đã đăng nhập",
+      "Đã chọn máy chủ",
+      "Đã chọn nhân vật",
+      "Đạt cấp độ"
+     ],
+     "type": "multi",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "level",
+     "group": "Điều kiện",
+     "label": "Cấp độ tối thiểu",
+     "options": [],
+     "type": "number",
+     "when": [
+      "conditions",
+      "Đạt cấp độ"
+     ],
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "reward",
+     "group": "Phần thưởng",
+     "label": "Hình thức thưởng",
+     "options": [
+      "Lượt chơi",
+      "Điểm",
+      "Giftcode",
+      "Quà ingame"
+     ],
+     "type": "multi",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "claim",
+     "group": "Phần thưởng",
+     "label": "Cách nhận thưởng",
+     "options": [
+      "Tự động cộng",
+      "Người chơi bấm nhận"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "exception",
+     "group": "Ngoại lệ",
+     "label": "Khi không đủ điều kiện",
+     "options": [
+      "Khóa thao tác",
+      "Hiển thị thông báo",
+      "Hướng dẫn hoàn thành điều kiện"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "key": 27,
+   "name": "Lịch sử nhận quà",
+   "source": "S5!A48:L48, S5!A49:L49, S5!A50:L50, S6!A19:L19",
+   "mode": "New",
+   "matches": [
+    "T031 · US_007_Nhận lượt khi Nạp đúng gói",
+    "T037 Server · US_001_Xem thông tin landing page",
+    "T031 · US_001_Xem thông tin Landing Page"
+   ],
+   "actor": "Người dùng",
+   "goal": "Lịch sử nhận quà",
+   "benefit": "",
+   "ac": "",
+   "rules": "",
+   "config": "3 | Popup lịch sử khi chưa có dữ liệu | 1 | Tiêu đề: Lịch sử nhận quà\nTab: Lịch sử nhận quà/ Lịch sử làm nhiệm vụ\nKhông có dữ liệu | VH cung cấp ảnh design",
+   "ui": "",
+   "reference": "",
+   "status": "EXTRACTED",
+   "uid": "ed9ce2acf223411fbf5219848c651ea4",
+   "fields": [
+    {
+     "id": "history",
+     "group": "Chức năng",
+     "label": "Phạm vi lịch sử",
+     "options": [
+      "Theo tài khoản",
+      "Theo nhân vật",
+      "Theo máy chủ"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "empty",
+     "group": "Ngoại lệ",
+     "label": "Khi chưa có dữ liệu",
+     "options": [
+      "Hiện thông báo trống",
+      "Ẩn danh sách"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "conditions",
+     "group": "Điều kiện",
+     "label": "Điều kiện tham gia",
+     "options": [
+      "Đã đăng nhập",
+      "Đã chọn máy chủ",
+      "Đã chọn nhân vật",
+      "Đạt cấp độ"
+     ],
+     "type": "multi",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "level",
+     "group": "Điều kiện",
+     "label": "Cấp độ tối thiểu",
+     "options": [],
+     "type": "number",
+     "when": [
+      "conditions",
+      "Đạt cấp độ"
+     ],
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "exception",
+     "group": "Ngoại lệ",
+     "label": "Khi không đủ điều kiện",
+     "options": [
+      "Khóa thao tác",
+      "Hiển thị thông báo",
+      "Hướng dẫn hoàn thành điều kiện"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "key": 28,
+   "name": "Lịch sử nhận lượt",
+   "source": "S5!A49:L49",
+   "mode": "New",
+   "matches": [
+    "T031 · US_007_Nhận lượt khi Nạp đúng gói",
+    "T031 · US_001_Xem thông tin Landing Page",
+    "T031 · US_006_Nhận lượt khi Đăng nhập mỗi ngày"
+   ],
+   "actor": "Người dùng",
+   "goal": "Lịch sử nhận lượt",
+   "benefit": "",
+   "ac": "",
+   "rules": "",
+   "config": "2 | Popup lịch sử nhận lượt quay khi làm nhiệm vụ hàng ngày | 1 | Tiêu đề:  Lịch sử làm nhiệm vụ\nTab: Lịch sử nhận quà/ Lịch sử làm nhiệm vụ\nSTT\nNhiệm vụ\nThời gian\nĐiểm | VH cung cấp ảnh design",
+   "ui": "",
+   "reference": "",
+   "status": "EXTRACTED",
+   "uid": "6a68b38714504d1493f2b34e2dda13ac",
+   "fields": [
+    {
+     "id": "history",
+     "group": "Chức năng",
+     "label": "Phạm vi lịch sử",
+     "options": [
+      "Theo tài khoản",
+      "Theo nhân vật",
+      "Theo máy chủ"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "empty",
+     "group": "Ngoại lệ",
+     "label": "Khi chưa có dữ liệu",
+     "options": [
+      "Hiện thông báo trống",
+      "Ẩn danh sách"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "conditions",
+     "group": "Điều kiện",
+     "label": "Điều kiện tham gia",
+     "options": [
+      "Đã đăng nhập",
+      "Đã chọn máy chủ",
+      "Đã chọn nhân vật",
+      "Đạt cấp độ"
+     ],
+     "type": "multi",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "level",
+     "group": "Điều kiện",
+     "label": "Cấp độ tối thiểu",
+     "options": [],
+     "type": "number",
+     "when": [
+      "conditions",
+      "Đạt cấp độ"
+     ],
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    },
+    {
+     "id": "exception",
+     "group": "Ngoại lệ",
+     "label": "Khi không đủ điều kiện",
+     "options": [
+      "Khóa thao tác",
+      "Hiển thị thông báo",
+      "Hướng dẫn hoàn thành điều kiện"
+     ],
+     "type": "radio",
+     "when": null,
+     "source": "Thư viện",
+     "value": "",
+     "other": "",
+     "state": "",
+     "note": ""
+    }
+   ]
+  }
+ ],
+ "issues": [
+  {
+   "question": "Nạp 4.250 OnG nhận 10 lượt theo Excel hay 3 lượt theo US_007 T031?",
+   "source": "S5!A22:E22",
+   "answer": "",
+   "owner": "d91c7ba9ba124757a9b827eebf28e8f0",
+   "field": "pkg_S5!A22:E22"
+  },
+  {
+   "question": "Nạp 42.500 OnG nhận 100 lượt theo Excel hay 10 lượt theo US_007 T031?",
+   "source": "S5!A23:E23",
+   "answer": "",
+   "owner": "d91c7ba9ba124757a9b827eebf28e8f0",
+   "field": "pkg_S5!A23:E23"
+  },
+  {
+   "question": "Trả ingame hay giftcode cho từng sự kiện?",
+   "source": "S1!A18:L18, S2!C11:H11, S2!A15:M15, S4!A5:K5, S4!A7:H7, S5!A8:K8, S6!A7:K7, S6!A19:L19",
+   "answer": ""
+  },
+  {
+   "question": "Xác nhận loại Landing và các section thuộc phạm vi.",
+   "source": "S1!A1:A1, S1!A4:D4, S2!A10:L10, S3!C4:J4",
+   "answer": ""
+  },
+  {
+   "question": "Mời bạn có phải nhiệm vụ độc lập?",
+   "source": "S1!A29:L29, S3!A3:K3, S5!A12:E12, S5!A13:E13",
+   "answer": ""
+  },
+  {
+   "question": "Xác nhận Kết thúc hoặc nêu lý do không áp dụng.",
+   "source": "S1!A13:G13, S1!A17:A17, S1!A22:L22, S2!A19:L19, S5!A49:L49",
+   "answer": ""
+  },
+  {
+   "question": "Xác nhận Nền tảng hoặc nêu lý do không áp dụng.",
+   "source": "S1!A13:G13, S1!A17:A17, S1!A22:L22, S2!A19:L19, S5!A49:L49",
+   "answer": ""
+  },
+  {
+   "question": "Cộng lượt khi bấm hay sau khi chia sẻ thành công?",
+   "source": "S3!A3:K3, S3!A7:K7, S5!A12:E12",
+   "answer": "",
+   "owner": "390f90f8168c4e558bc6ffd656395802",
+   "field": "summary"
+  },
+  {
+   "question": "Xét từng giao dịch hay cộng dồn? Tự cộng hay bấm nhận?",
+   "source": "S5!A21:E21, S5!A22:E22, S5!A23:E23",
+   "answer": "",
+   "owner": "d91c7ba9ba124757a9b827eebf28e8f0",
+   "field": "summary"
+  },
+  {
+   "question": "Mở nhiều lượt khi thiếu lượt hoặc hết quà xử lý thế nào?",
+   "source": "S3!C4:J4",
+   "answer": "",
+   "owner": "4b48ea1542ff45e084115648c34ffde3",
+   "field": "summary"
+  }
+ ],
+ "tables": [
+  {
+   "title": "Gói nạp",
+   "rows": [
+    [
+     "S5!A21:E21",
+     "Nạp 425 OnG",
+     "1 lần / 1 ngày",
+     "1"
+    ],
+    [
+     "S5!A22:E22",
+     "Nạp 4.250 OnG",
+     "1 lần / 1 ngày",
+     "10"
+    ],
+    [
+     "S5!A23:E23",
+     "Nạp 42.500 OnG",
+     "1 lần / 1 ngày",
+     "100"
+    ]
+   ]
+  },
+  {
+   "title": "Xác suất",
+   "rows": [
+    [
+     "S5!A27:E27",
+     "Chỉ Túy Kim Mê Y",
+     "1",
+     "Hiếm",
+     "0.5%"
+    ],
+    [
+     "S5!A28:E28",
+     "Đại Lục Vương Kinh",
+     "1",
+     "Hiếm",
+     "0.5%"
+    ],
+    [
+     "S5!A29:E29",
+     "Thanh Minh Đồng Thần Binh",
+     "1",
+     "Hiếm",
+     "0.8%"
+    ],
+    [
+     "S5!A30:E30",
+     "Thần Quân Vô Thượng (Chọn)·4",
+     "1",
+     "Quý",
+     "1%"
+    ],
+    [
+     "S5!A31:E31",
+     "Thần Khí Hào Hoa (Chọn)·4",
+     "1",
+     "Quý",
+     "1%"
+    ],
+    [
+     "S5!A32:E32",
+     "Mảnh Dương Quá",
+     "100",
+     "Quý",
+     "1%"
+    ],
+    [
+     "S5!A33:E33",
+     "Đạo Hồn Trường Minh - Thần Binh",
+     "1",
+     "Hồng",
+     "1.5%"
+    ],
+    [
+     "S5!A34:E34",
+     "Long Đằng Vân Tiêu - Bối Sức",
+     "1",
+     "Hồng",
+     "1.8%"
+    ],
+    [
+     "S5!A35:E35",
+     "Băng Lăng Tuyết Hoa - Hào Quang",
+     "1",
+     "Hồng",
+     "2.1%"
+    ],
+    [
+     "S5!A36:E36",
+     "Bộ Lạc Thanh Vân - Y",
+     "1",
+     "Hồng",
+     "2.4%"
+    ],
+    [
+     "S5!A37:E37",
+     "Hắc Miêu Cảnh Trường",
+     "1",
+     "Hồng",
+     "2.7%"
+    ],
+    [
+     "S5!A38:E38",
+     "Ban Điểm Trư Yêu - Thú Cưỡi",
+     "1",
+     "Hồng",
+     "3%"
+    ],
+    [
+     "S5!A39:E39",
+     "Cực Địa Tuyết Thương",
+     "1",
+     "Hồng",
+     "3.3%"
+    ],
+    [
+     "S5!A40:E40",
+     "Tinh Ti Hồng",
+     "1",
+     "Hồng",
+     "3.6%"
+    ],
+    [
+     "S5!A41:E41",
+     "Linh Đang Lộc",
+     "1",
+     "Đỏ",
+     "5.5%"
+    ],
+    [
+     "S5!A42:E42",
+     "Luyện Hồn Ngọc",
+     "10",
+     "Thường",
+     "13.86%"
+    ],
+    [
+     "S5!A43:E43",
+     "Yêu Tinh",
+     "10",
+     "Thường",
+     "13.86%"
+    ],
+    [
+     "S5!A44:E44",
+     "Đá Công 4",
+     "1",
+     "Thường",
+     "13.86%"
+    ],
+    [
+     "S5!A45:E45",
+     "Thẻ Chúc Phúc Thú Cưỡi",
+     "2",
+     "Thường",
+     "13.86%"
+    ],
+    [
+     "S5!A46:E46",
+     "Thẻ Chúc Phúc Trân Thú",
+     "2",
+     "Thường",
+     "13.86%"
+    ]
+   ]
+  }
+ ],
+ "meta": {
+  "Tên": {
+   "value": "Ta Là Hắc Ngộ Không - Landing Sự kiện",
+   "source": "S1!A4:D4"
+  },
+  "Người yêu cầu": {
+   "value": "Bùi Nguyễn Quốc Tiến",
+   "source": "S1!A5:D5"
+  },
+  "Xưng hô": {
+   "value": "Thiên Mệnh Nhân",
+   "source": "S1!A14:D14"
+  },
+  "Tiền tệ": {
+   "value": "OnG",
+   "source": "S1!A15:D15"
+  },
+  "Mở trang": {
+   "value": "23/12/2026",
+   "source": "S1!A19:D19"
+  },
+  "Bắt đầu": {
+   "value": "23/12/2026",
+   "source": "S1!A20:D20"
+  },
+  "Loại": {
+   "value": "Landing sự kiện",
+   "source": "S1!A4:D4"
+  },
+  "Kết thúc": {
+   "value": "",
+   "source": "Chưa xác định"
+  },
+  "Nền tảng": {
+   "value": "",
+   "source": "Chưa xác định"
+  }
+ },
+ "decisions": [],
+ "ai": "TF-IDF",
+ "formVersion": 2
+}

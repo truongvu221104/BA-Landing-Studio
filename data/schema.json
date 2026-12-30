@@ -1,0 +1,346 @@
+{
+  "type": "object",
+  "properties": {
+    "schema": {
+      "const": "1.0"
+    },
+    "file": {
+      "type": "string"
+    },
+    "meta": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string"
+          },
+          "source": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "value",
+          "source"
+        ]
+      }
+    },
+    "issues": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "question": {
+            "type": "string"
+          },
+          "source": {
+            "type": "string"
+          },
+          "answer": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "question",
+          "source",
+          "answer"
+        ]
+      }
+    },
+    "features": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "key": {
+            "type": "integer"
+          },
+          "mode": {
+            "enum": [
+              "Reuse",
+              "Modify",
+              "Configure",
+              "New"
+            ]
+          },
+          "status": {
+            "enum": [
+              "EXTRACTED",
+              "INHERITED",
+              "SUGGESTED",
+              "CONFIRMED",
+              "NOT_APPLICABLE"
+            ]
+          },
+          "actor": {
+            "type": "string"
+          },
+          "goal": {
+            "type": "string"
+          },
+          "benefit": {
+            "type": "string"
+          },
+          "ac": {
+            "type": "string"
+          },
+          "rules": {
+            "type": "string"
+          },
+          "ui": {
+            "type": "string"
+          },
+          "config": {
+            "type": "string"
+          },
+          "source": {
+            "type": "string"
+          },
+          "matches": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "uid": {
+            "type": "string"
+          },
+          "fields": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "group": {
+                  "type": "string"
+                },
+                "label": {
+                  "type": "string"
+                },
+                "source": {
+                  "type": "string"
+                },
+                "type": {
+                  "enum": [
+                    "radio",
+                    "multi",
+                    "number",
+                    "text"
+                  ]
+                },
+                "options": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "state": {
+                  "type": "string"
+                },
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "string"
+                    },
+                    {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    }
+                  ]
+                },
+                "other": {
+                  "type": "string"
+                },
+                "note": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "id",
+                "group",
+                "label",
+                "source",
+                "type",
+                "options",
+                "state",
+                "value",
+                "other",
+                "note"
+              ]
+            }
+          },
+          "vh": {
+            "type": "string"
+          },
+          "approved": {
+            "type": "array"
+          },
+          "generated": {
+            "type": "object",
+            "properties": {
+              "ac": {
+                "type": "string"
+              },
+              "rules": {
+                "type": "string"
+              },
+              "ui": {
+                "type": "string"
+              },
+              "flow": {
+                "type": "string"
+              },
+              "goal": {
+                "type": "string"
+              },
+              "benefit": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "ac",
+              "rules",
+              "ui",
+              "flow",
+              "goal",
+              "benefit"
+            ]
+          }
+        },
+        "required": [
+          "name",
+          "key",
+          "mode",
+          "status",
+          "actor",
+          "goal",
+          "benefit",
+          "ac",
+          "rules",
+          "ui",
+          "config",
+          "source",
+          "matches"
+        ]
+      }
+    },
+    "tables": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string"
+          },
+          "rows": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "required": [
+          "title",
+          "rows"
+        ]
+      }
+    },
+    "sheets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "rows": {
+            "type": "object"
+          },
+          "merged": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "images": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "name",
+          "rows",
+          "merged",
+          "images"
+        ]
+      }
+    },
+    "screens": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "kind",
+          "links",
+          "pics",
+          "rows",
+          "questions",
+          "wide",
+          "note",
+          "diff"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "kind": {
+            "type": "string"
+          },
+          "links": {
+            "type": "array"
+          },
+          "pics": {
+            "type": "array"
+          },
+          "rows": {
+            "type": "array"
+          },
+          "questions": {
+            "type": "array"
+          },
+          "wide": {
+            "type": "boolean"
+          },
+          "note": {
+            "type": "string"
+          },
+          "diff": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  },
+  "required": [
+    "schema",
+    "file",
+    "meta",
+    "issues",
+    "features",
+    "tables",
+    "sheets"
+  ]
+}
