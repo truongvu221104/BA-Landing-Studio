@@ -163,7 +163,7 @@ def ai(d):
  if decisions:rows['confirmed']=decisions[:15]
  if len(json.dumps(rows,ensure_ascii=False))>180000:raise ValueError('Order vượt giới hạn ngữ cảnh AI. Tách sheet liên quan để phân tích.')
  body=dict(model=os.getenv('BA_MODEL','gpt-4.1-mini'),response_format={'type':'json_object'},messages=[dict(role='system',content=prompt(names)),dict(role='user',content=json.dumps(rows,ensure_ascii=False))])
- req=urllib.request.Request('https://api.openai.com/v1/chat/completions',json.dumps(body).encode(),{'Authorization':'Bearer '+key,'Content-Type':'application/json'})
+ req=ai_service.completion_request(body,key)
  obj,usage=ai_service.analysis(req)
  if not isinstance(obj,dict) or not isinstance(obj.get('features'),list):raise ValueError('AI trả sai cấu trúc')
  # Only prepare new or unconfirmed features. Old approved records can predate formVersion 2.

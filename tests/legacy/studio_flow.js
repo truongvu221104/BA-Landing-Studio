@@ -2,6 +2,8 @@ const fs=require('fs'),vm=require('vm'),assert=require('assert'),crypto=require(
 const url='http://127.0.0.1:8765'
 const node={checked:true,focus(){},scrollIntoView(){}}
 const c={crypto,Image:class{},structuredClone,localStorage:{},page:{insertAdjacentHTML(_,v){this.innerHTML+=v}},msg:node,document:{getElementById(){return node},addEventListener(){}},confirm:()=>true,alert(msg){throw Error(msg)},fetch:(path,opt)=>fetch(url+path,{...opt,headers:{Origin:url,...opt?.headers}})}
+// Explicit paid opt-in for the mocked Vision transport.
+c.StudioAI={paid:()=>true,apiHeaders:()=>({'X-BA-Paid':'approved'})}
 vm.createContext(c)
 const run=code=>vm.runInContext(code,c)
 ;(async()=>{

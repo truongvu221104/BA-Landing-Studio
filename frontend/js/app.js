@@ -161,6 +161,7 @@ function change(i, v) {
 async function post(path, body = JSON.stringify(d), headers = {}) {
   msg.textContent = 'Đang xử lý…'
   try {
+    if (['ai','vision'].includes(path)) headers = {...headers,...StudioAI.apiHeaders()}
     let r = await fetch('/' + path, { method: 'POST', body, headers })
     if (!r.ok) throw Error(await r.json())
     msg.textContent = ''
@@ -625,6 +626,7 @@ async function restore() {
 }
 let analyzing = false
 async function ai() {
+  if (!StudioAI.paid()) return StudioAI.run('work')
   if (analyzing) return
   if (
     confirm(

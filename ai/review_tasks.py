@@ -31,8 +31,8 @@ def run(task,rows,folder):
         if validator.is_valid(obj):return obj['items']
     key=os.environ.get('OPENAI_API_KEY')
     require(key,'Chưa cấu hình OPENAI_API_KEY')
-    req=urllib.request.Request('https://api.openai.com/v1/chat/completions',body,{'Authorization':'Bearer '+key,'Content-Type':'application/json'})
-    for attempt in range(2):
+    req=ai_service.completion_request(body,key)
+    for attempt in ai_service.attempts():
         try:
             data=ai_service.fetch(req,45)
             result=json.loads(data['choices'][0]['message']['content'])
@@ -41,4 +41,4 @@ def run(task,rows,folder):
             return result['items']
         except OSError as e:raise ValueError(ai_service.message(e)) from None
         except (ValueError,KeyError,IndexError,TypeError):
-            if attempt:raise ValueError('AI trả sai cấu trúc hoặc nguồn')
+            if attempt==ai_service.attempts()[-1]:raise ValueError('AI trả sai cấu trúc hoặc nguồn')

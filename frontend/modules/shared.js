@@ -13,7 +13,7 @@ globalThis.Shared = (() => {
   const input=(k,v='',type='text')=>`<input name="${k}" type="${type}" value="${esc(v)}">`
   const snapshot=()=>Object.fromEntries(keys.filter(k=>localStorage[k]!=null).map(k=>[k,localStorage[k]]))
   async function call(op,args={},route='/shared'){
-    const r=await fetch(route,{method:'POST',body:JSON.stringify(route==='/local'?args:{op,...args}),signal:AbortSignal.timeout(['ai','advice','metadata'].includes(op)?245000:30000)})
+    const r=await fetch(route,{method:'POST',headers:['ai','advice','metadata'].includes(op)?StudioAI.apiHeaders():{},body:JSON.stringify(route==='/local'?args:{op,...args}),signal:AbortSignal.timeout(['ai','advice','metadata'].includes(op)?245000:30000)})
     const data=await r.json()
     if(!r.ok)throw Error(data)
     return data
@@ -165,6 +165,7 @@ globalThis.Shared = (() => {
       }
       if(['approve','reject','publish','rollback','restore','disconnect','init','connect','seed','recover','contribute'].includes(op)&&!confirm('Xác nhận thao tác này?'))return
       if(op==='send'&&!confirm('Gửi metadata, ghi chú, trích đoạn đã duyệt và DOCX nếu đã đính kèm vào thư mục chung? Kiểm tra thông tin riêng trước khi gửi.'))return
+      if(['ai','advice','metadata'].includes(op)&&!StudioAI.paid())return StudioAI.run('settings')
       if(['ai','advice'].includes(op)&&!confirm('Gửi các đoạn đã chọn và trích đoạn đối chiếu liên quan đến OpenAI để phân tích?'))return
       if(op==='metadata'){
         if(!confirm('Gửi tối đa 10 đoạn đầu của DOCX đến OpenAI để đề xuất metadata?'))return

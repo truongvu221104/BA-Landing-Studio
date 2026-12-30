@@ -1,0 +1,360 @@
+:root {
+  --ai-width: clamp(400px, 31vw, 460px);
+}
+#aiPanel {
+  --muted: #526479;
+  --line: 1px solid var(--color-border);
+  padding: 0;
+  overflow: hidden;
+  max-height: calc(100dvh - 24px);
+  max-width: calc(100vw - 24px);
+  width: 500px;
+  background: var(--color-surface);
+  color: var(--color-text);
+  border-radius: 16px;
+  line-height: 1.55;
+}
+#aiPanel[open] {
+  display: flex;
+  flex-direction: column;
+}
+#aiPanel.drawer {
+  position: fixed;
+  inset: 0 0 0 auto;
+  margin: 0;
+  height: 100dvh;
+  max-height: none;
+  max-width: 100vw;
+  width: var(--ai-width);
+  border-radius: 0;
+  border-left: var(--line);
+  z-index: 30;
+}
+@media (min-width: 1280px) {
+  body:has(#aiPanel.drawer[open]) {
+    margin-right: var(--ai-width);
+  }
+}
+#aiPanel .ai-bar,
+#aiPanel .actions,
+#aiPanel .tabs {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+#aiPanel .ai-bar,
+#aiPanel .actions {
+  padding: 12px 16px;
+  flex: none;
+}
+#aiPanel .ai-bar {
+  border-bottom: var(--line);
+}
+#aiPanel.setup .ai-bar {
+  padding: 16px 20px 8px;
+  border: 0;
+  font-size: 20px;
+}
+#aiPanel .mark {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  background: var(--color-primary-light);
+  color: var(--color-primary);
+  border-radius: 50%;
+}
+#aiPanel .actions {
+  border-top: var(--line);
+  justify-content: flex-end;
+}
+#aiPanel .actions .on {
+  flex: auto;
+}
+#aiPanel .content {
+  padding: 16px;
+  overflow: auto;
+  overscroll-behavior: contain;
+  min-width: 0;
+}
+#aiPanel.drawer .content {
+  flex: 1;
+}
+#aiPanel.setup .content {
+  padding: 0 24px 12px;
+}
+#aiPanel button,
+#aiPanel a,
+#aiPanel input:not([type='checkbox']),
+#aiPanel select,
+#aiPanel textarea {
+  border-radius: 8px;
+  font-family: inherit;
+  min-width: 0;
+}
+#aiPanel button,
+#aiPanel a {
+  font-size: 14px;
+  min-height: 40px;
+  padding: 8px 10px;
+  margin: 0;
+  white-space: normal;
+}
+#aiPanel button:not(.on):not(:hover) {
+  color: var(--color-header);
+  background: transparent;
+  border-color: transparent;
+}
+#aiPanel .on {
+  color: white;
+}
+#aiPanel button:disabled {
+  color: #526479;
+  background: var(--color-border);
+  border-color: transparent;
+  cursor: not-allowed;
+}
+#aiPanel :is(.ai-bar, .tabs) button.on {
+  background: var(--color-primary-light);
+  color: var(--color-primary-hover);
+  border-color: transparent;
+  font-weight: 600;
+}
+#aiPanel .ai-bar .icon {
+  font: 24px/1 Arial;
+  width: 40px;
+  padding: 0;
+}
+#aiPanel .icon:first-of-type,
+#aiPanel .ai-bar :nth-last-child(2).icon {
+  margin-left: auto;
+}
+#aiPanel.setup .icon {
+  margin-left: auto;
+}
+#aiPanel
+  button:is(
+    [data-action='disconnect'],
+    [data-action='cancel'],
+    [data-action='clear'],
+    [data-action='clearNotes']
+  ):not(:hover) {
+  color: #aa2727;
+}
+#aiPanel a {
+  display: block;
+  color: var(--color-header);
+  text-align: center;
+  border: 1px solid #acbbcc;
+  text-decoration: none;
+  margin: 12px 0;
+  font-weight: 500;
+}
+#aiPanel a:hover {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+#aiPanel p,
+#aiPanel small {
+  color: var(--muted);
+  margin: 4px 0 12px;
+}
+#aiPanel small {
+  display: block;
+  font-size: 13px;
+  font-weight: 400;
+}
+#aiPanel .state {
+  font-size: 13px;
+  color: var(--color-primary-hover);
+  font-weight: 500;
+}
+#aiPanel label {
+  display: block;
+  margin: 12px 0 4px;
+  font-weight: 500;
+}
+#aiPanel :is(input:not([type='checkbox']), select, textarea) {
+  width: 100%;
+  margin: 4px 0;
+  min-height: 42px;
+  border: 1px solid #99abbf;
+  background: white;
+  color: inherit;
+  font-size: 14px;
+}
+#aiPanel ::placeholder {
+  color: var(--muted);
+}
+#aiPanel input[aria-invalid='true'] {
+  border-color: var(--color-danger);
+}
+#aiPanel input[aria-invalid='true'] + small,
+#ai-error {
+  color: #972c19;
+}
+#aiPanel input[type='checkbox'] {
+  width: 17px;
+  height: 17px;
+  vertical-align: middle;
+  margin: 0 4px 0 0;
+}
+#aiPanel dl {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 4px 12px;
+  margin: 12px 0;
+  padding: 12px 16px;
+  background: var(--color-background);
+  border-radius: 10px;
+  font-size: 13px;
+}
+#aiPanel dt {
+  color: var(--muted);
+}
+#aiPanel dd {
+  text-align: right;
+  margin: 0;
+  font-weight: 500;
+}
+#aiPanel details {
+  border: 0;
+  background: none;
+  margin: 0;
+  padding: 0;
+}
+#aiPanel summary {
+  cursor: pointer;
+  padding: 10px 0;
+  font-weight: 500;
+  color: var(--color-header);
+}
+#aiPanel.drawer details {
+  border-top: var(--line);
+}
+#aiPanel details details {
+  padding-left: 8px;
+}
+#aiPanel h2 {
+  font-size: 20px;
+  margin: 12px 0 4px;
+}
+#aiPanel h3 {
+  font-size: 16px;
+  margin: 20px 0 4px;
+}
+#aiPanel .steps {
+  display: flex;
+  gap: 8px;
+  padding: 0;
+  margin: 0 0 16px;
+  list-style: none;
+  color: var(--muted);
+  font-size: 12px;
+}
+#aiPanel .steps li {
+  flex: auto;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--color-border);
+}
+#aiPanel [aria-current='step'] {
+  color: var(--color-primary-hover);
+  font-weight: 600;
+  border-color: var(--color-primary);
+}
+#aiPanel pre,
+#aiPanel textarea {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font:
+    13px/1.6 Consolas,
+    monospace;
+  background: var(--color-background);
+  padding: 12px;
+  border-radius: 8px;
+}
+#aiPanel textarea {
+  height: 190px;
+}
+#ai-error:not(:empty) {
+  padding: 8px 16px;
+  background: #fff5ec;
+  max-height: 22vh;
+  overflow: auto;
+}
+@media (max-width: 480px) {
+  #aiPanel.drawer {
+    width: 100vw;
+  }
+  #aiPanel.setup .content,
+  #aiPanel .ai-bar,
+  #aiPanel.setup .ai-bar,
+  #aiPanel .actions {
+    padding: 8px 12px;
+  }
+  #aiPanel .ai-bar {
+    gap: 2px;
+  }
+  #aiPanel .actions button {
+    flex: auto;
+  }
+  #aiPanel dl {
+    padding: 12px;
+    gap: 4px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  #aiPanel * {
+    transition: none;
+    animation: none;
+  }
+}
+
+#aiPanel .ai-bar {
+  flex-wrap: nowrap;
+}
+#aiPanel .ai-bar button {
+  flex-shrink: 0;
+}
+#aiPanel details {
+  border-radius: 0;
+}
+#aiPanel .content :is(a, button, summary):focus-visible {
+  outline-offset: -3px;
+}
+#aiPanel .scope {
+  padding-left: 20px;
+  margin: 8px 0 16px;
+}
+#aiPanel .scope li {
+  margin: 6px 0;
+}
+#aiPanel .scope li::marker {
+  color: var(--color-primary);
+}
+#aiPanel .on:disabled {
+  opacity: 1;
+}
+#aiPanel .tabs .on,
+#aiPanel .ai-bar .on {
+  box-shadow: inset 0 -2px var(--color-primary);
+}
+@media (max-width: 340px) {
+  #aiPanel .ai-bar button {
+    padding-inline: 4px;
+  }
+  #aiPanel .ai-bar {
+    padding-inline: 6px;
+  }
+}
+
+body:has(#aiPanel.drawer[open]) nav button {
+  min-width: max-content;
+}
+#aiPanel.drawer:modal {
+  width: min(100vw, 460px);
+}
+#aiPanel.drawer:modal::backdrop {
+  background: #10263f55;
+}

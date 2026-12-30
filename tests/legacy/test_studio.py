@@ -81,6 +81,7 @@ with tempfile.TemporaryDirectory() as tmp,ThreadingHTTPServer(('127.0.0.1',8765)
         mock=dict(diff='V2',rows=[dict(cells=['Nút kiểm thử','','','','','','Ghi đè'],boxes={}),dict(cells=['Nút mới','','','','','','Mô tả'],boxes={})],questions=[dict(text='Xác nhận?',options=['Có'])])
         payload=dict(choices=[dict(message=dict(content=json.dumps(mock)))],usage=dict(total_tokens=120,prompt_tokens=90,completion_tokens=30))
         with patch.dict(os.environ,OPENAI_API_KEY='mock'),patch('ai.vision.urllib.request.urlopen',return_value=io.StringIO(json.dumps(payload))) as call:
+            p.evaluate("localStorage['ba.ai.v1']=JSON.stringify({config:{...AICore.defaults,provider:'api',api:true},history:[],notes:{}})")
             run('compare');run('cancel');run('compare');assert call.call_count==1
             run('apply')
         assert p.evaluate("d.screens[0].rows.length===2 && d.screens[0].rows[0].cells[6]==='Mô tả đã kiểm tra'")

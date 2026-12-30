@@ -41,6 +41,7 @@ with ThreadingHTTPServer(('127.0.0.1',int(os.environ['QA_PORT'])),Handler) as se
    bodies.append(route.request.post_data_json)
    route.fulfill(json=dict(rows=[dict(cells=['Nút','Button','','','','',str(i)],boxes={}) for i in [1,2]],diff='',questions=[],tokens=20,model='mock'))
   p.route('**/vision',fake)
+  p.evaluate("localStorage['ba.ai.v1']=JSON.stringify({config:{...AICore.defaults,provider:'api',api:true},history:[],notes:{}})")
   p.get_by_text('Phân tích AI · PC / Mobile').click()
   p.get_by_text('Áp dụng lựa chọn').click()
   assert 'Kênh QA' in str(bodies[0]) and 'Quyết định VH' in str(bodies[0])

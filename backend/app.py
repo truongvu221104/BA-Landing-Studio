@@ -196,6 +196,7 @@ class Handler(BaseHTTPRequestHandler):
   if self.path.split('?')[0] not in ('/','/index.html'):return self.send('Không tìm thấy',status=404)
   self.send((FRONTEND_DIR / 'index.html').read_bytes(),'text/html;charset=utf-8')
  def do_POST(self):
+  paid=False
   try:
    if self.headers.get('Origin')!=f'http://127.0.0.1:{self.server.server_port}':raise ValueError('Origin')
    n=int(self.headers['Content-Length'])
@@ -208,6 +209,14 @@ class Handler(BaseHTTPRequestHandler):
    if self.path=='/photo':return self.send(studio.upload(b))
    if self.path=='/unpack':return self.send(checked_import(studio.unpack(b)))
    d=json.loads(b)
+   paid=self.path in ('/vision','/ai') or (self.path=='/shared' and d.get('op') in ('ai','metadata','advice'))
+   if paid and self.headers.get('X-BA-Paid')!='approved':
+    return self.send('Chưa cho phép sử dụng OpenAI API.',status=403)
+   if paid:
+    with ai_service.request_policy(int(self.headers.get('X-BA-Timeout','180')),int(self.headers.get('X-BA-Retries','0'))):
+     if self.path=='/ai':return self.send(ai(d))
+     if self.path=='/vision':return self.send(vision.analyze(d))
+     return self.send(shared.service.request(d))
    if self.path=='/references':
     from backend.reference import checklist,match_screens,conflicts
     f=d['features'][int(self.headers['Feature'])]
@@ -228,7 +237,6 @@ class Handler(BaseHTTPRequestHandler):
     return self.send(True)
    if self.path=='/pack':return self.send(studio.pack(d),'application/zip')
    if self.path=='/estimate':return self.send(vision.estimate(d))
-   if self.path=='/vision':return self.send(vision.analyze(d))
    if self.path=='/sign':
     s=d['screens'][int(self.headers['Screen'])]
     s['stamp']=studio.signature(s,d)
@@ -238,7 +246,6 @@ class Handler(BaseHTTPRequestHandler):
    if self.path=='/stamps':return self.send([studio.signature(s,d) for s in d['screens']])
    if self.path=='/prepare':return self.send(checked_import(d))
    if self.path=='/generate':return self.send(generate(d))
-   if self.path=='/ai':return self.send(ai(d))
    if self.path=='/review':return self.send(dict(blockers=gaps(prepare(d)),warnings=quality.review(d)))
    if self.path=='/check':return self.send(gaps(prepare(d)))
    if self.path not in ('/draft','/final'):raise ValueError('Sai đường dẫn')
@@ -246,7 +253,7 @@ class Handler(BaseHTTPRequestHandler):
    storage.atomic(storage.HOME/('exports' if self.path=='/final' else 'drafts')/(storage.digest(output)+'.docx'),output)
    self.send(output,'application/octet-stream')
   except (ConnectionAbortedError,ConnectionResetError,BrokenPipeError):return
-  except Exception as ex:self.send(ai_service.message(ex) if self.path in ('/vision','/ai','/estimate') else str(ex),status=400)
+  except Exception as ex:self.send(ai_service.message(ex) if paid or self.path in ('/vision','/ai','/estimate') else str(ex),status=400)
 def main():
  storage.migrate_assets()
  port=int(os.getenv('BA_PORT','8765'))

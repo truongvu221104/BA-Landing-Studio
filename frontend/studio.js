@@ -142,6 +142,7 @@ function preview(){
  <p>Dòng trùng tên sẽ được cập nhật trừ dòng khóa. Dòng mới được thêm cuối.</p>${button('Áp dụng lựa chọn','apply',true)}${button('Bỏ đề xuất','cancel')}</article>`
 }
 async function ai(command,n,m){
+ if(!StudioAI.paid())return StudioAI.run('work')
  const x=s(),p=a(),target=command==='rewrite'?x.rows[n]:null
  if(!p)return alert('Cần ảnh thiết kế')
  if(busy||target?.lock)return

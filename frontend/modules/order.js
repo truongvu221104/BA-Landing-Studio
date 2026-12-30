@@ -134,7 +134,7 @@ function workflow(tabs) {
         .filter(Boolean)
         .join(' • '),
     ) +
-    '</small><nav>' +
+    '</small>' + (tab === 0 ? '' : ' <button onclick="StudioAI.run(\'work\')">Phân tích thêm với AI</button>') + '<nav>' +
     [0, 2, 1, 3, 6, 5, 4]
       .map((i, j) => {
         const n = states[i] || Number(tab === i)

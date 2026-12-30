@@ -37,7 +37,7 @@ def _analyze(x):
         b=io.BytesIO();im.save(b,'JPEG',quality=92)
         parts.extend([dict(type='text',text=str(a)),dict(type='image_url',image_url=dict(url='data:image/jpeg;base64,'+base64.b64encode(b.getvalue()).decode()))])
     body=dict(model=model,response_format={'type':'json_object'},messages=[dict(role='user',content=parts)])
-    req=urllib.request.Request('https://api.openai.com/v1/chat/completions',json.dumps(body).encode(),{'Authorization':'Bearer '+key,'Content-Type':'application/json'})
+    req=ai_service.completion_request(body,key)
     result=ai_service.fetch(req,150)
     data=json.loads(result['choices'][0]['message']['content'])
     if not isinstance(data['rows'],list) or not isinstance(data['questions'],list):raise ValueError('AI trả sai định dạng')

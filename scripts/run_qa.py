@@ -34,7 +34,7 @@ with tempfile.TemporaryDirectory(prefix='BA thử ') as tmp:
  shutil.copyfile(reference_data/'logic.json',root/'data'/'logic.json')
  shutil.copytree(reference_data/'samples',root/'data'/'samples')
  demo=(reference_data/'samples'/'DEMO.txt').exists()
- private={'smoke','schema','orders','import_browser','flow','studio','browser','catalog','output','mock_ai','ai_pipeline','reuse','scope','journeys'}
+ private={'smoke','schema','orders','import_browser','flow','studio','browser','catalog','output','mock_ai','ai_pipeline','reuse','scope','journeys','instant_orders'}
  selected=set(sys.argv[1:])
  def blocked(name):
   if not selected or name in selected:
@@ -70,7 +70,8 @@ with tempfile.TemporaryDirectory(prefix='BA thử ') as tmp:
  run('stability',py,'tests/stability.py')
  for folder in ['unit','regression','integration','e2e']:
   for f in sorted((root/'tests'/folder).glob('*.py')):
-   if f.stem in ('scope','journeys') and not data.exists():blocked(f.stem)
+   if f.stem=='instant_orders' and any(not list(data.glob('*'+code+'*.xlsx')) for code in ['T031','T037','T028']):blocked(f.stem)
+   elif f.stem in ('scope','journeys') and not data.exists():blocked(f.stem)
    else:run(f.stem,py,str(f))
 (art/'test-results'/('suite.json' if len(sys.argv)==1 else sys.argv[1]+'-targeted.json')).write_text(json.dumps(results,indent=2))
 sys.exit(any(v[0]!='PASS' for v in results.values()))

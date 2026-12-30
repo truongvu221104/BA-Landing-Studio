@@ -2,6 +2,28 @@
 import hashlib,json,threading,time,urllib.request,urllib.error
 from collections import OrderedDict
 from contextlib import contextmanager
+from contextvars import ContextVar
+
+# Standalone legacy callers retain their existing retry behaviour.
+_policy=ContextVar('ai_policy',default=None)
+
+@contextmanager
+def request_policy(timeout,retries):
+    if not (1<=timeout<=86400 and 0<=retries<=3):
+        raise ValueError('Cấu hình thời gian hoặc số lần thử không hợp lệ.')
+    token=_policy.set((timeout,retries))
+    try:
+        yield
+    finally:
+        _policy.reset(token)
+
+def attempts():
+    return range(1+(_policy.get() or (None,1))[1])
+
+def completion_request(body,key):
+    payload=body if isinstance(body,bytes) else json.dumps(body).encode()
+    return urllib.request.Request('https://api.openai.com/v1/chat/completions',payload,
+        {'Authorization':'Bearer '+key,'Content-Type':'application/json'})
 from copy import deepcopy
 
 _locks=[threading.Lock() for _ in range(32)]
@@ -18,7 +40,9 @@ def usage():
     with _guard:return _usage.copy()
 
 def fetch(req,timeout):
-    for attempt in range(2):
+    if _policy.get():
+        timeout=_policy.get()[0]
+    for attempt in attempts():
         try:
             with _guard:_usage['calls']+=1
             response=json.load(urllib.request.urlopen(req,timeout=timeout))
@@ -26,7 +50,7 @@ def fetch(req,timeout):
                 with _guard:_usage['tokens']+=response['usage'].get('total_tokens') or 0
             return response
         except urllib.error.HTTPError as error:
-            if attempt or error.code not in (429,500,502,503,504):raise
+            if attempt==attempts()[-1] or error.code not in (429,500,502,503,504):raise
             time.sleep(.35)
 
 def analysis(req):
